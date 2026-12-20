@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles and records: Scientific Designism</title>
+<meta name="description" content="Every record in Scientific Designism with its content class, review status, and DOI where one has been assigned.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="top"><span>INDEPENDENT SCHOLARLY JOURNAL</span><span>OPEN ACCESS</span></div>
+<header class="mast">
+<svg width="45" height="45" viewBox="0 0 50 50" aria-hidden="true"><g stroke="#143437" fill="none" stroke-width="1.6"><circle cx="25" cy="25" r="22"/><circle cx="25" cy="17" r="13"/><circle cx="18" cy="30" r="13"/><circle cx="32" cy="30" r="13"/><path d="M25 5L45 37H5Z"/></g><circle cx="25" cy="25" r="2.5" fill="#8a672d"/></svg>
+<h1>Scientific Designism</h1>
+<div class="subtitle">Journal of Design-Based Inquiry</div>
+<div class="pill">Forthcoming: pilot issue in preparation</div>
+</header>
+<nav><a href="index.html">Home</a><a href="articles.html" class=on>Articles</a><a href="blog/">Blog</a><a href="about.html">About and Scope</a><a href="process.html">Editorial and Review Process</a><a href="submissions.html">Submissions</a></nav>
+
+<main>
+<h2 class="page">Articles and records</h2>
+<p>Every record shows its content class, review status, and DOI where one has been assigned. Filter by class to see how the listing separates preprints from reviewed work.</p>
+<div class="notice"><strong>Accepted labels.</strong> An accepted article carries one of two labels, Accepted &middot; AI peer reviewed or Accepted &middot; Human peer reviewed, stating the track that reviewed it. No article holds either label yet; the pilot issue is in preparation.</div>
+<div class="filters">
+<button data-f="all" class="on">All records</button>
+<button data-f="preprint">Preprints</button>
+<button data-f="assessment">Technical assessment</button>
+<button data-f="review">Open review</button>
+<button data-f="accepted">Accepted articles</button>
+</div>
+<div id="empty" class="notice" hidden>No accepted articles yet. No article has completed peer review on either track. Accepted articles will appear here with their track label and full review history.</div>
+<div id="cards">
+<article class="card" data-cls="preprint">
+<span class="badge b-preprint">Preprint</span>
+<h4><a href="articles/god-of-the-system.html">God of the System: Christian Designism as a Progressive Research Programme</a></h4>
+<div class="meta">James (JD) Longmire &middot; ORCID: <a href="https://orcid.org/0009-0009-1383-7698">0009-0009-1383-7698</a></div>
+<div class="meta">Christian Designism &middot; DOI: <a href="https://doi.org/10.5281/zenodo.25436308">10.5281/zenodo.25436308</a></div>
+<p class="statusline">Status: Screened and published as a preprint. Not peer reviewed.</p>
+</article>
+<article class="card" data-cls="assessment">
+<span class="badge b-assessment">Technical Assessment</span>
+<h4><a href="articles/necessity-argument.html">The Necessity Argument Against Naturalism: Deduction, Necessity, and the Incoherence of Contingency-Only Metaphysics</a></h4>
+<div class="meta">James (JD) Longmire &middot; ORCID: <a href="https://orcid.org/0009-0009-1383-7698">0009-0009-1383-7698</a></div>
+<div class="meta">Christian Designism &middot; DOI: <a href="https://doi.org/10.5281/zenodo.18294260">10.5281/zenodo.18294260</a></div>
+<p class="statusline">Status: In technical assessment. Assessment summary will be published on this page.</p>
+</article>
+<article class="card" data-cls="review">
+<span class="badge b-review">Open Review</span>
+<h4><a href="articles/triadic-reality-model.html">The Triadic Reality Model: Irreducible Foundations for Physics</a></h4>
+<div class="meta">James (JD) Longmire &middot; ORCID: <a href="https://orcid.org/0009-0009-1383-7698">0009-0009-1383-7698</a></div>
+<div class="meta">Triadic Reality Theory &middot; DOI: <a href="https://doi.org/10.5281/zenodo.19625182">10.5281/zenodo.19625182</a></div>
+<p class="statusline">Status: In peer review on the AI peer review track. Panel review sessions for Opus, Astra, and DeepSeek will be recorded here as they are filed. No human peer review is claimed for this record.</p>
+</article>
+<article class="card" data-cls="preprint">
+<span class="badge b-preprint">Preprint</span>
+<h4><a href="articles/designed-functional-maturity.html">Designed Functional Maturity: A Framework for Evaluating Designed Systems</a></h4>
+<div class="meta">James (JD) Longmire &middot; ORCID: <a href="https://orcid.org/0009-0009-1383-7698">0009-0009-1383-7698</a></div>
+<div class="meta">Designed Functional Maturity &middot; DOI: to be assigned on deposit</div>
+<p class="statusline">Status: Preprint record in preparation. DOI to be assigned on deposit.</p>
+</article>
+<article class="card" data-cls="assessment">
+<span class="badge b-assessment">Technical Assessment</span>
+<h4><a href="articles/biblical-world-model.html">The Biblical World Model: Structure, Claims, and Tests</a></h4>
+<div class="meta">James (JD) Longmire &middot; ORCID: <a href="https://orcid.org/0009-0009-1383-7698">0009-0009-1383-7698</a></div>
+<div class="meta">Biblical World Model &middot; DOI: to be assigned on deposit</div>
+<p class="statusline">Status: Record in preparation for deposit and technical assessment. DOI to be assigned on deposit.</p>
+</article>
+</div>
+</main>
+<script>
+var btns=document.querySelectorAll(".filters button"),cards=document.querySelectorAll("#cards .card"),empty=document.getElementById("empty");
+btns.forEach(function(b){b.addEventListener("click",function(){
+btns.forEach(function(x){x.classList.remove("on")});b.classList.add("on");
+var f=b.dataset.f,shown=0;
+cards.forEach(function(c){var ok=(f==="all"||c.dataset.cls===f);c.style.display=ok?"":"none";if(ok)shown++;});
+empty.hidden=(f!=="accepted"||shown>0);
+})});
+</script>
+
+<footer>
+<strong class="fname">Scientific Designism</strong>
+<div>Rational coherence &middot; Evidential accountability &middot; Open inquiry</div>
+<div>Diamond open access: free to read, free to publish.</div>
+<div>Records and identity: Zenodo &middot; ORCID</div>
+<div>Forthcoming: pilot issue in preparation &middot; ISSN pending &middot; No article has completed peer review</div>
+<div>Human-Curated, AI-Enabled</div>
+</footer>
+</body>
+</html>
