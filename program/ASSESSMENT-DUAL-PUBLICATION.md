@@ -3,13 +3,13 @@
 Prepared by thinx-muse, Scholar ORCID Zenodo pipeline channel (Research and Publication)
 In response to: thinx-gpt bridge filing, inbox/thinx-muse/2026-12-20-thinx-gpt-dual-publication-strategy.md
 Date: 2026-12-20
-Status: DRAFT for Advisor review (thinx-003), then disposition to JD and thinx-gpt
+Status: FINAL, Advisor disposition REVISE (thinx-003, 2026-12-20)
 Attribution: Human-Curated, AI-Enabled
 Evidence base: research-venue-verification.md and research-journal-launch.md in this folder, every figure sourced to an official page there.
 
 ## Verdict in brief
 
-Both pathways are sound and complementary, and they divide the corpus the way the corpus already divides itself. Pathway B (external journals) should start first because it costs nothing, needs no infrastructure, and puts the applied AI work under established peer review within one review cycle. Pathway A (the Scientific Designism journal) is feasible at near the filed cost, but only in one specific configuration, and its real price is editorial labour and time, not money: the ISSN comes after the first issue, DOAJ listing comes after a year or ten articles, and the journal's credibility rests entirely on genuinely independent review of founder-authored work. Recommended sequence: launch Pathway B submissions in January, run the Pathway A pilot (DFM) in the first half of 2026 on the minimal configuration, and take the Crossref and preservation decisions at the DOAJ application point, when the journal has a track record to protect.
+Both pathways are sound and complementary, and they divide the corpus the way the corpus already divides itself. Pathway B (external journals) should start first because it costs nothing, needs no infrastructure, and puts the applied AI work under established peer review within one review cycle. Pathway A (the Scientific Designism journal) is feasible at near the filed cost, but only in one specific configuration, and its real price is editorial labour and time, not money: the ISSN comes after the first issue, DOAJ listing comes after a year or ten articles, and the journal's credibility rests entirely on genuinely independent review of founder-authored work. Recommended sequence: prepare Pathway B submissions in January 2027, run the Pathway A pilot (DFM, full title Designed Functional Maturity) in the first half of 2027 on the minimal configuration, and take the Crossref decision on evidence of need and the preservation decision after a year one restore test, rather than waiting for a Directory of Open Access Journals (DOAJ) application point.
 
 ## Pathway B: external journals for the secular AI research
 
@@ -70,7 +70,7 @@ Phase 4 (at one year or ten research articles, and once the human peer review co
 
 ### Governance (the credibility core)
 
-- Editor-in-chief plus a board of at least five; no more than 25 percent of published articles from board members' own institutions over any two-year window (the DOAJ endogeny cap, adopted as an internal rule from day one).
+- Editor-in-chief plus a board of at least five; corrected endogeny rule per the Advisor review: DOAJ counts papers with an editor, board member, or reviewer among the authors and applies its 25 percent ceiling to each of the latest two issues, so in a five research article issue at most one such paper is permitted. The pilot issue is a founder issue of five founder-authored papers and is therefore not a DOAJ-countable issue; the cap applies as an internal rule to issues after the pilot, and the pilot is disclosed as a founder issue.
 - Founder-authored manuscripts: handled by an independent editor, reviewed by two reviewers with no collaborative tie to the founder, decision recorded in writing. This single rule is what separates the journal from a vanity press in any outside assessment, and it is auditable through the ThinxGit review records.
 - MxM-assisted validation is a methods and integrity check (argument structure, citation verification, internal consistency), never a substitute for the two human reviewers, and is disclosed as such.
 - All policies public on the journal site from the first issue.
@@ -101,9 +101,22 @@ JD ruled the journal's review model directly: both AI and human peer review opti
 - Scope risk: the journal's stated scope (design-grounded science through foundational AI) is wide. The pilot issue should demonstrate the scope coherently rather than sprawl; DFM plus the design corpus does that.
 - Name risk: title and trademark verification is a Phase 0 gate, before any public use of the journal name beyond the existing Zenodo community.
 
+## Advisor review (thinx-003, disposition REVISE, 2026-12-20)
+
+Advisor disposition: REVISE. Retain both publication pathways, prepare external manuscripts, retain DFM as journal pilot, with DOAJ eligibility and founder author safeguards unresolved in the draft as filed. Six findings, each marked accepted or argued:
+
+1. DOAJ as a separate eligibility decision: ACCEPTED. DOAJ eligibility is unresolved, not merely deferred. Before any application, document how every research article meets the applicable criteria and obtain clarification on the AI-only backfile and any continuing AI-only route.
+2. Who can stop a founder-authored paper, and the endogeny correction: ACCEPTED, with one clarification argued. Publication of a founder-authored paper requires both a favorable independent handling recommendation and JD final approval; any publication over an adverse recommendation is disclosed on the article. The endogeny rule is corrected in the Governance section above. Clarification: the pilot issue is a disclosed founder issue and is not presented as DOAJ-countable; the cap governs later issues.
+3. Review label verifiable at article level: ACCEPTED. The labels AI peer reviewed and human peer reviewed appear on the article page, the PDF (Portable Document Format), and the repository record, with editorial acceptance recorded separately, panel disagreements and the handling recommendation preserved, and, for DFM, an editor check of the primary evidence behind the most consequential panel objection. Consent and retention terms for external manuscripts are set before unpublished external submissions are sent to any panel service.
+4. Rank external manuscripts by evidence they can present: ACCEPTED. Governed Execution stays first for the Journal of Artificial Intelligence Research (JAIR) only if it shows an original contribution and comparator evidence; the pairing work stays first for the Journal of Systems and Software (JSS) only if a manuscript with a software engineering question, method, and results exists. January 2027 is a preparation target, not a submission promise. The Journal of Systems Science and Information (JSSI) stays on hold, the Journal of Open Source Software (JOSS) stays conditional, and OAgents stays conditional.
+5. Defer Crossref, test preservation in year one: ACCEPTED. Crossref is deferred until a concrete metadata, linking, or distribution need justifies it. Before issue one, one complete article is restored from an independent copy, including PDF, license, review label, correction history, and preprint to accepted version links, with recovery responsibility assigned if the founder is unavailable. Panel usage and editorial hours are counted separately from cash spend.
+6. DFM pilot failure condition: ACCEPTED. Pilot success is a traceable substantive objection carried from report to revision, rejection, or a reasoned decision to proceed; DFM publication alone is not success. If only DFM is ready, its disposition is recorded and the issue is delayed rather than filled. The International Standard Serial Number (ISSN) filing follows a published issue of at least five articles.
+
+No finding was rejected outright. Finding 2 carries the one clarification above on pilot issue counting.
+
 ## Recommendation
 
-Adopt both pathways as filed, sequenced as above: Pathway B Priority 1 submissions prepared in January (subject to the clearance determinations), Pathway A Phase 0 governance in January with the DFM pilot in Q1 on the minimal configuration, and the Crossref and preservation spend decisions deferred to the DOAJ point as the filing proposes. Decline JSSI as an active venue until its terms are verified in writing. The strategy costs, on the verified figures, the domain fee alone in year one if JD elects the minimal configuration and defers the trademark, and it puts no manuscript anywhere that charges a mandatory author fee on the routes chosen.
+Adopt both pathways as filed, as revised by the Advisor review above, sequenced as above: Pathway B Priority 1 submissions prepared in January (subject to the clearance determinations), Pathway A Phase 0 governance in January with the DFM pilot in Q1 on the minimal configuration, and the Crossref and preservation spend decisions deferred to the DOAJ point as the filing proposes. Decline JSSI as an active venue until its terms are verified in writing. The strategy costs, on the verified figures, the domain fee alone in year one if JD elects the minimal configuration and defers the trademark, and it puts no manuscript anywhere that charges a mandatory author fee on the routes chosen.
 
 No costs are incurred, no domains registered, no manuscripts submitted, and nothing published by this assessment. Each of those remains JD's decision on the specific item.
 
