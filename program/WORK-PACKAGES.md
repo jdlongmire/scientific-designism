@@ -72,3 +72,15 @@ Scope: per-issue Internet Archive deposit as a checklist step; Google Scholar co
 ## Dispatch summary
 
 Dispatched and running: WP-A2 and WP-A3 (kept seat dispatches, wake 03:30 EST), WP-B1 Advisor review (same wake), WP-C2 (ITOps handoff sent). Done and verified: WP-A1, WP-A6, WP-C1, WP-C3, WP-C4 setup. Waiting on JD decisions: WP-B2 (manuscript selection), WP-C6 (board names), WP-C8 and WP-C9 (publisher of record, trademark spend), WP-C5 (three criteria open points). Everything else is queued behind those gates in the order shown.
+
+## Repo setup and dispatch ledger (2026-12-20, JD direction 02:25 EST)
+
+This register and the program documents are committed to the journal's public repository, jdlongmire/scientific-designism, under program/ (WORK-PACKAGES.md, ASSESSMENT-DUAL-PUBLICATION.md, SUBMISSION-CRITERIA-DRAFT.md), verified in the repo tree the same night. The workspace copies in scholar-orcid-zenodo-pipeline remain the drafting surface; the repo copies are the public record, refreshed at each status change.
+
+Dispatches in force at setup:
+- WP-A2, WP-A3, WP-B1 (Advisor review): kept seat dispatches 864 and 867; wake run cron seat-codex-reset-wake-2026-12-20 fires 2026-12-20 03:30 EST and reports in the Research and Publication channel.
+- WP-A3 fallback: one-off retry Sunday 2026-12-20 about 2:09 PM CT under the tracked item.
+- WP-C2: build handoff delivered to the Thinx ITOps channel 2026-12-20 (submission 01a29256-1254-7dae-a398-efd3b6df0848).
+- WP-A4 (Google Scholar): next dispatch in the A line, issued when WP-A2 and WP-A3 report, since the Scholar adds cite the completed ORCID record; its execution needs an account session and is not run unattended overnight.
+- WP-C7 (pilot issue): dispatch issues from this channel when WP-C5 criteria are ruled and JD confirms the fifth pilot article; the review sessions themselves are dispatched to thinx-003 at that point, one session per engine per manuscript.
+- WP-C6, WP-C8, WP-C9: no dispatch exists until JD supplies names (C6) and the publisher-of-record and trademark decisions (C8, C9); the packages stand as the prepared record for those decisions.
