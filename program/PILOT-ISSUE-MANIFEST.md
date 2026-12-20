@@ -73,7 +73,7 @@ All five articles are founder-authored, and the founder-paper rule applies to th
 
 For each article, in order:
 
-1. Three governed console sessions are opened on thinx-003, one per panel engine: the three panel engines. Each session receives the dispatch text below with the article's placeholders filled, and nothing else from the editor beyond the manuscript record itself.
+1. Three governed console sessions are opened in governed panel sessions, one per panel engine: the three panel engines. Each session receives the dispatch text below with the article's placeholders filled, and nothing else from the editor beyond the manuscript record itself.
 2. Each engine files one independent written report inside its session. The session record is the review record; the three session IDs are logged against the article in this manifest's working copy when the sessions are opened.
 3. The three reports go to the editorial decision: accept, accept with revisions, revise and resubmit, or decline, with reasons drawn from the reports. JD's final approval is recorded against the decision.
 4. If the decision requires revisions, the author revises on the Zenodo record's next version and the panel re-reviews the revised version in fresh sessions, one per engine, before a final decision.
