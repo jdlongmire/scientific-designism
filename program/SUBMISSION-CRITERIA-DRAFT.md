@@ -47,9 +47,9 @@ Preprint to article mechanics (confirmed for JD, 2026-12-20 02:18 EST): a publis
 
 No institutional letterhead, no funder information (a "no external funding" statement suffices), no prior publication record or citation threshold, and no letters of recommendation. An independent researcher's standing is their ORCID record and the work itself.
 
-## Open points for JD's ruling
+## Open points: dispositions
 
-A. Criterion 4 (author's own clearance statement): keep as a trust-based statement, or require evidence for employer-adjacent work?
-B. Criterion 11 (track consent): is author consent to the AI track the right launch posture, or is the AI track simply the journal's stated method that submission itself accepts?
-C. Criterion 12 (review against stated assumptions): the strongest and most contestable line in the set. It is the journal's founding distinction; it also needs the tightest wording before it goes public.
-D. Criterion 8 (checkability): how far does it reach for theology and philosophy papers, where the artifact may be a formalization or nothing beyond the text?
+A. Criterion 4 (author's own clearance statement): DECIDED under JD's broad latitude grant (2026-12-20), trust-based statement. The journal is not an author's employer compliance office, and an evidence demand would fall hardest on the independent researchers the journal exists for. The statement is recorded and published with the article; a false statement is a retraction ground, which is where the enforcement belongs.
+B. Criterion 11 (track consent): DECIDED under the same grant, both halves. The AI track is the journal's stated method, which submission accepts; and every author receives explicit notice of the track before review begins, with a right to withdraw without prejudice before the first panel session opens. Stated method, noticed in advance, exit preserved.
+C. Criterion 12 (review against stated assumptions): the tightened public wording drafted in POLICIES-DRAFT.md section 6 is ADOPTED as the working text under the same grant and flagged for JD's ratification in the morning report, since the criterion is foundational text and JD's framework reserves normative ratification on the specific text.
+D. Criterion 8 (checkability): settled by the baseline ruling (2026-12-20 02:18 EST). For theology and philosophy papers the Zenodo record itself, plus any formalization deposit, is the checkable artifact; the criterion reaches the text and its apparatus, and no data artifact is required where the work has none.
