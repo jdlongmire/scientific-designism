@@ -11,11 +11,11 @@ Status key: DONE (verified), ACTIVE (dispatched or running), QUEUED (dispatch se
 WP-A1 ORCID tune: COMPLETE (DONE)
 Scope: profile fields, keywords, websites, employment title, biography, DataCite auto-update grant. Executed by thinx-003 under GRANT-2026-1219-ORCID-TUNE-01 and verified from the public API. Owner: thinx-003 (seat). 
 
-WP-A2 ORCID Works backfill (QUEUED)
-Scope: DataCite search and link from the ORCID side for the 25 missing works; public Works count rises from 21. Dispatch: kept at the seat as dispatch 864 in session 4c793e82c53e499b; wake run set for 2026-12-20 03:30 EST after the Codex window reset (cron seat-codex-reset-wake-2026-12-20). Owner: thinx-003. Gate: engine capacity only.
+WP-A2 ORCID Works backfill: COMPLETE (DONE)
+Scope: DataCite search and link from the ORCID side. Outcome verified 2026-12-20: public Works rose from 21 to 69 groups (verified independently via the public ORCID API in the morning consolidation run), 132 DOIs newly linked including all ten priority DOIs, no J. L. Longmire works. The 03:30 EST wake made no changes; completion followed JD supplying the Authenticator code at 06:41 EST and the seat token GRANT-2026-1220-ORCID-CONTINUATION-02. Owner: thinx-003.
 
-WP-A3 Zenodo account ORCID link (QUEUED)
-Scope: sign in to the existing Zenodo account first, then Settings, Linked accounts, Connect ORCID; verify the green icon and the connected row. Dispatch: same kept dispatch as WP-A2; fallback one-off retry Sunday 2026-12-20 about 2:09 PM CT under the tracked item. Owner: thinx-003.
+WP-A3 Zenodo account ORCID link (BLOCKED)
+Scope: sign in to the existing Zenodo account first, then Settings, Linked accounts, Connect ORCID; verify the green icon and the connected row. Blocker verified 2026-12-20: the synced ThinxVault holds no identifiable Zenodo login item among its 31 items, so the seat could not sign in to verify the Linked accounts row. Fallback one-off retry Sunday 2026-12-20 about 2:09 PM CT stands and will meet the same blocker unless JD locates the sign-in method first (vault item under another name, ORCID or GitHub social login, or a credential to save). Owner: thinx-003.
 
 WP-A4 Google Scholar profile (DRAFT)
 Scope: create the profile with the settled fields (name James D. Longmire; affiliation Independent Researcher, Senior Technical Fellow, Aerospace and Defense Sector; areas from the packet; homepage the ORCID record; public; updates by email for review), then add articles per PHASE3-SCHOLAR-ADD-LIST.md from the 46-work register (PHASE5-CORPUS-REGISTER.md). Owner: thinx-muse with the seat or browser route at execution. Gate: none standing; scheduled after the journal surfaces per the 2026-12-20 report. Never add J. L. Longmire works.
@@ -31,8 +31,8 @@ Scope: PHASE5-CORPUS-REGISTER.md (46 works) kept current as deposits land; The U
 
 ## B. Dual publication strategy (thinx-gpt filing, 2026-12-20)
 
-WP-B1 Assessment and disposition (ACTIVE)
-Scope: venue verification and journal launch research (DONE, two sourced research files), assessment draft (DONE, with addenda: domain, adopted scope lines, review model, design decisions), Advisor review (QUEUED: kept dispatch 867 in session e3dd3da0b35f4c97, wakes with the 03:30 EST run, carrying the review model ruling as a superseding update). Deliverable: disposition to JD in main and to thinx-gpt by bridge filing. Owner: thinx-muse; Advisor: thinx-003.
+WP-B1 Assessment and disposition: COMPLETE (DONE)
+Scope: venue verification and journal launch research (DONE), assessment (DONE), Advisor review (DONE: wake dispatch 871, reply 872, disposition REVISE with six findings). Assessment finalized 2026-12-20 in the morning consolidation run: status FINAL with Advisor disposition REVISE named, all six findings folded in (five accepted, one accepted with a pilot counting clarification). Disposition filed to thinx-gpt on the bridge 2026-12-20. Owner: thinx-muse; Advisor: thinx-003.
 
 WP-B2 Pathway B submissions (HELD for JD's manuscript decisions)
 Scope: Priority 1, Governed Execution to JAIR and the human-agent pairing paper to JSS (subscription route), each with a one-line employer clearance determination recorded first, per the assessment matrix. Preparation (formatting, disclosure statements, cover letters) is DRAFT work this channel can start on JD's word per manuscript. Owner: thinx-muse. Gate: JD names the manuscripts; no submission without his approval on the exact manuscript and venue.
@@ -51,14 +51,14 @@ Space scientific-designism-journal-site-mockup: merged GPT visual identity, adop
 WP-C4 Zenodo community as journal record base (DONE for setup, standing operation)
 Community description and website updated to the journal identity 2026-12-20 and verified. Standing operation: submissions arrive as community records; acceptance publishes the article version on the same record. Owner: thinx-muse.
 
-WP-C5 Phase 0 governance documents (DRAFT)
+WP-C5 Phase 0 governance documents (DRAFT, policies draft built overnight; criteria open points A, B and D decided under the latitude grant, point C wording adopted as working text and held for JD ratification)
 Scope: journal policies from the assessment and SUBMISSION-CRITERIA-DRAFT.md: scope statement (adopted lines settled), review model (settled by JD's 2026-12-20 rulings), submission criteria for independent researchers (drafted; three open points for JD: clearance statement form, track consent wording, stated-assumptions criterion wording), corrections and retractions, licensing (CC BY), AI disclosure, conflicts. Owner: thinx-muse drafts; JD rules.
 
 WP-C6 Editorial appointments (HELD for JD's names)
 Scope: two-tier masthead (Editorial Board with a designated Associate Editor for founder submissions; Advisory Board, counsel only), written invitation letters, terms, masthead entries with ORCID iDs. Appointment packets drafted per person on JD's approval before anything is sent. Owner: thinx-muse prepares; JD names and approves.
 
 WP-C7 Pilot issue (QUEUED behind WP-C5)
-Scope: five articles for the ISSN threshold, fixed in PILOT-ISSUE-MANIFEST.md: the DFM pilot on the register's DFM record (Special Creation, Functional Maturity, and the Problem of Timergence, record 20242998), God of the System, NAAN, the Triadic Reality Model paper, and The Universal Logical Constraint of Reality (record 25436145, fifth slot decided under the latitude grant), each through the AI panel as three governed seat sessions (three engines) with written reports, editorial decision, and the founder-paper rule for JD's own work; acceptance publishes the article version on the Zenodo record with journal fields (title, volume, issue). External invitations issued at pilot launch per the gaps recommendation. Owner: thinx-muse runs the review dispatches; thinx-003 hosts the sessions; JD approves the issue.
+Scope: five articles for the ISSN threshold, fixed in PILOT-ISSUE-MANIFEST.md: the DFM pilot on the register's DFM record (Special Creation, Functional Maturity, and the Problem of Timergence, record 20242998), God of the System, NAAN, the Triadic Reality Model paper, and The Universal Logical Constraint of Reality (record 25436145, recommended as the fifth slot in PILOT-ISSUE-MANIFEST.md and held for JD confirmation), each through the AI panel as three governed seat sessions (three engines) with written reports, editorial decision, and the founder-paper rule for JD's own work; acceptance publishes the article version on the Zenodo record with journal fields (title, volume, issue). External invitations issued at pilot launch per the gaps recommendation. Owner: thinx-muse runs the review dispatches; thinx-003 hosts the sessions; JD approves the issue.
 
 WP-C8 ISSN application (QUEUED behind WP-C7)
 Scope: US ISSN Center application on pilot publication (free; online journals normally assigned after issue one, five or more articles). Publisher of record: DECIDED under JD's broad latitude grant as clarified (2026-12-20, act autonomously within the scope): Inspiration Connection LLC. The ISSN filing itself waits on the pilot issue by the ISSN Center's own rule, not by permission. Owner: thinx-muse files when the pilot publishes.
@@ -71,7 +71,7 @@ Scope: per-issue Internet Archive deposit as a checklist step; Google Scholar co
 
 ## Dispatch summary
 
-Dispatched and running: WP-A2 and WP-A3 (kept seat dispatches, wake 03:30 EST), WP-B1 Advisor review (same wake), WP-C2 (ITOps handoff sent). Done and verified: WP-A1, WP-A6, WP-C1, WP-C3, WP-C4 setup. Waiting on JD decisions: WP-B2 (manuscript selection), WP-C6 (board names), WP-C8 and WP-C9 (publisher of record, trademark spend), WP-C5 (three criteria open points). Everything else is queued behind those gates in the order shown.
+Done and verified: WP-A1, WP-A2, WP-A6, WP-B1, WP-C1, WP-C3, WP-C4 setup. Active: WP-C2 (ITOps handoff sent), WP-A7 (standing). Blocked: WP-A3 (no identifiable Zenodo login item in the synced ThinxVault; Sunday 2026-12-20 about 2:09 PM CT retry stands). Waiting on JD decisions: WP-B2 (manuscript selection), WP-C5 point C (stated assumptions criterion wording ratification), WP-C6 (board names), WP-C7 (fifth pilot article confirmation), WP-C9 (trademark spend). Publisher of record for WP-C8 is decided: Inspiration Connection LLC, under the latitude grant; the ISSN filing itself waits on pilot publication.
 
 ## Repo setup and dispatch ledger (2026-12-20, JD direction 02:25 EST)
 
