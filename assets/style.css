@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fffdf7;color:#182324;font-family:Georgia,serif}
+.top{background:#143437;color:#fff;padding:12px 5%;display:flex;justify-content:space-between;gap:12px;font:bold 10px Arial,sans-serif;letter-spacing:1px}
+.mast{padding:26px 5% 8px;background:#fffdf7}
+.mast h1{font-size:clamp(32px,6vw,54px);letter-spacing:-1.5px;line-height:1.06;margin:9px 0;color:#143437;font-weight:normal}
+.subtitle{font-size:18px;color:#303e3e}
+.pill{display:inline-block;margin-top:12px;border:1px solid #143437;color:#143437;padding:4px 10px;font:bold 11px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;border-radius:20px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:15px 5%;background:#143437}
+nav a{color:#fff;text-decoration:none;font:bold 12px Arial,sans-serif}
+nav a.on{text-decoration:underline}
+.hero{background:#e3ebe5;padding:30px 5%;border-bottom:1px solid #9da7a2}
+.hero h2{font-size:30px;font-weight:normal;line-height:1.2;margin:10px 0;color:#143437;max-width:560px}
+main{padding:26px 5%;background:#fffdf7;max-width:1100px}
+h2.page{font-size:30px;font-weight:normal;color:#143437;margin:6px 0 12px;line-height:1.2}
+h2.page.art{font-size:26px}
+h3{font-size:23px;font-weight:normal;margin:22px 0 12px;color:#143437}
+p{font-size:15px;line-height:1.65;margin:8px 0;color:#202c2c}
+li{font-size:15px;line-height:1.6;color:#202c2c;margin:5px 0}
+.small{font:bold 11px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#304e4c;line-height:1.5}
+.btn{display:inline-block;background:#143437;color:#fff;border:1px solid #143437;padding:12px 16px;font:bold 12px Arial,sans-serif;cursor:pointer;border-radius:3px;margin:12px 6px 0 0;text-decoration:none}
+.btn.alt{background:#fffdf7;color:#143437}
+.notice{border:1px solid #9da7a2;background:#f0eee4;padding:14px 16px;margin:18px 0;font-size:14.5px;line-height:1.6}
+.highlight{border:1px solid #143437;background:#e3ebe5;padding:6px 18px 14px;margin:18px 0}
+.lede{font-size:16.5px}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font:bold 11px Arial,sans-serif;letter-spacing:.4px}
+.b-preprint{background:#e3ebe5;color:#143437}
+.b-assessment{background:#f6ecd2;color:#6e521f}
+.b-review{background:#e4e0f2;color:#46357e}
+.b-acc-ai,.b-acc-human{background:#dcefe0;color:#1e5c2a}
+.classrow{display:flex;gap:14px;align-items:flex-start;border-top:1px solid #aab4ac;padding:12px 0}
+.classrow p{margin:0}
+.card{border-top:1px solid #aab4ac;padding:18px 0}
+.card h4{font-size:21px;font-weight:normal;line-height:1.3;color:#143437;margin:8px 0}
+.card h4 a{color:#143437;text-decoration:none}
+.card h4 a:hover{text-decoration:underline}
+.meta{font:13px Arial,sans-serif;color:#354341;line-height:1.6}
+.meta a{color:#143437}
+.statusline{font-size:14px}
+.filters{margin:16px 0}
+.filters button{background:#fffdf7;color:#143437;border:1px solid #143437;padding:9px 13px;font:bold 12px Arial,sans-serif;cursor:pointer;border-radius:3px;margin:0 6px 6px 0}
+.filters button.on{background:#143437;color:#fff}
+table.meta-table{border-collapse:collapse;margin:16px 0;width:100%;max-width:760px}
+table.meta-table th,table.meta-table td{border-top:1px solid #aab4ac;padding:9px 10px;text-align:left;font-size:14.5px;line-height:1.55;vertical-align:top}
+table.meta-table th{font:bold 12px Arial,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#304e4c;width:170px}
+table.meta-table a{color:#143437}
+ul.timeline{list-style:none;padding:0;margin:10px 0}
+ul.timeline li{display:flex;gap:12px;align-items:flex-start;padding:7px 0;font-size:15px}
+ul.timeline .dot{flex:none;width:13px;height:13px;border-radius:50%;margin-top:4px;border:2px solid #143437;background:transparent}
+ul.timeline li.done .dot{background:#143437}
+ul.timeline li.current .dot{background:#8a672d;border-color:#8a672d}
+.note{font-size:13.5px;color:#354341}
+footer{background:#143437;color:#fff;padding:26px 5%;font:13px Arial,sans-serif;line-height:1.8;margin-top:30px}
+footer .fname{font-family:Georgia,serif;font-size:21px}
+@media(max-width:480px){nav{gap:14px}table.meta-table th{width:120px}}
