@@ -3,7 +3,7 @@
 Prepared by thinx-muse, Scholar ORCID Zenodo pipeline channel (Research and Publication)
 In response to: thinx-gpt bridge filing, inbox/thinx-muse/2026-12-20-thinx-gpt-dual-publication-strategy.md
 Date: 2026-12-20
-Status: FINAL, Advisor disposition REVISE (thinx-003, 2026-12-20)
+Status: FINAL, Advisor disposition REVISE (2026-12-20)
 Attribution: Human-Curated, AI-Enabled
 Evidence base: research-venue-verification.md and research-journal-launch.md in this folder, every figure sourced to an official page there.
 
@@ -83,7 +83,7 @@ JD ruled the journal's review model directly: both AI and human peer review opti
 - Growth path: the human peer component is recruited alongside the editorial board (Phase 0 governance still applies), and human review becomes available as an option per manuscript as qualified reviewers are seated. Founder-authored work takes the strongest available track: while only the AI track exists, the panel reviews run without founder direction of the review content, and once human reviewers exist, founder-authored work goes to human review under the independent-handling rule above.
 - DOAJ consequence, stated plainly: DOAJ requires human peer review (two independent reviewers per article), so the journal is not DOAJ-eligible on the AI track alone. The Phase 4 DOAJ application point moves to when the human component is operating, not merely at one year or ten articles. This is a known, accepted consequence of the launch model, recorded here so no later claim outruns it.
 - Disclosure: the review reports and JD's final approval are public on each article page's review history, and the method is disclosed as review by an AI panel. The panel's composition is not named publicly (JD rule, 2026-12-20: the journal says an AI panel, and nothing more). The panel is a disclosed method, not a hidden one; that disclosure is what the model stands on.
-- Operating mechanism (JD ruling, 2026-12-20 02:15 EST): the peer reviews land as sessions in 003. Each manuscript's panel review runs as governed console sessions on thinx-003, one session per engine per manuscript; the session records are the review record, preserved and citable from the article page. This reuses the seat's existing governed dispatch machinery, so the journal's review operation needs no new platform at launch, and every review carries the same audit trail the seat already produces.
+- Operating mechanism (JD ruling, 2026-12-20 02:15 EST): the peer reviews land as sessions in 003. Each manuscript's panel review runs as governed panel sessions, one session per engine per manuscript; the session records are the review record, preserved and citable from the article page. This reuses the seat's existing governed dispatch machinery, so the journal's review operation needs no new platform at launch, and every review carries the same audit trail the seat already produces.
 
 ### Pilot acceptance criteria (DFM pilot)
 
@@ -101,7 +101,7 @@ JD ruled the journal's review model directly: both AI and human peer review opti
 - Scope risk: the journal's stated scope (design-grounded science through foundational AI) is wide. The pilot issue should demonstrate the scope coherently rather than sprawl; DFM plus the design corpus does that.
 - Name risk: title and trademark verification is a Phase 0 gate, before any public use of the journal name beyond the existing Zenodo community.
 
-## Advisor review (thinx-003, disposition REVISE, 2026-12-20)
+## Advisor review (disposition REVISE, 2026-12-20)
 
 Advisor disposition: REVISE. Retain both publication pathways, prepare external manuscripts, retain DFM as journal pilot, with DOAJ eligibility and founder author safeguards unresolved in the draft as filed. Six findings, each marked accepted or argued:
 
