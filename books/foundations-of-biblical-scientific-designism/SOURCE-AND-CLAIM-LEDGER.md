@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.3 | 2026-12-24 | Foundational consolidation and review-response record | HCAE
+Version 0.4 | 2026-12-25 | Comparative predictive attribution and review-response record | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -118,6 +118,30 @@ For each chain, set λ = ln(2)/half-life in inverse Ga, R = exp(λ × 1 Ga) − 
 | 6. Evidential role of revelation | Explicit internal, cross-framework, and shared empirical warrants | Independent exegetical and philosophical review. |
 
 This is a revision response, not editorial acceptance. The Grok review is informal and does not substitute for an independent scholarly or journal review.
+
+## v0.4 comparative predictive attribution
+
+Author direction (2026-12-25): distinguish the predictive achievements of operational science, which are shared where the mechanisms and applicable conditions are shared, from the predictive track record of distinctive historical and ontological models. Explicitly evaluate future discoveries, surprises, symmetric auxiliary flexibility, and broader explanatory scope. Scientific Designism's distinctive geological and fossil claims remain subject to evidential assessment; the achievement of operational naturalism alone does not establish the sufficiency of holistic naturalism.
+
+| ID | Claim or contribution | Category and boundary | Manuscript |
+|---|---|---|---|
+| BSD-C24 | Comparative Predictive Attribution allocates warrant to the premises and mechanisms responsible for predictions. | Methodological exposition; no hard-core amendment. An equal nonzero conditional likelihood gives a likelihood ratio of one between the two specified models. It does not establish equal priors or equal total evidence. | §5.6 |
+| BSD-C25 | Discovering a previously unexamined past trace can corroborate a novel historical prediction. Surprises can motivate productive revisions without being retroactive predictions. | Methodological claim; novelty and independence must be assessed, including withheld-data and pre-discovery status. The Tiktaalik example has retrospective search testimony, not a verified pre-registration record. | §5.7 |
+| BSD-C26 | Both models can revise auxiliaries; the flexibility and independent justification of specific revisions must be assessed consistently. | Comparative methodological argument. No claim that rival models have identical flexibility or empirical track records. | §5.8 |
+| BSD-C27 | Holistic Designism proposes integration of more explanatory targets than a purely operational account, including metaphysical grounding and revealed history. | Comparative scope argument; scope alone does not establish the adequacy or distinctive empirical confirmation of each physical hypothesis. | §5.8 |
+| BSD-C28 | Prediction-attribution and surprise ledger for shared and distinctive premises, novelty, resolution, revision and evidential attribution. | Proposed reporting practice; existing canonical prediction and auxiliary registers remain unchanged. | §6.6 |
+
+### Fossil cases: primary-source scope
+
+| Source | Access and confidence | Allowed use |
+|---|---|---|
+| Daeschler, Shubin and Jenkins (2006), [primary abstract](https://pubmed.ncbi.nlm.nih.gov/16598249/), [DOI](https://doi.org/10.1038/nature04639) | HIGH, original author abstract and metadata inspected, complete paper not accessed. | Discovery of Devonian fossil with a mixture of finned and tetrapod-like characters. No claim of a documented pre-discovery test beyond the separately cited testimony. |
+| Shubin (2018), [Big Brains interview transcript](https://news.uchicago.edu/podcasts/big-brains/discovering-missing-link-neil-shubin) | HIGH for attribution of first-person retrospective search account; no independent contemporaneous pre-registration record inspected. | Researcher recalls targeted search using geological age, sediment type and accessibility; not evidence that every anatomical detail was predicted in advance. |
+| DePalma et al. (2013), [primary article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3732924/), [DOI](https://doi.org/10.1073/pnas.1216534110) | HIGH, primary abstract and opening discussion inspected. | Embedded tyrannosaur tooth and evidence of healed hadrosaur bone; actual interaction and recovery. Absolute chronology requires additional evidence. |
+| Schweitzer et al. (2005), [primary abstract](https://pubmed.ncbi.nlm.nih.gov/15790853/), [DOI](https://doi.org/10.1126/science.1108397) | HIGH, original author abstract and metadata inspected. Complete paper not accessed. | Reported flexible tissue-like structures after demineralization; no attribution of an independently established short age. |
+| Schweitzer et al. (2014, online 2013), [primary abstract](https://pubmed.ncbi.nlm.nih.gov/24285202/), [DOI](https://doi.org/10.1098/rspb.2013.2741) | HIGH, author abstract via indexed search extract and PubMed metadata inspected; full-text direct access encountered a verification wall. | Iron-associated preservation and experimental haemoglobin-related tissue stabilization. Does not verify extrapolation to the entire inferred fossil age; no independent evaluation of all reported methods. |
+
+Source access date 2026-12-25. No original fossil or chemical data were analyzed in this revision. These examples are used to illustrate evidential attribution, not to establish a competing fossil chronology. The programme's P-006 status (partial novelty) and P-001 disposition (known expectation, no predictive priority) were rechecked against the canonical README and PREDICTIONS.md at the blob SHAs already recorded in the ledger. No claim of successful novel prediction was added.
 
 ## Bibliographic development
 
