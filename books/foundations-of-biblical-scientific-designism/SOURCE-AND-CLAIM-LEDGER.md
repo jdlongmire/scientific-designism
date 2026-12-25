@@ -1,10 +1,10 @@
 # Source and claim ledger
 
-Version 0.1 | 2026-12-24 | Development record | HCAE
+Version 0.2 | 2026-12-24 | Full companion manuscript development record | HCAE
 
 ## Canonical sources inspected for this baseline
 
-The references below are primary sources for what the author's research programmes currently state. Reading their repository documents does not independently validate their scientific or philosophical claims.
+The references below are primary sources for what the author's research programmes currently state at the recorded baseline. Reading their repository documents does not independently validate their scientific or philosophical claims.
 
 | Source | Role | Retrieved blob SHA |
 |---|---|---|
@@ -46,11 +46,36 @@ Carry forward the existing programme registers rather than replacing them: [hard
 
 The current programme documents explicitly acknowledge adverse results, gaps and tensions. Prioritize: independently constrained radiogenic daughter inventories and cross-system concordance; ERV model comparison and human–ape residual; stratigraphic sequence and fossil chronology; thermal and hydrological constraints; cosmological temporal model and observations; origin of life and mechanism-specific functional-search capacities; TRT formal and physical bridge obligations. Report canonical statuses as of the actual manuscript freeze. Do not convert a proposal, retrodiction, or unregistered expectation into a confirmed prediction.
 
+## Companion manuscript source verification (v0.2)
+
+The companion manuscript uses primary sources for the limited claims below. HIGH denotes primary text or primary abstract directly inspected for the stated claim, not independent validation of a reported result. The full text and analytical methods of all papers have not been reviewed. No secondary-only evidence is presented as primary.
+
+| Reference | Inspected evidence / confidence | Claim allowed in manuscript |
+|---|---|---|
+| Hume (1779), [Dialogues, Part II, D 2.8–2.9](https://davidhume.org/texts/d/full) | HIGH, original text at Hume Texts Online inspected | Philo's objection to extrapolating from knowledge of house builders to the universe. No claim about Hume's final theological position. |
+| Wigner (1960), [DOI](https://doi.org/10.1002/cpa.3160130102), [primary text](https://math.dartmouth.edu/~matc/MathDrama/reading/Wigner.html) | HIGH, original essay opening inspected, publisher metadata located | The remarkable effectiveness of mathematics and the concern that successful descriptions may not be uniquely determined. No appeal to Wigner as endorsing Christian Designism. |
+| Plantinga (1999), [journal record](https://hrcak.srce.hr/en/101525), [primary article](https://hrcak.srce.hr/file/149625) | HIGH, scanned pp. 51–52 visually inspected; full paper retrieved, not comprehensively reviewed | The distinction between adaptive behavior and truth-directed cognition, and the concern about cognitive reliability on evolutionary naturalism. |
+| Lakatos (1970), [DOI](https://doi.org/10.1017/CBO9781139171434.009), [primary text reprint](https://www.csun.edu/~vcsoc00i/classes/s497f09/s690s08/Lakatos.pdf) | HIGH, reprint p. 183 inspected along with publisher's chapter metadata | Theoretical progress requires novel empirical content; empirical progress requires corroboration of some of that content. Original chapter pp. 91–196; cited reprint pagination differs. |
+| Jaffey et al. (1971), [DOI](https://doi.org/10.1103/PhysRevC.4.1889) | HIGH for numbers in retrieved publisher abstract excerpt; full publisher page failed on direct open and full paper inaccessible in this session. Complete author list cross-checked against [OpenAlex metadata](https://openalex.org/works/W1965858395). | Reported ²³⁵U half-life 7.0381 ± 0.0048 × 10⁸ yr, ²³⁸U half-life 4.4683 ± 0.0024 × 10⁹ yr. No extrapolation beyond values used in explicitly idealized example. |
+| Wetherill (1956), [DOI](https://doi.org/10.1029/TR037i003p00320), [primary PDF](https://www.mantleplumes.org/WebDocuments/Wetherill1956.pdf) | HIGH, original paper opening and equations inspected | Concordance under stated conditions; ordinary methodology addresses initial lead, fractionation and daughter loss. |
+| Mattinson (2005), [DOI](https://doi.org/10.1016/j.chemgeo.2005.03.011) | HIGH for reported method, primary publisher abstract inspected; complete article not reviewed | CA-TIMS is directed at improving dating by addressing lead-loss domains. No independent assessment of all performance claims. |
+| Johnson and Coffin (1999), [primary article](https://pmc.ncbi.nlm.nih.gov/articles/PMC17875/), [DOI](https://doi.org/10.1073/pnas.96.18.10254) | HIGH, primary abstract, introduction and methods excerpts inspected | ERV LTR and orthologous sequence phylogenetic study; multiple forms of molecular evidence and detection of recombination. No numerical assessment of alternative models is reported. |
+
+All access dates 2026-12-24. Confidence in a verified attribution is distinct from confidence in the truth of the attributed proposition. Bibliographic leads not sufficiently verified for v0.2, including a primary Whewell edition, remain research tasks. The paper's definitions of abduction and consilience are descriptive working definitions, not unverified quotations or attributed historical claims.
+
+### Derived and prospective material
+
+- BSD-C14-A: Given a closed system, fixed decay constant and an unspecified initial daughter inventory, the ratio equation is non-identifying for elapsed duration. The algebra in §6.1 is a derived result conditional on the ideal assumptions.
+- Synthetic values were computed with λ = ln(2)/half-life (in inverse Ga), using tᵣ = 1 Ga and T = 0.00005 Ga. For each chain, R = exp(λtᵣ) − 1, R₀ = exp[λ(tᵣ − T)] − 1, and zero-initial recent R = exp(λT) − 1. These are reproducible calculations, not physical sample data.
+- BSD-C14-B: §6.2 is a prospective research protocol. It does not constitute a registered prediction, because the state family, samples, numerical constraints and decision thresholds are not yet specified. Its future tests must be registered in the owning programme.
+- BSD-C14-C: §6.3 is a prospective molecular comparison; no sequence analysis or independent prediction assessment has been completed for this paper.
+- Programme standing: [PREDICTIONS](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/PREDICTIONS.md) blob 1d2683b371b6c72fbe6176a5f5810d9f90d8a904; [FALSIFIERS](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/FALSIFIERS.md) blob 6b26532263ae4895a4a6027096d29b76585fa067; README blob above. P-006 is registered with partial novelty; resolution date 2027-11-15; model tension HC-8; I-0006 and F-002 are load-bearing open issues for functional necessity. Do not substitute the book or companion paper for these records.
+
 ## Bibliographic development
 
 Primary biblical references: Genesis 1–3, 6–9; Exodus 20:11; Psalm 19 and 104; John 1–2; Romans 1, 5 and 8; Colossians 1:15–17; Hebrews 1:1–3 and 11:3; 1 Corinthians 15; Revelation 21–22. These are references, not quotations.
 
-Scholarly source acquisition targets include original works by Aristotle, Aquinas, Hume, Reid, Van Til, Whewell, Popper, Lakatos, Plantinga, and contemporary philosophy of science and mind, alongside the primary empirical literature for each scientific case. These names identify research leads only. No specific passage, edition or page of their works was verified for this baseline. Consult primary sources before attribution; if inaccessible, record the limitation and cite secondary evidence explicitly. Harvard-style entries are admitted only after verification. Track confidence HIGH (verified primary), MEDIUM (secondary with pages), LOW (paraphrase/tertiary), and UNCERTAIN (cannot assess).
+Scholarly source acquisition targets include original works by Aristotle, Aquinas, Hume, Reid, Van Til, Whewell, Popper, Lakatos, Plantinga, and contemporary philosophy of science and mind, alongside the primary empirical literature for each scientific case. These names identify research leads only. The v0.1 baseline did not verify specific passages from these works; v0.2 verified the limited sources recorded above. The other leads remain open. Consult primary sources before attribution; if inaccessible, record the limitation and cite secondary evidence explicitly. Harvard-style entries are admitted only after verification. Track confidence HIGH (verified primary), MEDIUM (secondary with pages), LOW (paraphrase/tertiary), and UNCERTAIN (cannot assess).
 
 Dialogue-derived arguments are treated as author-approved research directions, not independent evidence. AI-generated agreement does not establish scientific truth or scholarly consensus.
 
