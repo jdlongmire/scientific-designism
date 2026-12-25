@@ -2,7 +2,7 @@
 
 **The Foundations of Biblical Scientific Designism**  
 *Toward a Unified Explanatory Architecture of Reality*  
-Version 0.2 | 2026-12-24 | Consolidated development baseline | HCAE
+Version 0.3 | 2026-12-25 | Comparative predictive attribution baseline | HCAE
 
 ## 1. Mandate and audience
 
@@ -10,7 +10,7 @@ Develop a coherent, accessible scholarly account of the relationship among bibli
 
 The intended reader is scientifically literate but need not be a specialist in theology, physics, biology or philosophy. Begin each chapter with a concrete case; define categories before argumentation; expose the relevant assumptions; present the strongest competing accounts; state the result and its limits. Use the ESV for Scripture references, Harvard-style references with verified editions and pages, and plain-language explanations of formal expressions.
 
-Target: 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.3 companion paper has an expanded development target of approximately 12,000–15,000 words before references (minor overage permissible for the integrated review response).
+Target: 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.4 expanded development manuscript is approximately 17,600 words before references, incorporating predictive attribution and fossil case studies. Final manuscript length and compression remain a review-stage editorial decision; the baseline target was 12,000–15,000 words.
 
 ## 2. Governing distinctions
 
@@ -59,8 +59,8 @@ Word counts are targets, not completed text. Five parts total 72,000 words.
 |---|---|---|---:|
 | 13 | Scientific Designism as method | Define mechanism-neutral causal inquiry, distinguish methodological from metaphysical naturalism, establish the shared operational baseline and criteria for admitting agency. | 4,000 |
 | 14 | Historical allocation and provenance | Present explicit rules for ordinary processes, warranted catastrophes, creation processes and initialized states. Work through isotope systems and fossil injury as distinct classes; explain what evidence bears on each. | 4,000 |
-| 15 | Consilience, comparative parsimony and research programmes | Evaluate total independent assumptions, scope, constraints, and auxiliary dependence; discuss Lakatos and severe testing with source-verified scholarship. Distinguish programme maturity from ontological adequacy. | 4,000 |
-| 16 | Making a design hypothesis testable | Develop the graduated warrant framework and a model comparison protocol: candidate parameters, independent constraints, holdouts, uncertainty and sensitivity, prospective predictions, explicit failure conditions, and auditable revision. Show how a DFM model can lose. | 4,000 |
+| 15 | Consilience, comparative parsimony and research programmes | Evaluate total independent assumptions, scope, constraints, and auxiliary dependence; discuss Lakatos and severe testing with source-verified scholarship. Distinguish programme maturity from ontological adequacy; develop Comparative Predictive Attribution, discovery novelty, surprise and symmetric auxiliary accountability. | 4,000 |
+| 16 | Making a design hypothesis testable | Develop the graduated warrant framework and a model comparison protocol: candidate parameters, independent constraints, holdouts, uncertainty and sensitivity, prospective predictions, explicit failure conditions, predictive attribution, and auditable revision. Show how a DFM model can lose. | 4,000 |
 
 ### Part V. Systematic explanatory unification (12,000 words)
 
@@ -86,13 +86,13 @@ The monograph should maintain two complementary comparisons: worldview versus wo
 |---|---|---|
 | BSD-A0 | Architecture, source ledger and paper concept manuscript | Title, scope, ownership, chapter sequence, critical obligations and publication separation recorded. Author approves baseline. |
 | BSD-A1 | Claims and sources | Each intended major claim has a source, warrant type, source-access status and explicit limits. Existing canon checked; conflicts surfaced. |
-| BSD-A2 | Companion paper manuscript | Complete independently readable approximately 12,000–15,000-word consolidated draft, worked methodology and examples, accurate bibliography, strongest rival case and review readiness. |
+| BSD-A2 | Companion paper manuscript | Complete independently readable consolidated draft (v0.4 approximately 17,600 words; compress as appropriate at review), worked methodology and examples, accurate bibliography, strongest rival case and review readiness. |
 | BSD-A3 | Parts I–II manuscript | Ontology and epistemology arguments developed with source verification and philosophical challenge. |
 | BSD-A4 | Parts III–IV manuscript | Theological and scientific distinctions operationalized; existing tests and unresolved obligations faithfully represented. |
 | BSD-A5 | Part V and full synthesis | Cross-chapter traceability, argument consistency, comparative evaluation, glossary and research agenda. |
 | BSD-A6 | Independent assessment and revision | Reviewers evaluate exegesis, philosophy, science, sources and accessibility independently; negative findings and responses retained. |
 | BSD-A7 | Release candidate | Complete citation verification, copyedit, permissions, accessible formats, versioning and author approval before publication. |
 
-The companion paper is the first independent publication milestone, developed before claiming the monograph complete. Book development may continue while the paper is reviewed. Preserve the nine-domain integrated comparison and graduated warrant framework in the monograph; refer technical implementations to the owning programme without creating duplicate registers. Any submission to the journal follows founder-authored independent handling rather than being accepted by placement in this repository.
+The companion paper is the first independent publication milestone, developed before claiming the monograph complete. Book development may continue while the paper is reviewed. Preserve the nine-domain integrated comparison, Comparative Predictive Attribution and graduated warrant framework in the monograph; refer technical implementations to the owning programme without creating duplicate registers. Any submission to the journal follows founder-authored independent handling rather than being accepted by placement in this repository.
 
 HCAE
