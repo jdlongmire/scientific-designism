@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.4 | 2026-12-25 | Comparative predictive attribution and review-response record | HCAE
+Version 0.5 | 2026-12-25 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -142,6 +142,54 @@ Author direction (2026-12-25): distinguish the predictive achievements of operat
 | Schweitzer et al. (2014, online 2013), [primary abstract](https://pubmed.ncbi.nlm.nih.gov/24285202/), [DOI](https://doi.org/10.1098/rspb.2013.2741) | HIGH, author abstract via indexed search extract and PubMed metadata inspected; full-text direct access encountered a verification wall. | Iron-associated preservation and experimental haemoglobin-related tissue stabilization. Does not verify extrapolation to the entire inferred fossil age; no independent evaluation of all reported methods. |
 
 Source access date 2026-12-25. No original fossil or chemical data were analyzed in this revision. These examples are used to illustrate evidential attribution, not to establish a competing fossil chronology. The programme's P-006 status (partial novelty) and P-001 disposition (known expectation, no predictive priority) were rechecked against the canonical README and PREDICTIONS.md at the blob SHAs already recorded in the ledger. No claim of successful novel prediction was added.
+
+## v0.5 review response and evidence audit
+
+The supplied critique addressed coherence and sampled sources. Reviewer identity and independence were not established. This revision records a response to informal criticism. It confers no peer-review status.
+
+| Claim | Argument and warrant | Limitation |
+|---|---|---|
+| BSD-C29 | §§1.4, 2.3 and 2.5 give the premises, ontology and scope of revelational authority. Appendix A carries the register references. | The premises include philosophical and confessional judgments. Repository agreement establishes provenance only. |
+| BSD-C30 | §3.2.1 develops an abductive argument from reasons, physical intelligibility and finite knowers. Genesis 1:26–28 and John 1:1–3 supply the author's theological interpretation. | The inference to unembodied agency needs a defensible account of mind. The naturalist response is a constructed rival. No result is attributed to an unread NAAN manuscript. |
+| BSD-C31 | §5.9 traces dependence through an illustrative sedimentary bed and a conventional rival. | No specimen, measured flow, timescale or discriminating prediction is asserted. |
+| BSD-C32 | §§4.4 and 7.2 distinguish an unmet requirement from partial progress. | Continued failure defeats the proposed scientific allocation method and removes the warrant it might supply for concordance. The theological possibility alone gives no initial ratio. |
+
+### Programme check on 25 December 2026
+
+The hard core (blob db17e4efd173062453d41cfa76f946614c32d018), principles, programme README, DFM, TRT and Biblical WorldModel were checked against the cited sources. The [falsifiers](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/FALSIFIERS.md) (6b26532263ae4895a4a6027096d29b76585fa067) mark F-002 UNMET. The [advancement register](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/ADVANCEMENT.md) (59e3f7990ffcc100c32911100ffe0935c5f06386) gives AD-001 PARTIAL progress. The [open objection](https://github.com/jdlongmire/christian-designism/blob/main/06-issues/open/I-0006-daughter-products-fail-functional-necessity.md) (fd1230170ccc3477ffb655823b9ce4eb6d46b963) concerns the third specimen class. The prediction register remains at the blob recorded above. No new entry, change of status or amendment is made here.
+
+### External citation check on 25 December 2026
+
+The scope below concerns the specific use of each work. HIGH applies to the identified primary passage or report only. A partial inspection leaves unexamined methods and conclusions UNCERTAIN. The earlier entries preserve links and original access details.
+
+| Source | Passage or evidence checked | Scope of support |
+|---|---|---|
+| Aristotle | Physics II.3, four causes | HIGH for the classification |
+| Hume | Dialogues II, D 2.8, house analogy | HIGH for Philo's objection |
+| Newton | General Scholium, pp. 388–389 | HIGH for the appeal to intelligence |
+| Huxley | Agnosticism, formulation of the negative principle | HIGH for withholding certainty |
+| Lightman | Cambridge chapter summary and pp. 35–58 metadata | LOW for historical context. Secondary interpretation, only the summary available. No page-specific conclusion. |
+| Wigner | Essay on mathematics and physical regularities | HIGH for the explanatory question |
+| Plantinga | Journal record and [primary PDF](https://hrcak.srce.hr/file/149625), printed p. 51 | HIGH for the survival and truth question |
+| Tegmark | Abstract and [author text](https://arxiv.org/pdf/0704.0646), discussion of measure | HIGH for mathematical identity and measure difficulty |
+| Lakatos | Primary reprint, discussion of theoretical and empirical progress | HIGH for the distinction |
+| Jaffey et al. | Publisher abstract excerpt, both half-lives | HIGH for reported values only |
+| Wetherill | AGU abstract, primary radiogenic lead and intermediate daughter loss | HIGH for scope of graphical procedure |
+| Mattinson | Publisher abstract excerpt, annealing and partial dissolution | HIGH for intended treatment of Pb loss. No universal efficacy claim. |
+| Johnson and Coffin | Primary article excerpt on retroviral sequences and recombination | HIGH for phylogenetic method |
+| Daeschler et al. | Nature abstract on Arctic Devonian morphology | HIGH for anatomical comparison |
+| Shubin | Chicago transcript on age, rock type and exposure | HIGH for retrospective testimony only |
+| DePalma et al. | Primary article excerpt on tooth and healed bone | HIGH for reported association and survival inference |
+| Schweitzer et al. (2005) | Primary abstract on demineralization and flexible structures | HIGH for reported observation |
+| Schweitzer et al. (2014) | Primary abstract on haemoglobin treatment and tissue stability | HIGH for experimental interval only |
+
+The audit covers all 18 citation uses at the indicated depth. Full-text assessment remains outstanding where only excerpts, abstracts or a summary were accessible. Author and specialist review should assess the studies' methods before extending any inference.
+
+### Reproducibility and editorial check
+
+Recomputing the two decay constants with natural logarithms reproduced all six displayed ratios, twelve interval endpoints and both derivatives in §§6.1 and 6.4. For each tolerance ε, evaluate T at R₀ + ε for the lower bound and R₀ − ε for the upper bound before physical truncation. The exercise uses synthetic inputs throughout.
+
+The abstract and repeated claims in §§6–7 were condensed. The expanded argument brings the draft to about 18,000 words before references. An independent reader should explain how the loss of an indispensable auxiliary propagates, identify the remaining bridge from embodied agency to the Logos and distinguish an unmet criterion from an untested prediction. Length remains an editorial question.
 
 ## Bibliographic development
 
