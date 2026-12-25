@@ -153,6 +153,7 @@ The supplied critique addressed coherence and sampled sources. Reviewer identity
 | BSD-C30 | §3.2.1 develops an abductive argument from reasons, physical intelligibility and finite knowers. Genesis 1:26–28 and John 1:1–3 supply the author's theological interpretation. | The inference to unembodied agency needs a defensible account of mind. The naturalist response is a constructed rival. No result is attributed to an unread NAAN manuscript. |
 | BSD-C31 | §5.9 traces dependence through an illustrative sedimentary bed and a conventional rival. | No specimen, measured flow, timescale or discriminating prediction is asserted. |
 | BSD-C32 | §§4.4 and 7.2 distinguish an unmet requirement from partial progress. | Continued failure defeats the proposed scientific allocation method and removes the warrant it might supply for concordance. The theological possibility alone gives no initial ratio. |
+| BSD-C33 | Abstract, §§1, 7.2 and 8 state the author's purpose of grounding operational science, preserving its achievements and examining both naturalistic and Designist assumptions. | A demonstrated dependency or a quantified measurement requirement can advance inquiry. Neither establishes a competing chronology. This statement of purpose adds no tenth principle. |
 
 ### Programme check on 25 December 2026
 
@@ -189,7 +190,7 @@ The audit covers all 18 citation uses at the indicated depth. Full-text assessme
 
 Recomputing the two decay constants with natural logarithms reproduced all six displayed ratios, twelve interval endpoints and both derivatives in §§6.1 and 6.4. For each tolerance ε, evaluate T at R₀ + ε for the lower bound and R₀ − ε for the upper bound before physical truncation. The exercise uses synthetic inputs throughout.
 
-The abstract and repeated claims in §§6–7 were condensed. The expanded argument brings the draft to about 18,000 words before references. An independent reader should explain how the loss of an indispensable auxiliary propagates, identify the remaining bridge from embodied agency to the Logos and distinguish an unmet criterion from an untested prediction. Length remains an editorial question.
+The abstract and repeated claims in §§6–7 were condensed. The expanded argument brings the draft to about 18,300 words before references. An independent reader should explain how the loss of an indispensable auxiliary propagates, identify the remaining bridge from embodied agency to the Logos and distinguish an unmet criterion from an untested prediction. Length remains an editorial question.
 
 ## Bibliographic development
 
