@@ -2,7 +2,7 @@
 
 **The Foundations of Biblical Scientific Designism**  
 *Toward a Unified Explanatory Architecture of Reality*  
-Version 0.3 | 2026-12-25 | Comparative predictive attribution baseline | HCAE
+Version 0.5 | 2026-12-25 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## 1. Mandate and audience
 
@@ -80,13 +80,21 @@ Word counts are targets, not completed text. Five parts total 72,000 words.
 
 The monograph should maintain two complementary comparisons: worldview versus worldview, and specific physical model versus specific physical model. Shared operational science is not inherently discriminating at worldview level; confirmed historical predictions may discriminate particular origin models. Philosophical plausibility and revelational warrant have their own roles; neither is a substitute for the latter's empirical validation.
 
+### Applying the companion paper in the monograph
+
+Parts I and II should develop the geologist's change of mind (§3.2.1). Give the strongest account of how reasons guide embodied thinkers under naturalism before arguing for the Logos. Explain which premise connects finite agency to a transcendent source and what would weaken that inference.
+
+Parts III and IV should carry one proposed Flood deposit through the four judgments in §5.9. Separate measurements, event attribution, exegesis and implications for the whole account. Apply the same exercise to a conventional chronology. Track how a failed initial-state criterion changes the case for the proposed isotope history.
+
+Part V should report which connections survived the comparison. Count a shared success once. Keep programme identifiers in the cross-references and make the main argument readable without them.
+
 ## 5. Production and verification work plan
 
 | Gate | Artifact | Acceptance condition |
 |---|---|---|
 | BSD-A0 | Architecture, source ledger and paper concept manuscript | Title, scope, ownership, chapter sequence, critical obligations and publication separation recorded. Author approves baseline. |
 | BSD-A1 | Claims and sources | Each intended major claim has a source, warrant type, source-access status and explicit limits. Existing canon checked; conflicts surfaced. |
-| BSD-A2 | Companion paper manuscript | Complete independently readable consolidated draft (v0.4 approximately 17,600 words; compress as appropriate at review), worked methodology and examples, accurate bibliography, strongest rival case and review readiness. |
+| BSD-A2 | Companion paper manuscript | v0.5 draft, about 18,000 words before references. Test whether readers can reconstruct the argument, identify the strongest rival and state the consequences of failed tests without consulting the registers. Independent assessment pending. |
 | BSD-A3 | Parts I–II manuscript | Ontology and epistemology arguments developed with source verification and philosophical challenge. |
 | BSD-A4 | Parts III–IV manuscript | Theological and scientific distinctions operationalized; existing tests and unresolved obligations faithfully represented. |
 | BSD-A5 | Part V and full synthesis | Cross-chapter traceability, argument consistency, comparative evaluation, glossary and research agenda. |
