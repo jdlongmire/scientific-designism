@@ -2,7 +2,7 @@
 
 **Subtitle:** Toward a Unified Explanatory Architecture of Reality  
 **Author:** James D. (JD) Longmire | [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)  
-**Development baseline:** 0.1 | 2026-12-24 | Proposed author project, manuscript in development  
+**Development baseline:** 0.4 | 2026-12-25 | Proposed author project, manuscript in development  
 **Attribution:** Human-Curated, AI-Enabled (HCAE)
 
 ## Purpose
@@ -16,8 +16,8 @@ The monograph integrates existing research. It does not establish a parallel gov
 ## Development artifacts
 
 - [Book architecture](BOOK-ARCHITECTURE.md): intended audience, chapter sequence, argument dependencies, writing plan and review gates.
-- [Source and claim ledger](SOURCE-AND-CLAIM-LEDGER.md): canonical programme inputs, claim categories, unresolved questions, and source-verification plan.
-- [Companion paper](COMPANION-PAPER.md): initial concept manuscript and publication-development plan. It is a draft for expansion and independent review.
+- [Source and claim ledger](SOURCE-AND-CLAIM-LEDGER.md): canonical programme inputs, claim categories, unresolved questions, and external primary-source verification ledger.
+- [Companion paper](COMPANION-PAPER.md): comparative predictive attribution manuscript (approximately 17,600 words before references). Includes the integrated methodological argument, historical natural-philosophy discussion, authority-aligned plausibility, functional suitability, mathematical-universe comparison, graduated warrant framework, synthetic U–Pb sensitivity analysis, prospective research roadmap, comparative predictive attribution, and source-verified fossil examples of discovery, causation and preservation. The source and claim ledger documents the informal review response and remaining independent review obligations.
 
 ## Publication separation
 
