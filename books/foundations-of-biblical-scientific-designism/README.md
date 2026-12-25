@@ -9,7 +9,7 @@
 
 A scholarly monograph, written for thoughtful general readers as well as philosophers, theologians and scientists, develops the foundations of Biblical Scientific Designism (BSD). An independently intelligible companion paper distills its central methodological argument for scholarly scrutiny.
 
-The central thesis: the biblical Christian grounds creation in the Triune God, recognizes intentional agency as a legitimate explanatory category, affirms the genuine causal efficacy of created mechanisms, and pursues progressive explanatory unification under explicit theological, philosophical, mathematical and empirical constraints.
+Biblical Scientific Designism seeks to ground operational science in the Triune God's creation and sustenance of an intelligible world. It preserves established methods and discoveries, examines assumptions and gaps in prevailing naturalistic explanations, and states the obligations its own alternatives must meet. The paper distinguishes progress in clarifying an inference from empirical support for a proposed history.
 
 The monograph integrates existing research. It does not establish a parallel governing charter, replace canonical technical programmes, or claim that their proposed physical models are empirically established. The [Christian Designism charter and registers](https://github.com/jdlongmire/christian-designism) remain the governing source for that programme. [Biblical WorldModel](https://github.com/jdlongmire/biblical-worldmodel), [DFM](https://github.com/jdlongmire/designed-functional-maturity) and [TRT](https://github.com/jdlongmire/triadic-reality-theory) retain their own technical sources of record.
 
@@ -17,7 +17,7 @@ The monograph integrates existing research. It does not establish a parallel gov
 
 - [Book architecture](BOOK-ARCHITECTURE.md): intended audience, chapter sequence, argument dependencies, writing plan and review gates.
 - [Source and claim ledger](SOURCE-AND-CLAIM-LEDGER.md): canonical programme inputs, claim categories, unresolved questions, and external primary-source verification ledger.
-- [Companion paper](COMPANION-PAPER.md) v0.5 develops the case for rational agency, a naturalistic reply and a four-level comparison of explanatory warrant. The nine principles, three fossil examples and synthetic U–Pb calculations remain in the paper. Appendix A identifies the governing records. The manuscript runs approximately 18,000 words before references. Independent scholarly assessment remains outstanding.
+- [Companion paper](COMPANION-PAPER.md) v0.5 develops the case for rational agency, a naturalistic reply and a four-level comparison of explanatory warrant. The nine principles, three fossil examples and synthetic U–Pb calculations remain in the paper. Appendix A identifies the governing records. The manuscript runs approximately 18,300 words before references. Independent scholarly assessment remains outstanding.
 
 ## Publication separation
 
