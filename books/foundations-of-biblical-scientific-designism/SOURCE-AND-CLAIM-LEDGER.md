@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.2 | 2026-12-24 | Full companion manuscript development record | HCAE
+Version 0.3 | 2026-12-24 | Foundational consolidation and review-response record | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -71,11 +71,59 @@ All access dates 2026-12-24. Confidence in a verified attribution is distinct fr
 - BSD-C14-C: §6.3 is a prospective molecular comparison; no sequence analysis or independent prediction assessment has been completed for this paper.
 - Programme standing: [PREDICTIONS](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/PREDICTIONS.md) blob 1d2683b371b6c72fbe6176a5f5810d9f90d8a904; [FALSIFIERS](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/FALSIFIERS.md) blob 6b26532263ae4895a4a6027096d29b76585fa067; README blob above. P-006 is registered with partial novelty; resolution date 2027-11-15; model tension HC-8; I-0006 and F-002 are load-bearing open issues for functional necessity. Do not substitute the book or companion paper for these records.
 
+## v0.3 foundational consolidation
+
+The v0.3 revision responds to an informal Grok review supplied by the author in conversation; its provenance is user-supplied, not an independently run journal review. The author's direction is to evaluate naturalistic presuppositions explicitly, restore the integrated scope of natural philosophy, and develop Biblical Scientific Designism positively on its own foundational commitments. The review's recommendations are used to strengthen the paper without assigning conventional reconstruction presumptive epistemological or ontological authority.
+
+### Additional claims and classification
+
+| ID | Claim or contribution | Category / limits | Manuscript |
+|---|---|---|---|
+| BSD-C16 | Metaphysical-Physical Continuity: physical evidence and metaphysical grounding belong in an integrated inquiry with explicit bridges. | Proposed methodological exposition of HC-1–5; no newly adopted hard-core claim and no deduction of physical law from ontology. | §1.4 |
+| BSD-C17 | Authority-Aligned Model Plausibility: physical evidence, causal capacities, warranted foundational commitments and credible historical information bear on plausibility. | Proposed methodological exposition of revelational priority and the historical reconstruction principle. Distinguish internal confessional reasons, warrant of the authority claim, and shared empirical tests. No implication of equal model likelihood. | §2.5 |
+| BSD-C18 | Functional suitability is distinguishable from functional necessity; layered commissioned systems may be coherently integrated. | Proposed conceptual distinction and qualitative design expectation. Does not resolve F-002; changing the criterion requires owner-programme adjudication. Does not establish quantitative concordance. | §4.4 |
+| BSD-C19 | The whole architecture can be assessed across nine explanatory domains. | Comparative research framework. No quantitative worldview probability assigned or automatic cross-domain evidential transfer. | §5.5 |
+| BSD-C20 | Graduated warrants distinguish conceptual coherence, physical plausibility, correspondence, comparative adequacy, predictive discrimination, and empirical corroboration. | Proposed methodology; no claim of demonstrated alternate chronology. | §6.5 |
+| BSD-C21 | Sensitivity of elapsed time to R₀, R and λ can be derived and applied to synthetic ratio uncertainty. | Analytical result conditional on the idealized closed-system model; exact ratios/half-lives assumed; not sample data. | §6.4 |
+| BSD-C22 | Natural philosophy historically included broader causal questions; modern disciplinary exclusions have a particular institutional history. | Primary historical examples verified; limited secondary context explicitly sourced. No claim that ancient physics and metaphysics were undifferentiated or a single actor caused their separation. | §1.3 |
+| BSD-C23 | A mathematical-universe ontology offers a developed competing account of the relation of mathematics and physical existence. | Primary author text verified; comparative challenges are this paper's questions, not reported refutations. | §2.4 |
+
+The numbered hard core remains canonical: [hard-core.md](https://github.com/jdlongmire/christian-designism/blob/main/02-programme/hard-core.md), inspected blob db17e4efd173062453d41cfa76f946614c32d018. The three new named principles in the manuscript are explanatory formulations, not changes to the governing charter. Historical-Causal Priority and the allocation rules retain their existing scope. The author-approved roadmap does not create, register or revise scientific predictions in other repositories.
+
+### Additional source verification
+
+| Source | Access and confidence | Allowed use |
+|---|---|---|
+| Aristotle, [Physics II.3](https://classics.mit.edu/Aristotle/physics.2.ii.html), trans. Hardie and Gaye | HIGH, primary translated passage and translator identification inspected. | Distinct senses of cause; no claim of doctrinal identity or modern physical correctness. |
+| Newton (1729), [General Scholium](https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00056?end=par4&start=par3), especially pp. 388–392 | HIGH, primary transcription inspected; catalogue metadata confirms 1729 vol. II. Date of addition (1713) corroborated by the [Newton Project Canada historical introduction](https://isaacnewton.ca/newtons-general-scholium/). | Newton explicitly includes reasoning about God from phenomena within natural philosophy, alongside physical inquiry. |
+| Huxley (1889), [Agnosticism](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_34/April_1889/Agnosticism) | HIGH, primary transcription inspected near the account of agnosticism as method. | Huxley's epistemic method and his stated requirement to justify certainty; no claim that he alone instituted scientific naturalism. |
+| Lightman (2022), [The nineteenth-century origins of the problem](https://doi.org/10.1017/9781009047968.004) | LOW for detailed historical reconstruction; publisher summary of secondary historical scholarship inspected, chapter identified as pp. 35–58, full text not inspected. Summary directly supports the limited contextual claim. | Limited context on institutional and intellectual reorganization; not used as primary evidence for Huxley's actual words or as a complete historical account. |
+| Tegmark (2008), [The mathematical universe](https://arxiv.org/abs/0704.0646), [DOI](https://doi.org/10.1007/s10701-007-9186-9) | HIGH, primary author manuscript abstract and Section V.C–D excerpts inspected. Published bibliographic information cross-checked against ADS-indexed record. | Mathematical universe hypothesis, equivalence of mathematical and physical existence in Level IV, proposed computability/decidability restriction. No claim of empirical confirmation or comprehensive review. |
+
+Access date: 2026-12-24. Additional source work on the full history of disciplinary differentiation, structural realism, specific naturalistic theories of consciousness and normativity remains open.
+
+### Calculation reproducibility
+
+For each chain, set λ = ln(2)/half-life in inverse Ga, R = exp(λ × 1 Ga) − 1, and R₀ = exp[λ × (1 − 0.00005) Ga] − 1. The exact perturbation endpoint is T = [ln(1 + R) − ln(1 + R₀ ± ε)]/λ. Equivalently, use T = 0.00005 − ln[1 ± ε/(1 + R₀)]/λ in Ga. Multiply by 10⁹ for years. Both forms were checked for ε = 10⁻⁶, 10⁻⁵ and 10⁻⁴; negative endpoints are analytically possible but physically excluded. Derivatives were checked against the stated closed-system inverse formula. No real-sample data or empirical precision claim is involved.
+
+### Review disposition
+
+| Review recommendation | Response in v0.3 | Outstanding obligation |
+|---|---|---|
+| 1. Pre-register discriminating empirical tests | Six levels of warrant and stronger protocol; ownership roadmap | Derive initial-state rule and actual predictive distribution; register in DFM; biological/cosmological tests in owning programmes. |
+| 2. Tighten progressive versus degenerative criterion | Explicit pre-test conditions, adverse outcomes and allocation revision accounting | Adopt case-specific criteria in canonical registers, with independently inspected evidence. |
+| 3. Separate revelation and scientific auxiliaries | HC-1–11 traceability, source-authority distinction and ownership boundaries | No amendment to current hard core; adjudicate F-002 and I-0006 upstream. |
+| 4. Quantitative and comparative strengthening | Added isotope sensitivity table and developed Tegmark comparison | Full model-specific uncertainty analysis, complete source review, more developed naturalistic alternatives. |
+| 5. External formal review | Explicit technical review readiness and conditions | Qualified independent geochronology/formal-methods and philosophical reviews not yet conducted. |
+| 6. Evidential role of revelation | Explicit internal, cross-framework, and shared empirical warrants | Independent exegetical and philosophical review. |
+
+This is a revision response, not editorial acceptance. The Grok review is informal and does not substitute for an independent scholarly or journal review.
+
 ## Bibliographic development
 
 Primary biblical references: Genesis 1–3, 6–9; Exodus 20:11; Psalm 19 and 104; John 1–2; Romans 1, 5 and 8; Colossians 1:15–17; Hebrews 1:1–3 and 11:3; 1 Corinthians 15; Revelation 21–22. These are references, not quotations.
 
-Scholarly source acquisition targets include original works by Aristotle, Aquinas, Hume, Reid, Van Til, Whewell, Popper, Lakatos, Plantinga, and contemporary philosophy of science and mind, alongside the primary empirical literature for each scientific case. These names identify research leads only. The v0.1 baseline did not verify specific passages from these works; v0.2 verified the limited sources recorded above. The other leads remain open. Consult primary sources before attribution; if inaccessible, record the limitation and cite secondary evidence explicitly. Harvard-style entries are admitted only after verification. Track confidence HIGH (verified primary), MEDIUM (secondary with pages), LOW (paraphrase/tertiary), and UNCERTAIN (cannot assess).
+Scholarly source acquisition targets include original works by Aristotle, Aquinas, Hume, Reid, Van Til, Whewell, Popper, Lakatos, Plantinga, and contemporary philosophy of science and mind, alongside the primary empirical literature for each scientific case. These names identify research leads only. The v0.1 baseline did not verify specific passages from these works; v0.2 and v0.3 verified the limited sources recorded above. The other leads remain open. Consult primary sources before attribution; if inaccessible, record the limitation and cite secondary evidence explicitly. Harvard-style entries are admitted only after verification. Track confidence HIGH (verified primary), MEDIUM (secondary with pages), LOW (paraphrase/tertiary), and UNCERTAIN (cannot assess).
 
 Dialogue-derived arguments are treated as author-approved research directions, not independent evidence. AI-generated agreement does not establish scientific truth or scholarly consensus.
 
