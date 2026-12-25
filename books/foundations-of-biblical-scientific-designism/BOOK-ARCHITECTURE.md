@@ -2,15 +2,15 @@
 
 **The Foundations of Biblical Scientific Designism**  
 *Toward a Unified Explanatory Architecture of Reality*  
-Version 0.3 | 2026-12-25 | Comparative predictive attribution baseline | HCAE
+Version 0.5 | 2026-12-25 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## 1. Mandate and audience
 
-Develop a coherent, accessible scholarly account of the relationship among biblical revelation, foundational ontology, design inference, scientific methodology and historical reconstruction. Preserve the explanatory achievements of established science while examining the metaphysical dependencies and historical assumptions of its competing interpretations.
+Explain how the biblical account of creation grounds the practice of operational science. Preserve its tested methods and findings. Identify the premises connecting a mechanism to a proposed history and that history to a worldview. Examine explanatory gaps in prevailing naturalistic accounts and in the author's alternatives. State what evidence would resolve each gap and what the programme must concede if a proposed explanation fails.
 
 The intended reader is scientifically literate but need not be a specialist in theology, physics, biology or philosophy. Begin each chapter with a concrete case; define categories before argumentation; expose the relevant assumptions; present the strongest competing accounts; state the result and its limits. Use the ESV for Scripture references, Harvard-style references with verified editions and pages, and plain-language explanations of formal expressions.
 
-Target: 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.4 expanded development manuscript is approximately 17,600 words before references, incorporating predictive attribution and fossil case studies. Final manuscript length and compression remain a review-stage editorial decision; the baseline target was 12,000–15,000 words.
+The monograph target is 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.5 companion manuscript runs approximately 18,300 words before references. Its original target was 12,000–15,000 words. Editorial compression remains a review decision.
 
 ## 2. Governing distinctions
 
@@ -80,13 +80,21 @@ Word counts are targets, not completed text. Five parts total 72,000 words.
 
 The monograph should maintain two complementary comparisons: worldview versus worldview, and specific physical model versus specific physical model. Shared operational science is not inherently discriminating at worldview level; confirmed historical predictions may discriminate particular origin models. Philosophical plausibility and revelational warrant have their own roles; neither is a substitute for the latter's empirical validation.
 
+### Applying the companion paper in the monograph
+
+Parts I and II should develop the geologist's change of mind (§3.2.1). Give the strongest account of how reasons guide embodied thinkers under naturalism before arguing for the Logos. Explain which premise connects finite agency to a transcendent source and what would weaken that inference.
+
+Parts III and IV should carry one proposed Flood deposit through the four judgments in §5.9. Separate measurements, event attribution, exegesis and implications for the whole account. Apply the same exercise to a conventional chronology. Track how a failed initial-state criterion changes the case for the proposed isotope history.
+
+Part V should report which connections survived the comparison. Count a shared success once. Keep programme identifiers in the cross-references and make the main argument readable without them.
+
 ## 5. Production and verification work plan
 
 | Gate | Artifact | Acceptance condition |
 |---|---|---|
 | BSD-A0 | Architecture, source ledger and paper concept manuscript | Title, scope, ownership, chapter sequence, critical obligations and publication separation recorded. Author approves baseline. |
 | BSD-A1 | Claims and sources | Each intended major claim has a source, warrant type, source-access status and explicit limits. Existing canon checked; conflicts surfaced. |
-| BSD-A2 | Companion paper manuscript | Complete independently readable consolidated draft (v0.4 approximately 17,600 words; compress as appropriate at review), worked methodology and examples, accurate bibliography, strongest rival case and review readiness. |
+| BSD-A2 | Companion paper manuscript | v0.5 draft, about 18,300 words before references. Test whether readers can reconstruct the argument, identify the strongest rival and state the consequences of failed tests without consulting the registers. Independent assessment pending. |
 | BSD-A3 | Parts I–II manuscript | Ontology and epistemology arguments developed with source verification and philosophical challenge. |
 | BSD-A4 | Parts III–IV manuscript | Theological and scientific distinctions operationalized; existing tests and unresolved obligations faithfully represented. |
 | BSD-A5 | Part V and full synthesis | Cross-chapter traceability, argument consistency, comparative evaluation, glossary and research agenda. |
