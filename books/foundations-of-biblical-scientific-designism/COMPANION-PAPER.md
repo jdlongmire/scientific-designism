@@ -677,11 +677,11 @@ The following identifiers locate the source commitments and their recorded stand
 | HC-1 through HC-5 | The five commitments in §1.4, in order. |
 | HC-6 through HC-11 | Historical commitments summarized in §§7.1 and 7.4. HC-8 concerns a historical Adam. Shared human and ape sequences pose a serious difficulty for the programme's account of separate origins. |
 | F-001 and F-004 | Open challenges concerning internal contradiction and failure of the claimed exegetical warrant respectively (§7.4). |
-| F-002 and I-0006 | Demarcation requirement **UNMET**. The [advancement test](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/ADVANCEMENT.md) across three specimen classes records **PARTIAL** progress. The open daughter-product objection tests the provisional necessity rule (§§4.4 and 7.2). Accelerated decay is excluded from the retained account. |
+| F-002 and I-0006 | Demarcation requirement **UNMET**. The [advancement test](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/ADVANCEMENT.md) across three specimen classes records **PARTIAL** progress. The open daughter-product objection tests the provisional necessity rule (§§4.4 and 7.2). Accelerated decay is excluded from the retained account. |
 | P-001 | Mantle water associated with ringwoodite. Status **KNOWN**, priority withdrawn. |
 | P-006 | Registered foamy-virus exogenization test in nonhuman lineages. Novelty **PARTIAL**. Resolution date 15 November 2027. This test cannot settle the human origins question (§6.3). |
 
-See the [falsifiers](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/FALSIFIERS.md), [daughter-product objection](https://github.com/jdlongmire/christian-designism/blob/main/06-issues/open/I-0006-daughter-products-fail-functional-necessity.md) and [prediction register](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/PREDICTIONS.md) for the exact conditions. The identifiers P1 through P6 in §6 label procedural steps within this paper.
+See the [falsifiers](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/FALSIFIERS.md), [daughter-product objection](https://github.com/jdlongmire/biblical-christian-designism/blob/main/06-issues/open/I-0006-daughter-products-fail-functional-necessity.md) and [prediction register](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/PREDICTIONS.md) for the exact conditions. The identifiers P1 through P6 in §6 label procedural steps within this paper.
 
 | Work stream | Owning programme | Required next artifact |
 |---|---|---|
@@ -694,7 +694,7 @@ See the [falsifiers](https://github.com/jdlongmire/christian-designism/blob/main
 
 ### Programme sources
 
-- Christian Designism, [Hard core](https://github.com/jdlongmire/christian-designism/blob/main/02-programme/hard-core.md) and [revelational and historical principles](https://github.com/jdlongmire/christian-designism/blob/main/01-charter/christian-designism-principles.md), current repository text inspected 2026-12-24.
+- Christian Designism, [Hard core](https://github.com/jdlongmire/biblical-christian-designism/blob/main/02-programme/hard-core.md) and [revelational and historical principles](https://github.com/jdlongmire/biblical-christian-designism/blob/main/01-charter/christian-designism-principles.md), current repository text inspected 2026-12-24.
 - Designed Functional Maturity, [Programme README](https://github.com/jdlongmire/designed-functional-maturity), current default-branch text inspected 2026-12-24.
 - Biblical WorldModel, [Programme README](https://github.com/jdlongmire/biblical-worldmodel/blob/main/README.md), current repository text inspected 2026-12-24.
 - Longmire, J.D. (2026) [Triadic Reality Theory programme README](https://github.com/jdlongmire/triadic-reality-theory/blob/main/README.md), current repository text inspected 2026-12-24.
