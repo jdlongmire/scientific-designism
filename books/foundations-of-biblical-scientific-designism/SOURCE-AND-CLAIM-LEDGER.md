@@ -8,15 +8,15 @@ The references below are primary sources for what the author's research programm
 
 | Source | Role | Retrieved blob SHA |
 |---|---|---|
-| [Christian Designism README](https://github.com/jdlongmire/christian-designism/blob/main/README.md) | Current programme standing, registers, unresolved tests | 70259d414b24a48f2994152a7b66724105489b35 |
-| [Revelational and historical principles](https://github.com/jdlongmire/christian-designism/blob/main/01-charter/christian-designism-principles.md) | Canonical principles and God of the System Thesis | 54391a8b0fc0a5f9d87df4652f58246fbb8a636b |
-| [Programme repository index](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/REPOSITORIES.md) | Ownership boundary | bf3d42e2e2a88eb045c3866d5c578ec2effb15dc |
+| [Christian Designism README](https://github.com/jdlongmire/biblical-christian-designism/blob/main/README.md) | Current programme standing, registers, unresolved tests | 70259d414b24a48f2994152a7b66724105489b35 |
+| [Revelational and historical principles](https://github.com/jdlongmire/biblical-christian-designism/blob/main/01-charter/christian-designism-principles.md) | Canonical principles and God of the System Thesis | 54391a8b0fc0a5f9d87df4652f58246fbb8a636b |
+| [Programme repository index](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/REPOSITORIES.md) | Ownership boundary | bf3d42e2e2a88eb045c3866d5c578ec2effb15dc |
 | [Biblical WorldModel README](https://github.com/jdlongmire/biblical-worldmodel/blob/main/README.md) | Integration architecture and source-of-truth boundaries | 515b0b9fc3c24b314d433dc491fc777d0f08aab9 |
 | [DFM README](https://github.com/jdlongmire/designed-functional-maturity) | Phased deployment, coherent initialization, constraints and ordinary prospective physics | 6ddec04f7099103054f01692d19347b953fb5b3e |
 | [TRT README](https://github.com/jdlongmire/triadic-reality-theory/blob/main/README.md) | Candidate foundational ontology and open proof obligations | 10ee70778a7c60774f5d6b18300bd80d6c945a72 |
 | [Journal process](https://github.com/jdlongmire/scientific-designism/blob/main/process.html) | Founder-authored independent handling and review labels | 9523e70400218b42ec61c927ed858595ee4b6451 |
 
-NAAN is identified in the author's research context as a BWM-associated line. Its exact canonical manuscript path was not established by this session's repository searches; locate and read the current manuscript before Chapter 4 drafting. Do not create a duplicate foundational document by inference.
+| NAAN (Necessity Argument Against Naturalism) | Section 2 of [The Naturalist Trilemma](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/the-naturalist-trilemma.md) in jdlongmire/oddxian-apologetics | NAAN is an argument inside that document, not a standalone repository or file. Identity verified 2026-12-26. |
 
 The source ledger tracks theological commitments as author/programme commitments. Scientific claims require relevant independent primary evidence, including evidence adverse to the position.
 
@@ -42,7 +42,7 @@ The source ledger tracks theological commitments as author/programme commitments
 
 ## Severe-test and source priorities
 
-Carry forward the existing programme registers rather than replacing them: [hard core](https://github.com/jdlongmire/christian-designism/blob/main/02-programme/hard-core.md), [predictions](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/PREDICTIONS.md), [auxiliaries](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/AUXILIARIES.md), [falsifiers](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/FALSIFIERS.md).
+Carry forward the existing programme registers rather than replacing them: [hard core](https://github.com/jdlongmire/biblical-christian-designism/blob/main/02-programme/hard-core.md), [predictions](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/PREDICTIONS.md), [auxiliaries](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/AUXILIARIES.md), [falsifiers](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/FALSIFIERS.md).
 
 The current programme documents explicitly acknowledge adverse results, gaps and tensions. Prioritize: independently constrained radiogenic daughter inventories and cross-system concordance; ERV model comparison and human–ape residual; stratigraphic sequence and fossil chronology; thermal and hydrological constraints; cosmological temporal model and observations; origin of life and mechanism-specific functional-search capacities; TRT formal and physical bridge obligations. Report canonical statuses as of the actual manuscript freeze. Do not convert a proposal, retrodiction, or unregistered expectation into a confirmed prediction.
 
@@ -69,7 +69,7 @@ All access dates 2026-12-24. Confidence in a verified attribution is distinct fr
 - Synthetic values were computed with λ = ln(2)/half-life (in inverse Ga), using tᵣ = 1 Ga and T = 0.00005 Ga. For each chain, R = exp(λtᵣ) − 1, R₀ = exp[λ(tᵣ − T)] − 1, and zero-initial recent R = exp(λT) − 1. These are reproducible calculations, not physical sample data.
 - BSD-C14-B: §6.2 is a prospective research protocol. It does not constitute a registered prediction, because the state family, samples, numerical constraints and decision thresholds are not yet specified. Its future tests must be registered in the owning programme.
 - BSD-C14-C: §6.3 is a prospective molecular comparison; no sequence analysis or independent prediction assessment has been completed for this paper.
-- Programme standing: [PREDICTIONS](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/PREDICTIONS.md) blob 1d2683b371b6c72fbe6176a5f5810d9f90d8a904; [FALSIFIERS](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/FALSIFIERS.md) blob 6b26532263ae4895a4a6027096d29b76585fa067; README blob above. P-006 is registered with partial novelty; resolution date 2027-11-15; model tension HC-8; I-0006 and F-002 are load-bearing open issues for functional necessity. Do not substitute the book or companion paper for these records.
+- Programme standing: [PREDICTIONS](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/PREDICTIONS.md) blob 1d2683b371b6c72fbe6176a5f5810d9f90d8a904; [FALSIFIERS](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/FALSIFIERS.md) blob 6b26532263ae4895a4a6027096d29b76585fa067; README blob above. P-006 is registered with partial novelty; resolution date 2027-11-15; model tension HC-8; I-0006 and F-002 are load-bearing open issues for functional necessity. Do not substitute the book or companion paper for these records.
 
 ## v0.3 foundational consolidation
 
@@ -88,7 +88,7 @@ The v0.3 revision responds to an informal Grok review supplied by the author in 
 | BSD-C22 | Natural philosophy historically included broader causal questions; modern disciplinary exclusions have a particular institutional history. | Primary historical examples verified; limited secondary context explicitly sourced. No claim that ancient physics and metaphysics were undifferentiated or a single actor caused their separation. | §1.3 |
 | BSD-C23 | A mathematical-universe ontology offers a developed competing account of the relation of mathematics and physical existence. | Primary author text verified; comparative challenges are this paper's questions, not reported refutations. | §2.4 |
 
-The numbered hard core remains canonical: [hard-core.md](https://github.com/jdlongmire/christian-designism/blob/main/02-programme/hard-core.md), inspected blob db17e4efd173062453d41cfa76f946614c32d018. The three new named principles in the manuscript are explanatory formulations, not changes to the governing charter. Historical-Causal Priority and the allocation rules retain their existing scope. The author-approved roadmap does not create, register or revise scientific predictions in other repositories.
+The numbered hard core remains canonical: [hard-core.md](https://github.com/jdlongmire/biblical-christian-designism/blob/main/02-programme/hard-core.md), inspected blob db17e4efd173062453d41cfa76f946614c32d018. The three new named principles in the manuscript are explanatory formulations, not changes to the governing charter. Historical-Causal Priority and the allocation rules retain their existing scope. The author-approved roadmap does not create, register or revise scientific predictions in other repositories.
 
 ### Additional source verification
 
@@ -157,7 +157,7 @@ The supplied critique addressed coherence and sampled sources. Reviewer identity
 
 ### Programme check on 25 December 2026
 
-The hard core (blob db17e4efd173062453d41cfa76f946614c32d018), principles, programme README, DFM, TRT and Biblical WorldModel were checked against the cited sources. The [falsifiers](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/FALSIFIERS.md) (6b26532263ae4895a4a6027096d29b76585fa067) mark F-002 UNMET. The [advancement register](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/ADVANCEMENT.md) (59e3f7990ffcc100c32911100ffe0935c5f06386) gives AD-001 PARTIAL progress. The [open objection](https://github.com/jdlongmire/christian-designism/blob/main/06-issues/open/I-0006-daughter-products-fail-functional-necessity.md) (fd1230170ccc3477ffb655823b9ce4eb6d46b963) concerns the third specimen class. The prediction register remains at the blob recorded above. No new entry, change of status or amendment is made here.
+The hard core (blob db17e4efd173062453d41cfa76f946614c32d018), principles, programme README, DFM, TRT and Biblical WorldModel were checked against the cited sources. The [falsifiers](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/FALSIFIERS.md) (6b26532263ae4895a4a6027096d29b76585fa067) mark F-002 UNMET. The [advancement register](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/ADVANCEMENT.md) (59e3f7990ffcc100c32911100ffe0935c5f06386) gives AD-001 PARTIAL progress. The [open objection](https://github.com/jdlongmire/biblical-christian-designism/blob/main/06-issues/open/I-0006-daughter-products-fail-functional-necessity.md) (fd1230170ccc3477ffb655823b9ce4eb6d46b963) concerns the third specimen class. The prediction register remains at the blob recorded above. No new entry, change of status or amendment is made here.
 
 ### External citation check on 25 December 2026
 

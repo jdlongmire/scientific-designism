@@ -11,7 +11,7 @@ A scholarly monograph, written for thoughtful general readers as well as philoso
 
 Biblical Scientific Designism seeks to ground operational science in the Triune God's creation and sustenance of an intelligible world. It preserves established methods and discoveries, examines assumptions and gaps in prevailing naturalistic explanations, and states the obligations its own alternatives must meet. The paper distinguishes progress in clarifying an inference from empirical support for a proposed history.
 
-The monograph integrates existing research. It does not establish a parallel governing charter, replace canonical technical programmes, or claim that their proposed physical models are empirically established. The [Christian Designism charter and registers](https://github.com/jdlongmire/christian-designism) remain the governing source for that programme. [Biblical WorldModel](https://github.com/jdlongmire/biblical-worldmodel), [DFM](https://github.com/jdlongmire/designed-functional-maturity) and [TRT](https://github.com/jdlongmire/triadic-reality-theory) retain their own technical sources of record.
+The monograph integrates existing research. It does not establish a parallel governing charter, replace canonical technical programmes, or claim that their proposed physical models are empirically established. The [Biblical Christian Designism charter and registers](https://github.com/jdlongmire/biblical-christian-designism) remain the governing source for that programme. [Biblical WorldModel](https://github.com/jdlongmire/biblical-worldmodel), [DFM](https://github.com/jdlongmire/designed-functional-maturity) and [TRT](https://github.com/jdlongmire/triadic-reality-theory) retain their own technical sources of record.
 
 ## Development artifacts
 
