@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.5 | 2026-12-25 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.6 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -191,6 +191,42 @@ The audit covers all 18 citation uses at the indicated depth. Full-text assessme
 Recomputing the two decay constants with natural logarithms reproduced all six displayed ratios, twelve interval endpoints and both derivatives in §§6.1 and 6.4. For each tolerance ε, evaluate T at R₀ + ε for the lower bound and R₀ − ε for the upper bound before physical truncation. The exercise uses synthetic inputs throughout.
 
 The abstract and repeated claims in §§6–7 were condensed. The expanded argument brings the draft to about 18,300 words before references. An independent reader should explain how the loss of an indispensable auxiliary propagates, identify the remaining bridge from embodied agency to the Logos and distinguish an unmet criterion from an untested prediction. Length remains an editorial question.
+
+## v0.6 emergence and compositional accountability
+
+The Chapter 9 working draft consolidates methodology developed and author-approved for capture on 26 December 2026. It is a methodological exposition within Foundations, not a canonical charter amendment and not an addition to the numbered hard core. Dialogue-derived formulation is author-approved research direction, not independent empirical evidence.
+
+| Claim | Argument and warrant | Limitation |
+|---|---|---|
+| BSD-C34 | Emergent Explanatory Sufficiency distinguishes generative capacity, generative sufficiency and historical actuality. | Compatibility or architectural illumination does not by itself establish discriminating evidence for design. |
+| BSD-C35 | Probabilistic Accountability requires proportionate evidence for accessibility, likelihood, inevitability and sufficiency claims. | Exact distributions are not required for every historical proposition; unjustified distributions cannot support extreme probability claims. |
+| BSD-C36 | Organizational Preconditions and Constraint Accounting identify enabling architecture and explanatory contribution of constraints. | Constraint accounting does not by itself prove design or settle foundational grounding. |
+| BSD-C37 | Experimental Agency Accounting requires intelligent contributions in experiments to receive independently warranted natural equivalents before historical transfer. | Researcher presence does not invalidate an experiment; faithful environmental simulation remains legitimate. |
+| BSD-C38 | Multilevel Organizational Sufficiency scales explanatory burden with cumulative architecture and interlayer dependencies. | JCVI-syn3A is a minimized modern organism, not a demonstrated first-life architecture or minimum possible life. |
+| BSD-C39 | Compositional Accountability distinguishes separate constituent satisfaction from joint systemic satisfaction, formally and probabilistically. | Successive stages, environmental transitions and cumulative retention may address incompatibilities if causal continuity and accessibility are established. |
+| BSD-C40 | Demonstrated Agency gives intelligent agency positive abductive relevance as an empirically demonstrated organizational cause. | Human engineering difficulty does not prove universal necessity, identify the originating agent or replace independent warrant. |
+| BSD-C41 | Intervention significance extends intervention counting through causal indispensability, informational contribution, functional specificity, natural substitutability, historical accessibility, environmental reproducibility and cumulative integration. | Rubric is proposed methodology; scoring published studies requires explicit criteria, independent review and sensitivity analysis. |
+
+### External source scope for v0.6
+
+| Source | Passage or evidence checked | Scope of support |
+|---|---|---|
+| Keefe and Szostak (2001) | Four unrelated ATP-binding proteins selected from approximately \(6\times10^{12}\) random-sequence proteins | Demonstrated functional sequences under laboratory selection; not cellular integration or historical pathway |
+| Lincoln and Joyce (2009) | Cross-replicating RNA enzymes, sustained amplification and competition | Demonstrated replication capacity in a supplied experimental system; not origin of the system |
+| Hazen et al. (2007) | Functional information defined relative to function, threshold and configuration space | Measurement framework; rarity alone does not establish intentionality or historical accessibility |
+| Turing (1952); Castets et al. (1990) | Reaction-diffusion pattern formation under specified conditions | Conditional pattern generation; not general biological functionality |
+| Gibson et al. (2010) | Synthetic genome transplanted into recipient cell | Genome synthesis and control within preexisting cellular machinery |
+| Hutchison et al. (2016) | Initial minimal design nonviable; three further design-synthesis-testing cycles produced JCVI-syn3.0, 473 genes | Iterative intelligent correction in genomic minimization; not de novo cellular construction |
+| Pelletier et al. (2021) | Seven genes required together for normal division, four then encoding membrane-associated proteins of unknown function | Interdependence in minimized modern cell |
+| Thornburg et al. (2022) | JCVI-syn3A whole-cell model, 493 genes, 452 protein-coding genes, 175 metabolic reactions, approximately 2,000 genetic-information-process reactions, over 7,000 reactions overall | Architectural scale of minimized modern cell; not first-life reconstruction |
+| Thaxton, Bradley and Olsen (1984) | Chapter 6, plausibility and investigator interference | Historical methodological treatment; design-oriented source, not neutral consensus |
+| Richert (2018) | Manual intervention and reporting intervention frequency in prebiotic chemistry | Field-internal methodological acknowledgment |
+| White and Rimmer (2025) | Do-nothing chemistry, rate constants and geochemical network modeling | Proposed route toward intervention-independent plausibility assessment |
+
+### Calculation status
+
+Protein sequence-space values use \(N=20^n\) and were recomputed. Cumulative conditional-probability values use the chain rule under explicitly hypothetical equal conditional probabilities. They are sensitivity illustrations, not empirical abiogenesis estimates. Intersection formulation \(V=\bigcap_iF_i\) and \(P(V)\leq\min_iP(F_i)\) require no independence assumption. Quantifier distinction \(\forall i\,\exists x\,F_i(x)\nRightarrow\exists x\,\forall i\,F_i(x)\) is a formal result.
+
 
 ## Bibliographic development
 
