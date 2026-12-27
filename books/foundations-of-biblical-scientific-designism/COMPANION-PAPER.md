@@ -154,7 +154,7 @@ The principle distinguishes three comparisons. Within a confessional framework, 
 
 **Revealed Causal Priority** gives an event or cause that Scripture identifies priority in the author's reconstruction. Its reach ends where the warrant of the text ends. In John 2 the narrative identifies the source of the wine. It specifies no isotope ratios. A reader who questions an allocation can therefore ask four separate questions. What does the text say? What has the interpreter inferred? What was measured? What history connects the proposed event to the measurement? A revision must identify which answer changed and preserve the adverse evidence.
 
-The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 are methodological expositions, not amendments to the numbered hard core.
+The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed in v0.7 are methodological expositions, not amendments to the numbered hard core.
 
 | Principle | Function in this paper |
 |---|---|
@@ -205,6 +205,8 @@ Emergence also has positive significance within Scientific Designism. Intrinsic 
 
 Physical possibility, mechanistic sufficiency, probabilistic accessibility and historical actuality are distinct obligations. Any proposed generative process offered as a sufficient historical explanation must provide evidence proportionate to claims concerning accessibility, likelihood, inevitability or sufficiency under relevant physical, temporal, material and environmental constraints. Appeals to self-organization, selection, cumulative retention or unknown constraints must establish availability, effectiveness and causal relevance at the stages invoked. Correcting an unrealistic improbability calculation does not establish probabilistic adequacy of the competing explanation.
 
+Historical reachability states the resulting question directly. If \(X_t\) is the state of a proposed developing system, \(V\) the set of viable integrated configurations, \(T\) the available interval and \(H\) the proposed historical model, the relevant quantity is \(P_H(\exists t\leq T:X_t\in V)\). This formulation accommodates multiple pathways, sequential development, retention, environmental transitions, degradation and selection without assuming simultaneous assembly.
+
 Probabilistic accountability does not require an exact numerical probability for every historical proposition. Independent observations, causal traces, experimental results and successful retrodictions can constrain competing histories. Where probability distributions cannot be independently justified, assertions of either overwhelming improbability or effective inevitability exceed the demonstrated evidence. Time supplies duration and probability characterizes possible outcomes. Neither possesses foresight, intention or organizational agency.
 
 #### 3.1.3 Organizational Preconditions and Constraint Accounting
@@ -227,7 +229,9 @@ Explanatory burden scales with cumulative architecture and dependencies between 
 
 Constituent achievements do not entail systemic sufficiency. If \(F_i(x)\) means configuration \(x\) satisfies functional requirement \(i\), then \(\forall i\,\exists x\,F_i(x)\) does not entail \(\exists x\,\forall i\,F_i(x)\). Likewise, positive probability for each requirement does not entail positive probability for their intersection. Compatibility, causal coordination, environmental continuity, temporal sequencing, preservation, functional integration and cumulative probabilistic accessibility require separate account.
 
-The fallacy of composition attributes constituent capabilities to an integrated whole without establishing sufficiency of their relationships. Compositional agency concerns the causal origin of those relationships. Having established capabilities of the constituent parts, the standing question is what possesses causal adequacy to compose, coordinate and sustain them as a functioning whole. The full treatment is consolidated in the [Chapter 9 working draft](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md).
+The fallacy of composition attributes constituent capabilities to an integrated whole without establishing sufficiency of their relationships. The quantifier expression also exposes a related but distinguishable quantifier-interchange error. Synchronic integration concerns compatibility within an existing system; diachronic integration concerns historical accessibility of the transitions producing it. Compositional agency concerns the causal origin of those relationships. Intelligent agency can also coordinate present conditions according to anticipated future functional requirements, preserving intermediates whose utility is delayed. Competing pathways may supply non-anticipatory retention through alternative function, neutral persistence, stabilization, exaptation, selection or shared mechanisms, each requiring contextual assessment.
+
+Adamala and Szostak (2013) supply a worked application. Citrate protected fatty-acid vesicles from magnesium disruption, permitted nonenzymatic RNA copying inside model protocells and reduced magnesium-catalyzed RNA degradation. The experiment genuinely reduced a synchronic incompatibility. Historical accessibility of citrate or an equivalent chelator, activated nucleotides, encapsulated templates, growth, division and sustained copying remains a diachronic question. The full treatment is consolidated in the [Chapter 9 working draft](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md).
 
 
 ### 3.2 Physical causal scope and the positive case for intelligence
@@ -687,6 +691,7 @@ The Author remains the ultimate authority. Human reconstructions remain corrigib
 
 ## References
 
+- Adamala, K. and Szostak, J.W. (2013) ‘Nonenzymatic template-directed RNA synthesis inside model protocells’, *Science*, 342(6162), pp. 1098–1100. [doi:10.1126/science.1241888](https://doi.org/10.1126/science.1241888).
 - Aristotle (n.d.) *Physics*, Book II, chapter 3, English translation by R.P. Hardie and R.K. Gaye. [Internet Classics Archive, primary text](https://classics.mit.edu/Aristotle/physics.2.ii.html). Cited by book and chapter, rather than edition page.
 - Daeschler, E.B., Shubin, N.H. and Jenkins, F.A., Jr. (2006) ‘A Devonian tetrapod-like fish and the evolution of the tetrapod body plan’, *Nature*, 440(7085), pp. 757–763. [doi:10.1038/nature04639](https://doi.org/10.1038/nature04639); [primary abstract](https://pubmed.ncbi.nlm.nih.gov/16598249/).
 - DePalma, R.A., II, Burnham, D.A., Martin, L.D., Rothschild, B.M. and Larson, P.L. (2013) ‘Physical evidence of predatory behavior in Tyrannosaurus rex’, *Proceedings of the National Academy of Sciences*, 110(31), pp. 12560–12564. [doi:10.1073/pnas.1216534110](https://doi.org/10.1073/pnas.1216534110); [primary article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3732924/).

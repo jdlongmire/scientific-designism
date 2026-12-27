@@ -2,7 +2,7 @@
 
 **Subtitle:** Toward a Unified Explanatory Architecture of Reality  
 **Author:** James D. (JD) Longmire | [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)  
-**Development baseline:** 0.6 | 2026-12-26 | Proposed author project, manuscript in development  
+**Development baseline:** 0.7 | 2026-12-26 | Proposed author project, manuscript in development  
 **Attribution:** Human-Curated, AI-Enabled (HCAE)
 
 ## Purpose
@@ -17,8 +17,8 @@ The monograph integrates existing research. It does not establish a parallel gov
 
 - [Book architecture](BOOK-ARCHITECTURE.md): intended audience, chapter sequence, argument dependencies, writing plan and review gates.
 - [Source and claim ledger](SOURCE-AND-CLAIM-LEDGER.md): canonical programme inputs, claim categories, unresolved questions, and external primary-source verification ledger.
-- [Companion paper](COMPANION-PAPER.md) v0.6 develops the case for rational agency, a naturalistic reply, a four-level comparison of explanatory warrant and the emergence-accountability principles in §3.1.1–§3.1.5. Three fossil examples and synthetic U–Pb calculations remain in the paper. Appendix A identifies the governing records. Independent scholarly assessment remains outstanding.
-- [Chapter 9 working draft](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) consolidates Emergent Explanatory Sufficiency, Probabilistic Accountability, Organizational Preconditions, Constraint Accounting, Experimental Agency Accounting, Multilevel Organizational Sufficiency, Compositional Accountability and Demonstrated Agency.
+- [Companion paper](COMPANION-PAPER.md) v0.7 develops the case for rational agency, a naturalistic reply, a four-level comparison of explanatory warrant and the emergence-accountability principles in §3.1.1–§3.1.5. Three fossil examples and synthetic U–Pb calculations remain in the paper. Appendix A identifies the governing records. Independent scholarly assessment remains outstanding.
+- [Chapter 9 working draft](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) consolidates Emergent Explanatory Sufficiency, Probabilistic Accountability and Historical Reachability, Organizational Preconditions, Constraint Accounting, Experimental Agency Accounting, Multilevel Organizational Sufficiency, Compositional Accountability, Demonstrated Agency and Anticipatory Coordination, with a worked application to Adamala and Szostak model protocells.
 
 ## Publication separation
 

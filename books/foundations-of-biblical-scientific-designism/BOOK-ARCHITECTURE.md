@@ -2,7 +2,7 @@
 
 **The Foundations of Biblical Scientific Designism**  
 *Toward a Unified Explanatory Architecture of Reality*  
-Version 0.6 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.7 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## 1. Mandate and audience
 
@@ -10,7 +10,7 @@ Explain how the biblical account of creation grounds the practice of operational
 
 The intended reader is scientifically literate but need not be a specialist in theology, physics, biology or philosophy. Begin each chapter with a concrete case; define categories before argumentation; expose the relevant assumptions; present the strongest competing accounts; state the result and its limits. Use the ESV for Scripture references, Harvard-style references with verified editions and pages, and plain-language explanations of formal expressions.
 
-The monograph target is 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.5 companion manuscript ran approximately 18,300 words before references; v0.6 adds the emergence methodology in §3.1.1–§3.1.5 and a consolidated Chapter 9 working draft. Its original target was 12,000–15,000 words. Editorial compression remains a review decision.
+The monograph target is 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.5 companion manuscript ran approximately 18,300 words before references; v0.6 added the emergence methodology in §3.1.1–§3.1.5 and a consolidated Chapter 9 working draft; v0.7 restructures Chapter 9 into §§9.1–9.12, adds historical reachability, anticipatory coordination and the Adamala and Szostak protocell application. Its original target was 12,000–15,000 words. Editorial compression remains a review decision.
 
 ## 2. Governing distinctions
 
@@ -48,7 +48,7 @@ Word counts are targets, not completed text. Five parts total 72,000 words.
 
 | Ch. | Title | Argument and deliverable | Target |
 |---|---|---|---:|
-| 9 | Systems, constraints and emergence | Develop Emergent Explanatory Sufficiency, Probabilistic Accountability, Organizational Preconditions, Constraint Accounting, Experimental Agency Accounting, Multilevel Organizational Sufficiency, Compositional Accountability and Demonstrated Agency. Use snowflake and cell, minimal-cell architecture, synthetic biology and prebiotic-chemistry intervention as worked cases. Distinguish emergence from origins and constituent capability from systemic sufficiency. Working draft: [Chapter 9](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md). | 4,000 |
+| 9 | Systems, constraints and emergence | Develop Emergent Explanatory Sufficiency, Probabilistic Accountability, Organizational Preconditions, Constraint Accounting, Experimental Agency Accounting, Multilevel Organizational Sufficiency, Compositional Accountability and Demonstrated Agency. Use snowflake and cell, minimal-cell architecture, synthetic biology, prebiotic-chemistry intervention and Adamala and Szostak model protocells as worked cases. Distinguish synchronic from diachronic integration and formulate historical reachability. Distinguish emergence from origins and constituent capability from systemic sufficiency. Working draft: [Chapter 9](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md). | 4,000 |
 | 10 | Designed Functional Maturity | Present the canonical phased-deployment model, coherent pre-seeding, functional suitability versus necessity, boundary states, retrodictive versus historical age, and the Cana precedent. Distinguish state initialization from fabricated events. | 4,000 |
 | 11 | Creational goodness and corruption | Examine Genesis 1–3, Romans 5 and 8, Isaiah 11 and restoration; distinguish biological turnover, mortality, destructive relationships, and moral evil; mark original harmony as theological synthesis where inferential. | 4,000 |
 | 12 | Special creation and genuine natural history | Present six terrestrial days, pre-Fall chronological latitude, historical Adam, actual post-Fall/Flood history, adaptation, and the Day Four candidate temporal model. State empirical constraints and unresolved chronology. | 3,000 |
@@ -94,7 +94,7 @@ Part V should report which connections survived the comparison. Count a shared s
 |---|---|---|
 | BSD-A0 | Architecture, source ledger and paper concept manuscript | Title, scope, ownership, chapter sequence, critical obligations and publication separation recorded. Author approves baseline. |
 | BSD-A1 | Claims and sources | Each intended major claim has a source, warrant type, source-access status and explicit limits. Existing canon checked; conflicts surfaced. |
-| BSD-A2 | Companion paper manuscript | v0.6 draft, about 19,300 words before references. Test whether readers can reconstruct the argument, identify the strongest rival and state the consequences of failed tests without consulting the registers. Independent assessment pending. |
+| BSD-A2 | Companion paper manuscript | v0.7 draft, about 19,400 words before references. Test whether readers can reconstruct the argument, identify the strongest rival and state the consequences of failed tests without consulting the registers. Independent assessment pending. |
 | BSD-A3 | Parts I–II manuscript | Ontology and epistemology arguments developed with source verification and philosophical challenge. |
 | BSD-A4 | Parts III–IV manuscript | Theological and scientific distinctions operationalized; existing tests and unresolved obligations faithfully represented. |
 | BSD-A5 | Part V and full synthesis | Cross-chapter traceability, argument consistency, comparative evaluation, glossary and research agenda. |
