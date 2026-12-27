@@ -3,7 +3,7 @@
 *From systemic grounding to empirically accountable causal explanation*
 
 James D. (JD) Longmire | [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)  
-**Version:** 0.9 | Standalone foundations and comparative explanatory warrant | 2026-12-26  
+**Version:** 0.11 | Standalone foundations and comparative explanatory warrant | 2026-12-26  
 **Status:** Author development draft following informal critique. Independent scholarly review remains outstanding. Neither submitted nor accepted.  
 Human-Curated, AI-Enabled (HCAE)
 
@@ -154,7 +154,7 @@ The principle distinguishes three comparisons. Within a confessional framework, 
 
 **Revealed Causal Priority** gives an event or cause that Scripture identifies priority in the author's reconstruction. Its reach ends where the warrant of the text ends. In John 2 the narrative identifies the source of the wine. It specifies no isotope ratios. A reader who questions an allocation can therefore ask four separate questions. What does the text say? What has the interpreter inferred? What was measured? What history connects the proposed event to the measurement? A revision must identify which answer changed and preserve the adverse evidence.
 
-The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.10 are methodological expositions, not amendments to the numbered hard core.
+The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.11 are methodological expositions, not amendments to the numbered hard core.
 
 | Principle | Function in this paper |
 |---|---|
@@ -213,7 +213,7 @@ Probabilistic accountability does not require an exact numerical probability for
 
 #### 3.1.3 Organizational Preconditions and Constraint Accounting
 
-Chemical-biological suitability concerns antecedent material capacities: carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis jointly facilitate terrestrial functions under specified conditions. Alternatives, multidimensional robustness and compensation prevent simple necessity or numerical fine-tuning claims. The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) and [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develop the assessment; Chapter 9 §9.4.1 integrates it.
+Chemical-biological suitability concerns antecedent material capacities: carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis jointly facilitate terrestrial functions under specified conditions. Synthetic genetic polymers prevent simple backbone-necessity claims; alternative solvents remain theoretical and silicon primary scaffolds are judged implausible in assessed environments (Petkowski, Bains and Seager 2020; Pinheiro et al. 2012; Ball 2017). The Functional Specificity and Operational Robustness Hypothesis predicts specific molecular relationships within robust, compensatory integrated systems, distinct from unguided origin accessibility. The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) and [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develop the assessment; Chapter 9 §9.4.1 integrates it.
 
 Every demonstrated instance of physical self-organization operates within governing relationships, material properties, initial conditions, boundary conditions and available resources. Mathematical demonstration that organization follows from those conditions establishes conditional generative capacity. Historical accessibility of the conditions, their probabilistic adequacy and their foundational grounding are additional obligations.
 

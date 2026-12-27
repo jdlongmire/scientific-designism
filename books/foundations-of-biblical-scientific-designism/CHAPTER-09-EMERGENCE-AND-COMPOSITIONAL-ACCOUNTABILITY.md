@@ -1,9 +1,9 @@
 # Emergence, compositional accountability and demonstrated agency
 
 **Foundations of Biblical Scientific Designism, Chapter 9**  
-Version 0.10 | 2026-12-26 | Review draft incorporating BSD-CBS-20261226-01 | Human-Curated, AI-Enabled (HCAE)
+Version 0.11 | 2026-12-26 | Correction draft after Opus scholarly review; development baseline only | Human-Curated, AI-Enabled (HCAE)
 
-For the concise argument see [companion paper §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence). The [claim ledger](SOURCE-AND-CLAIM-LEDGER.md#chapter-9-evidence-map) links BSD-C34–C50 to evidence and limits.
+For the concise argument see [companion paper §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence). The [claim ledger](SOURCE-AND-CLAIM-LEDGER.md#chapter-9-evidence-map) links BSD-C34–C51 to evidence and limits.
 
 ## 9.1 The Principle of Emergent Explanatory Sufficiency
 
@@ -49,7 +49,7 @@ Three rules guide comparisons throughout the chapter.
 
 A snowflake preserves traces of its growth conditions in its branches. A reproducing cell also passes on components that help its descendants build and maintain their own machinery. Explaining the shape of a crystal tests a theory of growth. Explaining cellular continuity requires an account of how the capacity for growth and reproduction survives division.
 
-Keefe and Szostak (2001) recovered four apparently unrelated adenosine triphosphate (ATP)-binding proteins from about six trillion random-sequence proteins. **Status (BSD-C34, BSD-C36).** The selection assay establishes binding in that library. Its yield cannot estimate the frequency of cells.
+Keefe and Szostak (2001) recovered four apparently unrelated adenosine triphosphate (ATP)-binding proteins from about six trillion random-sequence proteins and concluded functional proteins appear about as frequently in random libraries as in equivalent RNA libraries. **Status (BSD-C34, BSD-C36).** Recoverable function frequency for that assay must be read beside raw sequence-space counts; neither estimates cell frequency.
 
 Lincoln and Joyce (2009) demonstrated amplification and competition between cross-replicating ribonucleic acid (RNA) enzymes without proteins. **Status (BSD-C34, BSD-C37).** Replication was conditional on supplied enzymes and substrates. The experiment leaves their historical origin open.
 
@@ -103,9 +103,11 @@ A constraint can improve one function while impairing another. The citrate examp
 
 ### 9.4.1 Chemical-biological suitability
 
-**Antecedent suitability** means that material constraints facilitate life-related functions before a particular historical pathway is specified. Carbon scaffolding, aqueous chemistry, phosphate charge, hydrogen bonding, amphiphile compartments and metal catalysis display extensive joint compatibility in terrestrial biology (BSD-C47). Suitability is conditional: water supports hydrophobic assembly and proton transfer while competing with hydrogen bonds and hydrolysing polymers; phosphate aids retention while creating supply and activation obligations; magnesium promotes RNA chemistry while promoting cleavage and membrane disruption.
+**Antecedent suitability** means properties of matter that hold independently of existing life and facilitate specified life-related functions. It must be separated from fit produced by evolutionary adaptation to available chemistry. Carbon scaffolding (Petkowski, Bains and Seager 2020), aqueous chemistry (Ball 2017), phosphate charge (Westheimer 1987; Toner and Catling 2020), hydrogen bonding, amphiphile compartments and metal catalysis display extensive joint compatibility in terrestrial biology (BSD-C47). Suitability is conditional: water supports hydrophobic assembly and proton transfer while competing with hydrogen bonds and hydrolysing polymers; phosphate aids retention while creating supply and activation obligations; magnesium promotes RNA chemistry while promoting cleavage and membrane disruption. Adaptation, observer selection and physical necessity remain competing explanations.
 
-Observed suitability, perturbation sensitivity, joint compatibility and quantitative fine-tuning are distinct. Alternative solvents, silicon chemistry and synthetic genetic polymers prevent simple necessity claims (BSD-C48). Robustness is multidimensional and compensating mechanisms repeatedly widen apparently narrow windows (BSD-C49). A numerical fine-tuning claim requires a defined target, accessible alternatives, justified measure, dependency structure and compensating variations; none follows from separate sensitivities alone (BSD-C50).
+Observed suitability, perturbation sensitivity, joint compatibility and quantitative fine-tuning are distinct. Synthetic genetic polymers (Pinheiro et al. 2012) prevent simple genetic-backbone necessity claims; proposed alternative solvents (Benner, Ricardo and Carrigan 2004) remain theoretical. Silicon is the main scaffold alternative examined, and Petkowski, Bains and Seager (2020) judge primarily silicon-based life implausible in assessed environments (BSD-C48). Robustness is multidimensional and compensating mechanisms repeatedly widen apparently narrow windows (BSD-C49). A numerical fine-tuning claim requires a defined target, accessible alternatives, justified measure, dependency structure and compensating variations; none follows from separate sensitivities alone (BSD-C50).
+
+**Functional Specificity and Operational Robustness Hypothesis (BSD-C51).** Grounded in the God of the System Thesis, Designed Functional Maturity, creational dynamism and the multiplication mandate (Genesis 1:22, 28), Biblical Scientific Designism predicts functionally specific molecular relationships embedded within comparatively robust, compensatory and environmentally tolerant integrated systems. Precision is expected where function requires specificity; flexibility where sustained operation requires resilience. Operational robustness is distinct from unguided origin accessibility. Broad operating windows support the auxiliary hypothesis only where they exceed independently specified necessity, observer-selection, adaptation and alternative-architecture expectations. Where comparative expectations remain unconstrained, suitability is non-discriminating.
 
 The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) records source scope and counterevidence. The [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develops comparative tests. Section 9.9 applies the distinction to magnesium, citrate, membranes and copying.
 
@@ -227,6 +229,7 @@ Each factor includes prior successes and the opportunities allowed by the model.
 | 10 | 0.349 | $9.77\times10^{-4}$ | $10^{-10}$ |
 | 50 | $5.15\times10^{-3}$ | $8.88\times10^{-16}$ | $10^{-50}$ |
 | 100 | $2.66\times10^{-5}$ | $7.89\times10^{-31}$ | $10^{-100}$ |
+
 A shared cause can radically change the product. If two requirements each have probability 0.5, independence gives a joint probability of 0.25. If the same switch satisfies both, the conditional probability of the second given the first is 1 and the joint probability is 0.5. Mutually exclusive requirements give zero.
 
 Use the table to identify which conditional estimates need evidence. Splitting one event into more steps leaves its probability unchanged when the factors are correctly recomputed. For alternative routes, evaluate their union and account for overlaps. The rows describe no measured origin pathway.
@@ -347,9 +350,11 @@ The experiment did not establish a unique replacement schedule or a particular n
 
 ### What later studies changed
 
-**Citrate supply (BSD-C46).** Ritson (2021) reported about 20% citrate yield from 5 mM oxaloacetate under one set of photochemical conditions and about 4% from malate after 24 hours of irradiation in a separate experiment. This establishes candidate production chemistry. Yield is a fraction of starting material. It does not establish the concentration delivered to a vesicle.
+**Citrate supply (BSD-C46).** Ritson (2021) reported about 20% citrate yield from 5 mM oxaloacetate, at most about 1 mM before losses, and about 4% from malate after 24 hours. Adamala and Szostak used four equivalents of citrate against 50 mM magnesium, about 200 mM, roughly 200 times higher. Ritson also detected no citrate with 25 mM hydrosulfide in the oxaloacetate reaction. Candidate production therefore leaves concentration, shared-condition compatibility and delivery unresolved.
 
-**Compartment continuity (BSD-C44, BSD-C45).** Toparlak et al. (2023) showed that mixed cyclophospholipid and fatty-acid vesicles could grow and divide in magnesium citrate while retaining encapsulated nucleic acids. The formulation also permitted nucleotide uptake and nonenzymatic primer extension. This resolves part of the compatibility problem for that membrane composition. Retaining a molecule through division and copying its sequence across generations remain distinct tests.
+**Compartment continuity (BSD-C44, BSD-C45).** Toparlak et al. (2023) note chelator-stabilized fatty-acid protocells are incapable of growth and division. Mixed cyclophospholipid vesicles could grow and divide in magnesium citrate while retaining nucleic acids, but better formulations retained only about 50% of contents after 48 hours, division required compositionally different feeder vesicles, and encapsulated copying used a single activated nucleotide. Retaining a molecule through division and copying its sequence across generations remain distinct tests.
+
+**RNA inheritance.** Papastavrou, Horning and Joyce (2024) report polymerase-ribozyme replication of a hammerhead ribozyme through repeated replication and selection. Attwater et al. (2025) report exponential replication of both strands of double-stranded RNAs under pH and freeze-thaw cycles. Neither demonstrates autonomous self-replication in a protocell; both narrow the inheritance gap.
 
 **RNA supply (BSD-C36, BSD-C39).** Zhang et al. (2025) coupled oligonucleotide activation to both nonenzymatic and ribozyme-catalyzed ligation in the same reaction environment. This reduces the need to posit a separate transfer between those operations. The study does not establish that its chemistry runs within the dividing vesicles studied by Toparlak and colleagues.
 
@@ -364,7 +369,7 @@ The experiment did not establish a unique replacement schedule or a particular n
 
 ## 9.10 The Argument from Demonstrated Agency
 
-The *a fortiori* question concerns comparative warrant. If investigators draw on foresight and extensive knowledge to coordinate a reduced biological system, how much explanatory weight should we give those capacities when considering the origin of biological organization?
+The *a fortiori* inference is explicit: if embodied investigators, dependent on antecedent biological organization and extensive knowledge, require substantial informational and organizational resources to modify or boot reduced cellular systems within living cells, then an account of originating integrated biological organization must identify causal capacities of at least comparable explanatory adequacy, whether intelligent or unguided. The bridging premise is comparative causal adequacy, not engineering difficulty alone. Every known agent is embodied; analogy to transcendent agency therefore requires independent warrant, including revelational warrant where claimed, and cannot rest on laboratory difficulty. Historical-causal priority gives independently warranted chemistry its hearing; agency enters through the Biblical World Model and comparative performance, not as a substitute for mechanism.
 
 Engineering difficulty measures the demands of a particular task on particular agents. It cannot establish historical impossibility. Simplifying a modern cell and developing from simpler precursors involve different starting points, constraints and possible routes. Unguided cumulative pathways remain live candidates. Selection shifts the inquiry to the origin and persistence of heritable differences that affect reproduction and to the contribution of selection at each relevant stage.
 
@@ -392,7 +397,9 @@ The [book architecture](BOOK-ARCHITECTURE.md) introduces Triadic Reality Theory 
 
 Under the God of the System Thesis (§9.2), God sustains the order within which matter interacts and people act. Genesis 1:26–28 grounds the Christian understanding of human beings as bearers of God’s image. Human beings use their own biological capacities to investigate the conditions that make those capacities possible. This theological account gives human creativity a place within creation while leaving particular historical proposals open to empirical challenge.
 
-Triadic Reality Theory (TRT) distinguishes logical constraint, informational potential and actualization. Self-organization describes transformations within an actualized and rationally constrained physical order. Logical constraint alone does not entail a particular chemistry, set of constants or system of interaction relationships. Contingency and grounding therefore remain foundational considerations, while independently derived empirical constraints must discriminate competing historical accounts.
+Triadic Reality Theory (TRT) distinguishes informational representability, fundamental action, and representable, actualizable and actual states. Logical constraint in TRT is a necessary filter, distinct from chemical constraint in §9.4. TRT supplies interpretation and conceptual grammar; it derives no chemical claim and gives no empirical support to suitability findings. Contingency and grounding remain foundational considerations, while independently derived empirical constraints must discriminate competing historical accounts.
+
+Applying §9.5 symmetrically to special creation: physical possibility is confessed under divine agency rather than demonstrated by mechanism; mechanistic sufficiency is not specified in ordinary physical terms; probabilistic accessibility is unknown under a stochastic model; historical actuality rests on revelational and theological warrant, assessed in the Biblical World Model. Unknown remains unknown.
 
 ### Limitations and Open Obligations
 
@@ -434,7 +441,7 @@ Pinheiro, Vitor B., et al. 2012. Synthetic genetic polymers capable of heredity 
 
 Petkowski, Janusz J., William Bains, and Sara Seager. 2020. On the potential of silicon as a building block for life. *Life* 10: 84. doi:10.3390/life10060084.
 
-Benner, Steven A. 2004. Is there a common chemical model for life in the universe? *Current Opinion in Chemical Biology* 8: 672-689. doi:10.1016/j.cbpa.2004.10.003.
+Benner, Steven A., Alonso Ricardo, and Matthew A. Carrigan. 2004. Is there a common chemical model for life in the universe? *Current Opinion in Chemical Biology* 8: 672-689. doi:10.1016/j.cbpa.2004.10.003.
 
 Ball, Philip. 2017. Water is an active matrix of life for cell and molecular biology. *Proceedings of the National Academy of Sciences* 114: 13327-13335. doi:10.1073/pnas.1703781114.
 
@@ -469,3 +476,7 @@ Turing, Alan M. 1952. The chemical basis of morphogenesis. *Philosophical Transa
 White, Skyla B., and Paul B. Rimmer. 2025. Do-nothing prebiotic chemistry: Chemical kinetics as a window into prebiotic plausibility. *Accounts of Chemical Research* 58: 1-10.
 
 Zhang, S. J., X. Jia, S. DasGupta and J. W. Szostak. 2025. Potentially prebiotic isocyanide activation chemistry drives RNA assembly. *Chemical Communications* 61: 13920–13923. [doi:10.1039/D5CC03937A](https://doi.org/10.1039/D5CC03937A).
+
+Papastavrou, Nikolaos, David P. Horning, and Gerald F. Joyce. 2024. RNA polymerase ribozyme replication. *Proceedings of the National Academy of Sciences* 121. doi:10.1073/pnas.2321592121.
+
+Attwater, James, et al. 2025. Exponential replication of double-stranded RNA. *Nature Chemistry*. doi:10.1038/s41557-025-01830-y.
