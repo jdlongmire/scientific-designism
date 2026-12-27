@@ -1,9 +1,9 @@
 # Emergence, compositional accountability and demonstrated agency
 
 **Foundations of Biblical Scientific Designism, Chapter 9**  
-Version 0.9 | 2026-12-26 | Final manuscript for independent review | Human-Curated, AI-Enabled (HCAE)
+Version 0.10 | 2026-12-26 | Review draft incorporating BSD-CBS-20261226-01 | Human-Curated, AI-Enabled (HCAE)
 
-For the concise argument see [companion paper §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence). The [claim ledger](SOURCE-AND-CLAIM-LEDGER.md#chapter-9-evidence-map) links BSD-C34–C46 to evidence and limits.
+For the concise argument see [companion paper §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence). The [claim ledger](SOURCE-AND-CLAIM-LEDGER.md#chapter-9-evidence-map) links BSD-C34–C50 to evidence and limits.
 
 ## 9.1 The Principle of Emergent Explanatory Sufficiency
 
@@ -100,6 +100,14 @@ Constraints perform explanatory work. When a proposed generative mechanism relie
 Their physical realization, specificity, availability, persistence, and causal contribution must be identified at the appropriate explanatory level. Where governing constraints systematically favor production of functionally integrated organization, their organizational contribution constitutes a legitimate subject of foundational inquiry.
 
 A constraint can improve one function while impairing another. The citrate example in §9.9 shows why both effects should enter a single assessment.
+
+### 9.4.1 Chemical-biological suitability
+
+**Antecedent suitability** means that material constraints facilitate life-related functions before a particular historical pathway is specified. Carbon scaffolding, aqueous chemistry, phosphate charge, hydrogen bonding, amphiphile compartments and metal catalysis display extensive joint compatibility in terrestrial biology (BSD-C47). Suitability is conditional: water supports hydrophobic assembly and proton transfer while competing with hydrogen bonds and hydrolysing polymers; phosphate aids retention while creating supply and activation obligations; magnesium promotes RNA chemistry while promoting cleavage and membrane disruption.
+
+Observed suitability, perturbation sensitivity, joint compatibility and quantitative fine-tuning are distinct. Alternative solvents, silicon chemistry and synthetic genetic polymers prevent simple necessity claims (BSD-C48). Robustness is multidimensional and compensating mechanisms repeatedly widen apparently narrow windows (BSD-C49). A numerical fine-tuning claim requires a defined target, accessible alternatives, justified measure, dependency structure and compensating variations; none follows from separate sensitivities alone (BSD-C50).
+
+The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) records source scope and counterevidence. The [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develops comparative tests. Section 9.9 applies the distinction to magnesium, citrate, membranes and copying.
 
 ## 9.5 Probabilistic Accountability and Historical Reachability
 
@@ -345,6 +353,13 @@ The experiment did not establish a unique replacement schedule or a particular n
 
 **RNA supply (BSD-C36, BSD-C39).** Zhang et al. (2025) coupled oligonucleotide activation to both nonenzymatic and ribozyme-catalyzed ligation in the same reaction environment. This reduces the need to posit a separate transfer between those operations. The study does not establish that its chemistry runs within the dividing vesicles studied by Toparlak and colleagues.
 
+| Result | Shared conditions | Transfer still required |
+|---|---|---|
+| Adamala and Szostak copying | Fatty-acid vesicles, magnesium-citrate, activated monomer, primer-template | Citrate delivery, substrate supply, complete replication, inheritance |
+| Ritson citrate formation | Photochemical precursor chemistry | Concentration, persistence, transport into vesicles, coexistence with copying |
+| Toparlak growth/division | Cyclophospholipid mixtures in magnesium-citrate | Coupled genome replication and lineage selection |
+| Zhang activation/ligation | Shared aqueous activation environment | Membrane compatibility, reagent accumulation, protocell coupling |
+
 **Overall assessment.** Candidate citrate formation and several joint functions have experimental support. The studies reviewed here leave the link between supply and sustained inheritance unresolved. A discriminating test would track the concentration, losses and by-products of an independently supported source through delivery to vesicles, then measure copying and inheritance across divisions. A successful test would strengthen the case for that route. Failure would constrain the tested conditions.
 
 ## 9.10 The Argument from Demonstrated Agency
@@ -395,7 +410,7 @@ Triadic Reality Theory (TRT) distinguishes logical constraint, informational pot
 | Explanatory Allocation (§9.2) | Which causal category appropriately addresses the phenomenon? |
 | Historical-Causal Priority (§9.2) | Which historically warranted causes deserve priority? |
 | Emergent Explanatory Sufficiency (§9.1–9.3) | How far does the demonstrated generative capacity extend? |
-| Organizational Preconditions (§9.4) | What enabling architecture does the account presuppose? |
+| Organizational Preconditions and Chemical-Biological Suitability (§9.4–9.4.1) | What enabling architecture and antecedent material suitability does the account presuppose? |
 | Experimental Agency Accounting (§9.8–9.9) | What organizational contributions did intelligent agency supply? |
 | Explanatory Constraint Accounting (§9.4) | What explanatory contribution do those constraints make? |
 | Probabilistic Accountability (§9.5) | Is the proposed pathway reasonably accessible? |
@@ -403,13 +418,25 @@ Triadic Reality Theory (TRT) distinguishes logical constraint, informational pot
 | Compositional Accountability (§9.7) | What composes constituent achievements into a viable whole? |
 | Explanatory Evasion (§9.2) | Has an explanatory obligation been concealed or displaced? |
 
-The protocell case shows how the assessment changes with the evidence. Citrate altered a chemical constraint. A different membrane formulation extended the set of compatible functions. Each result changes the question that a historical account must answer.
+Chemical-biological suitability adds a foundational dimension: constraints can facilitate integrated operation before any particular pathway is established, while alternatives, robustness and compensation limit necessity and numerical rarity claims. The protocell case shows how the assessment changes with the evidence. Citrate altered a chemical constraint. A different membrane formulation extended the set of compatible functions. Each result changes the question that a historical account must answer.
 
 Scientific Designism welcomes this progress. Under its account of creation, the discovery of a mechanism deepens the inquiry into its powers and their grounding. Claims about particular histories remain answerable to the evidence for those histories.
 
 > Which relationships did the materials sustain, which did investigators supply, and what evidence connects those relationships across the proposed history?
 
 ## References
+
+Westheimer, Frank H. 1987. Why nature chose phosphates. *Science* 235: 1173-1178. doi:10.1126/science.2434996.
+
+Toner, Jonathan D., and David C. Catling. 2020. A carbonate-rich lake solution to the phosphate problem of the origin of life. *Proceedings of the National Academy of Sciences* 117: 883-888. doi:10.1073/pnas.1916109117.
+
+Pinheiro, Vitor B., et al. 2012. Synthetic genetic polymers capable of heredity and evolution. *Science* 336: 341-344. doi:10.1126/science.1217622.
+
+Petkowski, Janusz J., William Bains, and Sara Seager. 2020. On the potential of silicon as a building block for life. *Life* 10: 84. doi:10.3390/life10060084.
+
+Benner, Steven A. 2004. Is there a common chemical model for life in the universe? *Current Opinion in Chemical Biology* 8: 672-689. doi:10.1016/j.cbpa.2004.10.003.
+
+Ball, Philip. 2017. Water is an active matrix of life for cell and molecular biology. *Proceedings of the National Academy of Sciences* 114: 13327-13335. doi:10.1073/pnas.1703781114.
 
 Adamala, Katarzyna, and Jack W. Szostak. 2013. Nonenzymatic template-directed RNA synthesis inside model protocells. *Science* 342: 1098-1100. doi:10.1126/science.1241888.
 
