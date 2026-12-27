@@ -282,6 +282,8 @@ Work order BSD-CBS-20261226-01. Evidence matrix: [CHEMICAL-BIOLOGICAL-SUITABILIT
 | BSD-C44, BSD-C46 | 9.9 | Adamala and Szostak demonstrated compatibility. Ritson demonstrated citrate production under other conditions, roughly 200-fold below experimental citrate concentration before losses. Delivery and persistence remain unresolved. |
 | BSD-C47–BSD-C51 | 9.4.1, 9.9–9.12 | Ball, Benner et al., Petkowski et al., Pinheiro et al., Toner and Catling, Westheimer and protocell studies support conditional suitability, alternatives, robustness and proposed specificity-robustness prediction within stated scopes. No necessity, numerical rarity or discriminating design conclusion without matched comparative expectations. |
 
+Papastavrou et al. (2024) and Attwater et al. (2025) narrow RNA inheritance gaps without autonomous protocell replication (BSD-C44, BSD-C45).
+
 **Additional primary evidence, HIGH confidence within the reported scope.** [Toparlak et al. (2023)](https://doi.org/10.1021/acsnano.3c07706) demonstrated growth, division and nucleic acid retention with mixed membranes in magnesium citrate (BSD-C44, BSD-C45). [Zhang et al. (2025)](https://doi.org/10.1039/D5CC03937A) coupled activation and ligation (BSD-C36, BSD-C39). Neither study establishes the entire proposed sequence. These findings constrain specific transfers, including which laboratory steps may have chemical substitutes.
 
 ## Bibliographic development

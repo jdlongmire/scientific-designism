@@ -36,3 +36,5 @@ This matrix records conditional suitability, sensitivity and joint compatibility
 3. Robustness is multidimensional. Thermal tolerance can be broad while pH, dilution, metal and permeability windows are narrow. Separate sensitivities cannot be multiplied without a common target, measure and dependency model.
 4. Joint compatibility has strengthened. Citrate, cyclophospholipid membranes and shared-environment activation connect previously separated functions. Sustained genome replication, inheritance and autonomous metabolism remain unclosed.
 5. Quantitative fine-tuning remains open. A numerical claim requires target class, accessible alternatives, justified measure, compensating variations and dependency structure.
+
+| RNA inheritance | Papastavrou et al. 2024; Attwater et al. 2025 | Polymerase ribozyme replication and selection; exponential double-stranded RNA replication | Inheritance gap narrowed | Selection and freeze-thaw cycles | Protocell integration and autonomous replication absent | Partial self-replication only | Medium-high within assay scope |
