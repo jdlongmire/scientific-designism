@@ -268,6 +268,8 @@ Consider the first sign in John's Gospel. The master of the feast recognizes the
 
 Within Christian revelation this supplies positive grounds for investigating functional initialization. It does not supply direct empirical evidence for the initialization of a distant geological system.
 
+Canonical summary argument: [Original Functional Maturity](https://github.com/jdlongmire/biblical-christian-designism/blob/main/02-programme/original-functional-maturity.md).
+
 Designed Functional Maturity (DFM) models creation as a sequence of acts establishing systems equipped for their assigned functions. Each stage must account for systems already operating. The schema is
 
 Sᵢ = Gᵢ(Φᵢ, L, Bᵢ, Sᵢ₋₁)
