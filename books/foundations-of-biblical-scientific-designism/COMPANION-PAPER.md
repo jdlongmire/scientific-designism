@@ -3,7 +3,7 @@
 *From systemic grounding to empirically accountable causal explanation*
 
 James D. (JD) Longmire | [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)  
-**Version:** 0.9 | Standalone foundations and comparative explanatory warrant | 2026-12-26  
+**Version:** 0.11 | Standalone foundations and comparative explanatory warrant | 2026-12-26  
 **Status:** Author development draft following informal critique. Independent scholarly review remains outstanding. Neither submitted nor accepted.  
 Human-Curated, AI-Enabled (HCAE)
 
@@ -154,7 +154,7 @@ The principle distinguishes three comparisons. Within a confessional framework, 
 
 **Revealed Causal Priority** gives an event or cause that Scripture identifies priority in the author's reconstruction. Its reach ends where the warrant of the text ends. In John 2 the narrative identifies the source of the wine. It specifies no isotope ratios. A reader who questions an allocation can therefore ask four separate questions. What does the text say? What has the interpreter inferred? What was measured? What history connects the proposed event to the measurement? A revision must identify which answer changed and preserve the adverse evidence.
 
-The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.10 are methodological expositions, not amendments to the numbered hard core.
+The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.11 are methodological expositions, not amendments to the numbered hard core.
 
 | Principle | Function in this paper |
 |---|---|
@@ -213,7 +213,7 @@ Probabilistic accountability does not require an exact numerical probability for
 
 #### 3.1.3 Organizational Preconditions and Constraint Accounting
 
-Chemical-biological suitability concerns antecedent material capacities: carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis jointly facilitate terrestrial functions under specified conditions. Alternatives, multidimensional robustness and compensation prevent simple necessity or numerical fine-tuning claims. The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) and [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develop the assessment; Chapter 9 §9.4.1 integrates it.
+Chemical-biological suitability concerns antecedent material capacities: carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis jointly facilitate terrestrial functions under specified conditions. Synthetic genetic polymers prevent simple backbone-necessity claims; alternative solvents remain theoretical and silicon primary scaffolds are judged implausible in assessed environments (Benner, Ricardo and Carrigan 2004; Petkowski, Bains and Seager 2020; Pinheiro et al. 2012; Ball 2017). The Functional Specificity and Operational Robustness Hypothesis predicts specific molecular relationships within robust, compensatory integrated systems, distinct from unguided origin accessibility. The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) and [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develop the assessment; Chapter 9 §9.4.1 integrates it.
 
 Every demonstrated instance of physical self-organization operates within governing relationships, material properties, initial conditions, boundary conditions and available resources. Mathematical demonstration that organization follows from those conditions establishes conditional generative capacity. Historical accessibility of the conditions, their probabilistic adequacy and their foundational grounding are additional obligations.
 
@@ -235,7 +235,7 @@ Constituent achievements do not entail systemic sufficiency. If \(F_i(x)\) means
 
 The fallacy of composition attributes constituent capabilities to an integrated whole without establishing sufficiency of their relationships. The quantifier expression also exposes a related but distinguishable quantifier-interchange error. Synchronic integration concerns compatibility within an existing system; diachronic integration concerns historical accessibility of the transitions producing it. Compositional agency concerns the causal origin of those relationships. Intelligent agency can also coordinate present conditions according to anticipated future functional requirements, preserving intermediates whose utility is delayed. Competing pathways may supply non-anticipatory retention through alternative function, neutral persistence, stabilization, exaptation, selection or shared mechanisms, each requiring contextual assessment.
 
-Adamala and Szostak (2013) supply a worked application. Citrate protected fatty-acid vesicles from magnesium disruption, permitted nonenzymatic RNA copying inside model protocells and reduced magnesium-catalyzed RNA degradation. The experiment genuinely reduced a synchronic incompatibility. Ritson (2021) later demonstrated candidate photochemical citrate formation, including approximately 4 percent yield in a one-pot malate conversion, reducing one explanatory deficit. Toparlak et al. (2023) demonstrated growth, division and nucleic acid retention with mixed membranes in magnesium citrate. Zhang et al. (2025) coupled RNA activation and ligation. Whether these results form a historically accessible route to sustained inheritance remains open. [Chapter 9, §§9.8–9.9](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) applies a seven-part checklist to distinguish control of an assay from supplying a required function.
+Adamala and Szostak (2013) supply a worked application. Citrate protected fatty-acid vesicles from magnesium disruption, permitted nonenzymatic RNA copying inside model protocells and reduced magnesium-catalyzed RNA degradation. The experiment genuinely reduced a synchronic incompatibility. Ritson (2021) later demonstrated candidate photochemical citrate formation, including approximately 4 percent yield in a one-pot malate conversion, reducing one explanatory deficit. Toparlak et al. (2023) demonstrated growth, division and nucleic acid retention with mixed membranes in magnesium citrate. Zhang et al. (2025) coupled RNA activation and ligation. Citrate production remains roughly 200-fold below the 2013 experimental concentration before losses. Papastavrou et al. (2024) and Attwater et al. (2025) narrow RNA inheritance gaps without autonomous protocell replication. Whether these results form a historically accessible route to sustained inheritance remains open. [Chapter 9, §§9.8–9.9](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) applies a eight-part checklist to distinguish control of an assay from supplying a required function.
 
 
 ### 3.2 Physical causal scope and the positive case for intelligence
@@ -695,6 +695,7 @@ The Author remains the ultimate authority. Human reconstructions remain corrigib
 
 ## References
 
+- Benner, S.A., Ricardo, A. and Carrigan, M.A. (2004) ‘Is there a common chemical model for life in the universe?’, *Current Opinion in Chemical Biology*, 8, pp. 672–689. [doi:10.1016/j.cbpa.2004.10.003](https://doi.org/10.1016/j.cbpa.2004.10.003).
 - Ball, P. (2017) ‘Water is an active matrix of life for cell and molecular biology’, *Proceedings of the National Academy of Sciences*, 114, pp. 13327–13335. [doi:10.1073/pnas.1703781114](https://doi.org/10.1073/pnas.1703781114).
 - Petkowski, J.J., Bains, W. and Seager, S. (2020) ‘On the potential of silicon as a building block for life’, *Life*, 10, article 84. [doi:10.3390/life10060084](https://doi.org/10.3390/life10060084).
 - Pinheiro, V.B. et al. (2012) ‘Synthetic genetic polymers capable of heredity and evolution’, *Science*, 336, pp. 341–344. [doi:10.1126/science.1217622](https://doi.org/10.1126/science.1217622).
@@ -766,3 +767,6 @@ See the [falsifiers](https://github.com/jdlongmire/biblical-christian-designism/
 - Biblical references are passage pointers; ESV is the intended translation. See the [source and claim ledger](SOURCE-AND-CLAIM-LEDGER.md).
 
 HCAE
+
+- Attwater, J. et al. (2025) Trinucleotide substrates under pH-freeze-thaw cycles enable open-ended exponential RNA replication by a polymerase ribozyme, *Nature Chemistry*, 17(7), pp. 1129-1137. doi:10.1038/s41557-025-01830-y.
+- Papastavrou, N., Horning, D.P. and Joyce, G.F. (2024) RNA-catalyzed evolution of catalytic RNA, *Proceedings of the National Academy of Sciences*, 121(11), e2321592121. doi:10.1073/pnas.2321592121.

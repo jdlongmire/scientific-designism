@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.10 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.11 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -205,7 +205,7 @@ The Chapter 9 working draft consolidates methodology developed and author-approv
 | BSD-C38 | Multilevel Organizational Sufficiency scales explanatory burden with cumulative architecture and interlayer dependencies. | JCVI-syn3A is a minimized modern organism, not a demonstrated first-life architecture or minimum possible life. |
 | BSD-C39 | Compositional Accountability distinguishes separate constituent satisfaction from joint systemic satisfaction, formally and probabilistically. | Successive stages, environmental transitions and cumulative retention may address incompatibilities if causal continuity and accessibility are established. |
 | BSD-C40 | Demonstrated Agency gives intelligent agency positive abductive relevance as an empirically demonstrated organizational cause. | Human engineering difficulty does not prove universal necessity, identify the originating agent or replace independent warrant. |
-| BSD-C41 | Intervention significance extends intervention counting through causal indispensability, informational contribution, functional specificity, natural substitutability, historical accessibility, environmental reproducibility and cumulative integration. | Rubric is proposed methodology; scoring published studies requires explicit criteria, independent review and sensitivity analysis. |
+| BSD-C41 | Intervention significance extends intervention counting through causal indispensability, informational contribution, functional specificity, natural substitutability, historical accessibility, frequency, environmental reproducibility and cumulative integration. | Rubric is proposed methodology; scoring published studies requires explicit criteria, independent review and sensitivity analysis. |
 
 ### External source scope for v0.6
 
@@ -255,30 +255,34 @@ Primary author manuscript checked. Citrate protected fatty-acid membranes at hig
 Primary open-access article checked. Photochemical conversion of 5 millimolar oxaloacetate in phosphate buffer at pH 6.5 produced approximately 20 percent citrate after one hour, alongside malonate, pyruvate and acetate. One-pot malate conversion under cyanosulfidic conditions produced approximately 4 percent citrate after 24-hour irradiation, with mechanism and timing qualifications reported by the author. Ultraviolet source representativeness and planetary timescales remain open in the article. Scope is candidate constituent accessibility, not integrated protocell sufficiency.
 
 
-## v0.10 chemical-biological suitability
+## v0.11 chemical-biological suitability
 
 Work order BSD-CBS-20261226-01. Evidence matrix: [CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md). Working paper: [CHEMICAL-BIOLOGICAL-FINE-TUNING.md](CHEMICAL-BIOLOGICAL-FINE-TUNING.md).
 
 | Claim | Argument and warrant | Limitation |
 |---|---|---|
 | BSD-C47 | Carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis show extensive conditional joint suitability for terrestrial biology. | Suitability does not establish necessity, historical accessibility or numerical rarity. |
-| BSD-C48 | Alternative solvents, silicon chemistry and synthetic genetic polymers prevent simple necessity claims for terrestrial constituents. | No integrated alternative biochemistry or prebiotic accessibility has been demonstrated. |
+| BSD-C48 | Synthetic genetic polymers prevent simple backbone-necessity claims; alternative solvents remain theoretical; silicon primary scaffolds are judged implausible in assessed environments. | No integrated alternative biochemistry or prebiotic accessibility has been demonstrated. |
 | BSD-C49 | Robustness is multidimensional; trade-offs and compensating mechanisms widen some apparently narrow windows. | Broad tolerance in one dimension does not cancel sensitivity in another without a joint measure. |
 | BSD-C50 | Quantitative chemical-biological fine-tuning requires target, accessible alternatives, justified measure, dependencies and compensating variations. | Present evidence supports suitability and joint-compatibility investigation, not a numerical probability. |
+| BSD-C51 | Functional Specificity and Operational Robustness Hypothesis predicts specific molecular relationships within robust, compensatory integrated systems. | Proposed auxiliary hypothesis; discriminating only against independently specified necessity, selection, adaptation and alternative-architecture expectations. |
 
 
 ## Chapter 9 evidence map
 
-[Chapter 9 v0.10](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) and [companion §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence) use the existing claim identifiers. The entries below supplement the historical verification record.
+[Chapter 9 v0.11](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) and [companion §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence) use the existing claim identifiers. The entries below supplement the historical verification record.
 
 | Claims | Sections | Evidence and limits |
 |---|---|---|
 | BSD-C34, BSD-C36 | 9.1–9.4 | Keefe and Szostak found binding in a selected library. Lincoln and Joyce established conditional RNA amplification. No historical sampling distribution follows. |
 | BSD-C35, BSD-C42, BSD-C45 | 9.4–9.6 | Marginalization and the chain rule are mathematical identities. The numerical inputs are hypothetical. Entry, persistence and inheritance require different evidence. |
-| BSD-C37, BSD-C41 | 9.8–9.9 | The seven qualitative judgments track the experimental contribution. No validated aggregate score or probability is assigned. |
+| BSD-C37, BSD-C41 | 9.8–9.9 | The eight qualitative judgments track the experimental contribution. No validated aggregate score or probability is assigned. |
 | BSD-C38, BSD-C39 | 9.6–9.7 | JCVI-syn3A supplies a modern scale comparison. Joint compatibility and a path to it require separate tests. |
 | BSD-C40, BSD-C43 | 9.10–9.11 | Anticipatory coordination supports a comparative question. Necessity and agent identity remain open. |
-| BSD-C44, BSD-C46 | 9.9 | Adamala and Szostak demonstrated compatibility. Ritson demonstrated citrate production under other conditions. Delivery at an effective concentration and persistence across a lineage remain unresolved by these results. |
+| BSD-C44, BSD-C46 | 9.9 | Adamala and Szostak demonstrated compatibility. Ritson demonstrated citrate production under other conditions, roughly 200-fold below experimental citrate concentration before losses. Delivery and persistence remain unresolved. |
+| BSD-C47–BSD-C51 | 9.4.1, 9.9–9.12 | Ball, Benner et al., Petkowski et al., Pinheiro et al., Toner and Catling, Westheimer and protocell studies support conditional suitability, alternatives, robustness and proposed specificity-robustness prediction within stated scopes. No necessity, numerical rarity or discriminating design conclusion without matched comparative expectations. |
+
+Papastavrou et al. (2024) and Attwater et al. (2025) narrow RNA inheritance gaps without autonomous protocell replication (BSD-C44, BSD-C45).
 
 **Additional primary evidence, HIGH confidence within the reported scope.** [Toparlak et al. (2023)](https://doi.org/10.1021/acsnano.3c07706) demonstrated growth, division and nucleic acid retention with mixed membranes in magnesium citrate (BSD-C44, BSD-C45). [Zhang et al. (2025)](https://doi.org/10.1039/D5CC03937A) coupled activation and ligation (BSD-C36, BSD-C39). Neither study establishes the entire proposed sequence. These findings constrain specific transfers, including which laboratory steps may have chemical substitutes.
 
