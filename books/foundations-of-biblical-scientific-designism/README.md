@@ -28,4 +28,4 @@ The eventual monograph will be a versioned work with source and claim traceabili
 
 - [Chemical-biological suitability evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) records source scope; access labels where checked, perturbation, dependencies, alternatives and confidence under BSD-CBS-20261226-01.
 - [Chemical-biological fine-tuning working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) distinguishes antecedent suitability, sensitivity, joint compatibility and quantitative fine-tuning.
-- [Original Functional Maturity](ORIGINAL-FUNCTIONAL-MATURITY.md) summary argument: creation initiated "very good," not statically perfect; symmetric explanatory flexibility applies.
+- [Original Functional Maturity](https://github.com/jdlongmire/biblical-christian-designism/blob/main/02-programme/original-functional-maturity.md) summary argument: creation initiated "very good," not statically perfect; symmetric explanatory flexibility applies.
