@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.6 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.7 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -226,6 +226,21 @@ The Chapter 9 working draft consolidates methodology developed and author-approv
 ### Calculation status
 
 Protein sequence-space values use \(N=20^n\) and were recomputed. Cumulative conditional-probability values use the chain rule under explicitly hypothetical equal conditional probabilities. They are sensitivity illustrations, not empirical abiogenesis estimates. Intersection formulation \(V=\bigcap_iF_i\) and \(P(V)\leq\min_iP(F_i)\) require no independence assumption. Quantifier distinction \(\forall i\,\exists x\,F_i(x)\nRightarrow\exists x\,\forall i\,F_i(x)\) is a formal result.
+
+
+## v0.7 scholarly revision
+
+Chapter 9 was restructured into §§9.1–9.12, with the methodological hierarchy moved to the synthesis. The revision distinguishes quantifier interchange from the broader fallacy of composition, synchronic from diachronic integration, and adds historical reachability, anticipatory coordination and a worked application to Adamala and Szostak (2013).
+
+| Claim | Argument and warrant | Limitation |
+|---|---|---|
+| BSD-C42 | Historical reachability \(P_H(\exists t\leq T:X_t\in V)\) frames accessibility under a specified historical model without assuming simultaneous assembly. | Numerical evaluation requires justified initial distributions, transition dynamics, environmental processes and retention mechanisms. |
+| BSD-C43 | Anticipatory coordination is a demonstrated intelligent capacity relevant to delayed utility and coordinated dependencies. | Non-anticipatory retention mechanisms may address particular dependencies and require contextual assessment. |
+| BSD-C44 | Adamala and Szostak (2013) genuinely reduced a synchronic incompatibility among magnesium, fatty-acid membranes and RNA copying through citrate chelation. | Diachronic accessibility of chelator, activated nucleotides, templates, encapsulation, growth, division and sustained copying remains unresolved by that experiment. |
+
+### Adamala and Szostak source scope
+
+Primary author manuscript checked. Citrate protected fatty-acid membranes at high magnesium concentration, allowed RNA copying and protected single-stranded RNA from magnesium-catalyzed degradation. Reported primer-extension rate was \(1.4\ \mathrm{h}^{-1}\) with 50 millimolar unchelated magnesium and \(0.67\ \mathrm{h}^{-1}\) with four equivalents of citrate. Repeated external-solution exchange with fresh activated nucleotides increased full-length product. The authors explicitly noted absence of an established prebiotic citrate synthesis pathway at that time and proposed alternatives for investigation. Scope is conditional compatibility and component transition, not terrestrial historical actuality or complete protocell reproduction.
 
 
 ## Bibliographic development
