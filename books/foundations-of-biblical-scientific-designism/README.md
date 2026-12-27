@@ -26,5 +26,5 @@ This is the author's book project hosted in the Scientific Designism repository.
 
 The eventual monograph will be a versioned work with source and claim traceability. The companion paper may be deposited as a preprint and submitted only under the applicable publication workflow and author approval. No change to the journal's scope or website navigation is proposed here.
 
-- [Chemical-biological suitability evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) records source scope with access labels, perturbation, dependencies, alternatives and confidence under BSD-CBS-20261226-01.
+- [Chemical-biological suitability evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) records source scope; access labels where checked, perturbation, dependencies, alternatives and confidence under BSD-CBS-20261226-01.
 - [Chemical-biological fine-tuning working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) distinguishes antecedent suitability, sensitivity, joint compatibility and quantitative fine-tuning.

@@ -263,9 +263,9 @@ Work order BSD-CBS-20261226-01. Evidence matrix: [CHEMICAL-BIOLOGICAL-SUITABILIT
 |---|---|---|
 | BSD-C47 | Carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis show extensive conditional joint suitability for terrestrial biology. | Suitability does not establish necessity, historical accessibility or numerical rarity. |
 | BSD-C48 | Synthetic genetic polymers prevent simple backbone-necessity claims; alternative solvents remain theoretical; silicon primary scaffolds are judged implausible in assessed environments. | No integrated alternative biochemistry or prebiotic accessibility has been demonstrated. |
-| BSD-C51 | Functional Specificity and Operational Robustness Hypothesis predicts specific molecular relationships within robust, compensatory integrated systems. | Proposed auxiliary hypothesis; discriminating only against independently specified necessity, selection, adaptation and alternative-architecture expectations. |
 | BSD-C49 | Robustness is multidimensional; trade-offs and compensating mechanisms widen some apparently narrow windows. | Broad tolerance in one dimension does not cancel sensitivity in another without a joint measure. |
 | BSD-C50 | Quantitative chemical-biological fine-tuning requires target, accessible alternatives, justified measure, dependencies and compensating variations. | Present evidence supports suitability and joint-compatibility investigation, not a numerical probability. |
+| BSD-C51 | Functional Specificity and Operational Robustness Hypothesis predicts specific molecular relationships within robust, compensatory integrated systems. | Proposed auxiliary hypothesis; discriminating only against independently specified necessity, selection, adaptation and alternative-architecture expectations. |
 
 
 ## Chapter 9 evidence map
@@ -276,11 +276,11 @@ Work order BSD-CBS-20261226-01. Evidence matrix: [CHEMICAL-BIOLOGICAL-SUITABILIT
 |---|---|---|
 | BSD-C34, BSD-C36 | 9.1–9.4 | Keefe and Szostak found binding in a selected library. Lincoln and Joyce established conditional RNA amplification. No historical sampling distribution follows. |
 | BSD-C35, BSD-C42, BSD-C45 | 9.4–9.6 | Marginalization and the chain rule are mathematical identities. The numerical inputs are hypothetical. Entry, persistence and inheritance require different evidence. |
-| BSD-C37, BSD-C41 | 9.8–9.9 | The seven qualitative judgments track the experimental contribution. No validated aggregate score or probability is assigned. |
+| BSD-C37, BSD-C41 | 9.8–9.9 | The eight qualitative judgments track the experimental contribution. No validated aggregate score or probability is assigned. |
 | BSD-C38, BSD-C39 | 9.6–9.7 | JCVI-syn3A supplies a modern scale comparison. Joint compatibility and a path to it require separate tests. |
 | BSD-C40, BSD-C43 | 9.10–9.11 | Anticipatory coordination supports a comparative question. Necessity and agent identity remain open. |
 | BSD-C44, BSD-C46 | 9.9 | Adamala and Szostak demonstrated compatibility. Ritson demonstrated citrate production under other conditions, roughly 200-fold below experimental citrate concentration before losses. Delivery and persistence remain unresolved. |
-| BSD-C47–BSD-C51 | 9.4.1, 9.9–9.12 | Ball, Benner et al., Petkowski et al., Pinheiro et al., Toner and Catling, Westheimer and protocell studies support conditional suitability, alternatives, robustness and proposed specificity-robustness prediction within stated scopes. | No necessity, numerical rarity or discriminating design conclusion without matched comparative expectations. |
+| BSD-C47–BSD-C51 | 9.4.1, 9.9–9.12 | Ball, Benner et al., Petkowski et al., Pinheiro et al., Toner and Catling, Westheimer and protocell studies support conditional suitability, alternatives, robustness and proposed specificity-robustness prediction within stated scopes. No necessity, numerical rarity or discriminating design conclusion without matched comparative expectations. |
 
 **Additional primary evidence, HIGH confidence within the reported scope.** [Toparlak et al. (2023)](https://doi.org/10.1021/acsnano.3c07706) demonstrated growth, division and nucleic acid retention with mixed membranes in magnesium citrate (BSD-C44, BSD-C45). [Zhang et al. (2025)](https://doi.org/10.1039/D5CC03937A) coupled activation and ligation (BSD-C36, BSD-C39). Neither study establishes the entire proposed sequence. These findings constrain specific transfers, including which laboratory steps may have chemical substitutes.
 

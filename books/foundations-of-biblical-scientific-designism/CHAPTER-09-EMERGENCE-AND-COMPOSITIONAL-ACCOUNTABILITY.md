@@ -107,11 +107,11 @@ A constraint can improve one function while impairing another. The citrate examp
 
 Observed suitability, perturbation sensitivity, joint compatibility and quantitative fine-tuning are distinct. Synthetic genetic polymers (Pinheiro et al. 2012) prevent simple genetic-backbone necessity claims; proposed alternative solvents (Benner, Ricardo and Carrigan 2004) remain theoretical. Silicon is the main scaffold alternative examined, and Petkowski, Bains and Seager (2020) judge primarily silicon-based life implausible in assessed environments (BSD-C48). Robustness is multidimensional and compensating mechanisms repeatedly widen apparently narrow windows (BSD-C49). A numerical fine-tuning claim requires a defined target, accessible alternatives, justified measure, dependency structure and compensating variations; none follows from separate sensitivities alone (BSD-C50).
 
-**Functional Specificity and Operational Robustness Hypothesis (BSD-C51).** Grounded in the God of the System Thesis, Designed Functional Maturity, creational dynamism and the multiplication mandate (Genesis 1:22, 28), Biblical Scientific Designism predicts functionally specific molecular relationships embedded within comparatively robust, compensatory and environmentally tolerant integrated systems. Precision is expected where function requires specificity; flexibility where sustained operation requires resilience. Operational robustness is distinct from unguided origin accessibility. Broad operating windows support the auxiliary hypothesis only where they exceed independently specified necessity, observer-selection, adaptation and alternative-architecture expectations. Where comparative expectations remain unconstrained, suitability is non-discriminating.
+**Functional Specificity and Operational Robustness Hypothesis (BSD-C51).** Grounded in the God of the System Thesis, Designed Functional Maturity, creational dynamism (created order intended for change, multiplication and habitation rather than stasis) and the multiplication mandate. Creatures commissioned to multiply and fill varied environments need systems that keep working as conditions change (Genesis 1:22, 28), Biblical Scientific Designism predicts functionally specific molecular relationships embedded within comparatively robust, compensatory and environmentally tolerant integrated systems. Precision is expected where function requires specificity; flexibility where sustained operation requires resilience. Operational robustness is distinct from unguided origin accessibility. Broad operating windows support the auxiliary hypothesis only where they exceed independently specified necessity, observer-selection, adaptation and alternative-architecture expectations. Where comparative expectations remain unconstrained, suitability is non-discriminating.
 
 The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) records source scope and counterevidence. The [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develops comparative tests. Section 9.9 applies the distinction to magnesium, citrate, membranes and copying.
 
-## 9.5 Probabilistic Accountability and Historical Reachability
+## 9.5 Probabilistic Accountability and Historical Reachability (BSD-C35)
 
 A proposed emergent pathway carries its own probabilistic burden. Demonstrating physical possibility establishes a necessary condition for a proposed naturalistic history. Probabilistic accessibility under historically relevant conditions remains to be established.
 
@@ -318,6 +318,7 @@ Record the proposed historical setting, target outcome, intervention, comparison
 | Functional specificity | Many substitutes work | Restricted class works | Only a narrow match works in tests |
 | Natural substitutability | Environmental equivalent demonstrated | Partial analogue supported | Tested alternatives fail |
 | Historical accessibility | Setting independently supported | Some conditions supported | Evidence conflicts with required setting |
+| Environmental reproducibility | Reproduced across environments | Reproduced with assistance | Not reproduced |
 | Cumulative integration | Steps operate together | Transfer works with assistance | Tested transfer loses a required function |
 
 Keep the seven judgments separate. The numbers label categories and have no additive meaning. For each consequential intervention, identify the observation that would change the judgment. A single indispensable transfer can matter more than repeated adjustments to a measuring instrument.
@@ -354,7 +355,7 @@ The experiment did not establish a unique replacement schedule or a particular n
 
 **Compartment continuity (BSD-C44, BSD-C45).** Toparlak et al. (2023) note chelator-stabilized fatty-acid protocells are incapable of growth and division. Mixed cyclophospholipid vesicles could grow and divide in magnesium citrate while retaining nucleic acids, but better formulations retained only about 50% of contents after 48 hours, division required compositionally different feeder vesicles, and encapsulated copying used a single activated nucleotide. Retaining a molecule through division and copying its sequence across generations remain distinct tests.
 
-**RNA inheritance.** Papastavrou, Horning and Joyce (2024) report polymerase-ribozyme replication of a hammerhead ribozyme through repeated replication and selection. Attwater et al. (2025) report exponential replication of both strands of double-stranded RNAs under pH and freeze-thaw cycles. Neither demonstrates autonomous self-replication in a protocell; both narrow the inheritance gap.
+**RNA inheritance (BSD-C44, BSD-C45).** Papastavrou, Horning and Joyce (2024) report polymerase-ribozyme replication of a hammerhead ribozyme through repeated replication and selection, with fitter variants emerging. Attwater et al. (2025) report exponential replication of both strands, including a fragment of the ribozyme itself and partial ribozyme self-replication, under pH and freeze-thaw cycles. Neither demonstrates autonomous self-replication in a protocell; both narrow the inheritance gap.
 
 **RNA supply (BSD-C36, BSD-C39).** Zhang et al. (2025) coupled oligonucleotide activation to both nonenzymatic and ribozyme-catalyzed ligation in the same reaction environment. This reduces the need to posit a separate transfer between those operations. The study does not establish that its chemistry runs within the dividing vesicles studied by Toparlak and colleagues.
 
@@ -364,26 +365,27 @@ The experiment did not establish a unique replacement schedule or a particular n
 | Ritson citrate formation | Photochemical precursor chemistry | Concentration, persistence, transport into vesicles, coexistence with copying |
 | Toparlak growth/division | Cyclophospholipid mixtures in magnesium-citrate | Coupled genome replication and lineage selection |
 | Zhang activation/ligation | Shared aqueous activation environment | Membrane compatibility, reagent accumulation, protocell coupling |
+| RNA inheritance | Polymerase ribozyme, substrates, selection or freeze-thaw cycles | Protocell integration, autonomous replication, lineage continuity |
 
 **Overall assessment.** Candidate citrate formation and several joint functions have experimental support. The studies reviewed here leave the link between supply and sustained inheritance unresolved. A discriminating test would track the concentration, losses and by-products of an independently supported source through delivery to vesicles, then measure copying and inheritance across divisions. A successful test would strengthen the case for that route. Failure would constrain the tested conditions.
 
 ## 9.10 The Argument from Demonstrated Agency
 
-The *a fortiori* inference is explicit: if embodied investigators, dependent on antecedent biological organization and extensive knowledge, require substantial informational and organizational resources to modify or boot reduced cellular systems within living cells, then an account of originating integrated biological organization must identify causal capacities of at least comparable explanatory adequacy, whether intelligent or unguided. The bridging premise is comparative causal adequacy, not engineering difficulty alone. Every known agent is embodied; analogy to transcendent agency therefore requires independent warrant, including revelational warrant where claimed, and cannot rest on laboratory difficulty. Historical-causal priority gives independently warranted chemistry its hearing; agency enters through the Biblical World Model and comparative performance, not as a substitute for mechanism.
+The comparative-adequacy requirement is explicit: if embodied investigators, dependent on antecedent biological organization and extensive knowledge, require substantial informational and organizational resources to modify or boot reduced cellular systems within living cells, then an account of originating integrated biological organization must identify causal capacities of at least comparable explanatory adequacy, whether intelligent or unguided. The bridging premise is comparative causal adequacy, not engineering difficulty alone. Every known agent is embodied; analogy to transcendent agency therefore requires independent warrant, including revelational warrant where claimed, and cannot rest on laboratory difficulty. Historical-causal priority gives independently warranted chemistry its hearing; agency enters through the Biblical World Model and comparative performance, not as a substitute for mechanism.
 
 Engineering difficulty measures the demands of a particular task on particular agents. It cannot establish historical impossibility. Simplifying a modern cell and developing from simpler precursors involve different starting points, constraints and possible routes. Unguided cumulative pathways remain live candidates. Selection shifts the inquiry to the origin and persistence of heritable differences that affect reproduction and to the contribution of selection at each relevant stage.
 
 The argument is **comparative and abductive**. Its conclusion concerns which causes merit investigation. Necessity would require a separate argument excluding alternatives.
 
 1. Intelligent agency is an empirically demonstrated cause of complex, functionally integrated organization.
-2. Deliberate engineering of even comparatively simple biological systems requires substantial informational, material, and organizational resources.
+2. Originating integrated biological organization requires causal capacities of at least comparable explanatory adequacy to those embodied investigators deploy when modifying or booting reduced systems, whether the proposed cause is intelligent or unguided.
 3. Naturally occurring biological systems exhibit extensive functional integration across multiple organizational levels.
 4. Each candidate account must explain how coordination arose and identify observations that discriminate it from competing accounts.
 5. Intelligent design therefore warrants consideration as a positive causal explanation, with comparative strength determined by independent warrant and explanatory performance.
 
 A comparative advantage requires independent reasons to expect the observed arrangement under a specified account of agency. A shortcoming in a competing history supplies no such expectation by itself.
 
-### Anticipatory coordination
+### Anticipatory coordination (BSD-C43)
 
 Intelligent agency possesses the demonstrated capacity to organize present conditions according to anticipated future functional requirements. An intelligent agent can preserve an intermediate configuration because of its intended contribution to a subsequent organizational achievement, even when that configuration provides no immediate functional advantage.
 
@@ -433,19 +435,13 @@ Scientific Designism welcomes this progress. Under its account of creation, the 
 
 ## References
 
-Westheimer, Frank H. 1987. Why nature chose phosphates. *Science* 235: 1173-1178. doi:10.1126/science.2434996.
+Adamala, Katarzyna, and Jack W. Szostak. 2013. Nonenzymatic template-directed RNA synthesis inside model protocells. *Science* 342: 1098-1100. doi:10.1126/science.1241888.
 
-Toner, Jonathan D., and David C. Catling. 2020. A carbonate-rich lake solution to the phosphate problem of the origin of life. *Proceedings of the National Academy of Sciences* 117: 883-888. doi:10.1073/pnas.1916109117.
-
-Pinheiro, Vitor B., et al. 2012. Synthetic genetic polymers capable of heredity and evolution. *Science* 336: 341-344. doi:10.1126/science.1217622.
-
-Petkowski, Janusz J., William Bains, and Sara Seager. 2020. On the potential of silicon as a building block for life. *Life* 10: 84. doi:10.3390/life10060084.
-
-Benner, Steven A., Alonso Ricardo, and Matthew A. Carrigan. 2004. Is there a common chemical model for life in the universe? *Current Opinion in Chemical Biology* 8: 672-689. doi:10.1016/j.cbpa.2004.10.003.
+Attwater, James, et al. 2025. Trinucleotide substrates under pH-freeze-thaw cycles enable open-ended exponential RNA replication by a polymerase ribozyme. *Nature Chemistry* 17(7): 1129-1137. doi:10.1038/s41557-025-01830-y.
 
 Ball, Philip. 2017. Water is an active matrix of life for cell and molecular biology. *Proceedings of the National Academy of Sciences* 114: 13327-13335. doi:10.1073/pnas.1703781114.
 
-Adamala, Katarzyna, and Jack W. Szostak. 2013. Nonenzymatic template-directed RNA synthesis inside model protocells. *Science* 342: 1098-1100. doi:10.1126/science.1241888.
+Benner, Steven A., Alonso Ricardo, and Matthew A. Carrigan. 2004. Is there a common chemical model for life in the universe? *Current Opinion in Chemical Biology* 8: 672-689. doi:10.1016/j.cbpa.2004.10.003.
 
 Castets, V., E. Dulos, J. Boissonade, and P. De Kepper. 1990. Experimental evidence of a sustained standing Turing-type nonequilibrium chemical pattern. *Physical Review Letters* 64: 2953-2956.
 
@@ -459,24 +455,30 @@ Keefe, Anthony D., and Jack W. Szostak. 2001. Functional proteins from a random-
 
 Lincoln, Tracey A., and Gerald F. Joyce. 2009. Self-sustained replication of an RNA enzyme. *Science* 323: 1229-1232.
 
+Papastavrou, Nikolaos, David P. Horning, and Gerald F. Joyce. 2024. RNA-catalyzed evolution of catalytic RNA. *Proceedings of the National Academy of Sciences* 121(11): e2321592121. doi:10.1073/pnas.2321592121.
+
 Pelletier, James F., et al. 2021. Genetic requirements for cell division in a genomically minimal cell. *Cell* 184: 2430-2440.e16.
 
-Ritson, Dougal J. 2021. A cyanosulfidic origin of the Krebs cycle. *Science Advances* 7: eabh3981. doi:10.1126/sciadv.abh3981.
+Petkowski, Janusz J., William Bains, and Sara Seager. 2020. On the potential of silicon as a building block for life. *Life* 10: 84. doi:10.3390/life10060084.
+
+Pinheiro, Vitor B., et al. 2012. Synthetic genetic polymers capable of heredity and evolution. *Science* 336: 341-344. doi:10.1126/science.1217622.
 
 Richert, Clemens. 2018. Prebiotic chemistry and human intervention. *Nature Communications* 9: 5177.
+
+Ritson, Dougal J. 2021. A cyanosulfidic origin of the Krebs cycle. *Science Advances* 7: eabh3981. doi:10.1126/sciadv.abh3981.
 
 Thaxton, Charles B., Walter L. Bradley, and Roger L. Olsen. 1984. *The Mystery of Life's Origin: Reassessing Current Theories*. New York: Philosophical Library.
 
 Thornburg, Zane R., et al. 2022. Fundamental behaviors emerge from simulations of a living minimal cell. *Cell* 185: 345-360.e28.
 
+Toner, Jonathan D., and David C. Catling. 2020. A carbonate-rich lake solution to the phosphate problem of the origin of life. *Proceedings of the National Academy of Sciences* 117: 883-888. doi:10.1073/pnas.1916109117.
+
 Toparlak, Ö. D., et al. 2023. Cyclophospholipids enable a protocellular life cycle. *ACS Nano* 17: 23772–23783. [doi:10.1021/acsnano.3c07706](https://doi.org/10.1021/acsnano.3c07706).
 
 Turing, Alan M. 1952. The chemical basis of morphogenesis. *Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences* 237: 37-72.
 
+Westheimer, Frank H. 1987. Why nature chose phosphates. *Science* 235: 1173-1178. doi:10.1126/science.2434996.
+
 White, Skyla B., and Paul B. Rimmer. 2025. Do-nothing prebiotic chemistry: Chemical kinetics as a window into prebiotic plausibility. *Accounts of Chemical Research* 58: 1-10.
 
 Zhang, S. J., X. Jia, S. DasGupta and J. W. Szostak. 2025. Potentially prebiotic isocyanide activation chemistry drives RNA assembly. *Chemical Communications* 61: 13920–13923. [doi:10.1039/D5CC03937A](https://doi.org/10.1039/D5CC03937A).
-
-Papastavrou, Nikolaos, David P. Horning, and Gerald F. Joyce. 2024. RNA polymerase ribozyme replication. *Proceedings of the National Academy of Sciences* 121. doi:10.1073/pnas.2321592121.
-
-Attwater, James, et al. 2025. Exponential replication of double-stranded RNA. *Nature Chemistry*. doi:10.1038/s41557-025-01830-y.
