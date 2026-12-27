@@ -1,9 +1,9 @@
 # Emergence, compositional accountability and demonstrated agency
 
 **Foundations of Biblical Scientific Designism, Chapter 9 working draft**  
-Version 0.7 | 2026-12-26 | Human-Curated, AI-Enabled (HCAE)
+Version 0.8 | 2026-12-26 | Human-Curated, AI-Enabled (HCAE)
 
-This chapter draft consolidates the emergence methodology developed for *Foundations of Biblical Scientific Designism*. The companion paper summarizes its governing principles in §3.1. The source and claim ledger records empirical scope, mathematical status and limitations under BSD-C34 through BSD-C44.
+This chapter draft consolidates the emergence methodology developed for *Foundations of Biblical Scientific Designism*. The companion paper summarizes its governing principles in §3.1. The source and claim ledger records empirical scope, mathematical status and limitations under BSD-C34 through BSD-C46.
 
 ## 9.1 The Principle of Emergent Explanatory Sufficiency
 
@@ -155,6 +155,16 @@ P_H(\exists t\leq T:X_t\in V).
 In plain language: what is the probability that a system proceeding according to the proposed historical model reaches a viable configuration within the available time?
 
 This formulation accommodates multiple pathways, sequential development, cumulative retention, environmental transitions, reversible reactions, degradation, selection and alternative functional configurations. It does not assume simultaneous random assembly. It also clarifies the role of time: \(T\) is a parameter of the proposed history, while the dynamics governing \(X_t\) determine how additional time affects accessibility. More time can increase opportunities for constructive transitions, permit more degradation, or do both in different regions of state space.
+
+Reachability must be distinguished from persistence and reproductive continuity. If \(\tau\) is a specified duration of sustained viability, persistence can be represented as:
+
+\[
+P_H\left(\exists t\leq T-\tau:\;X_s\in V\quad\forall s\in[t,t+\tau]\right).
+\]
+
+Reachability asks whether the system can attain viability. Persistence asks whether it can maintain viability. Reproductive continuity asks whether viability can be transmitted across generations, requiring an additional lineage or branching-process model rather than a single trajectory remaining in \(V\).
+
+For a fixed historical model \(H\), probability of ever reaching \(V\) cannot decrease as available time \(T\) increases, because every trajectory that reaches viability by an earlier deadline also reaches it by a later deadline. Probability of being viable at a specified later time, \(P_H(X_T\in V)\), can decrease through degradation, dilution or transition out of \(V\). Additional time therefore monotonically enlarges the ever-reachability event while not guaranteeing occupancy or persistence at the endpoint.
 
 Historical reachability also disciplines comparison. A laboratory demonstration can identify a transition, a viable intermediate region or a constraint that changes transition rates. Transfer to a terrestrial origin claim requires placing that result within a specified \(H\): initial conditions, material supply, environmental persistence, competing reactions, transport, preservation and the probability of reaching \(V\) before \(T\). Where those quantities remain unknown, the model should report that uncertainty rather than treating a demonstrated transition as a completed historical pathway.
 
@@ -349,9 +359,9 @@ Scientific Designism should recognize the achievement directly. A real synchroni
 | Probabilistic accountability | Historical accessibility and persistence of the combined conditions require separate assessment. |
 | Historical actuality | The experiment establishes no particular terrestrial origin event. |
 
-The remaining questions are correspondingly precise. What prebiotic process supplied citrate or a functionally equivalent chelator at sufficient concentration? Adamala and Szostak explicitly noted the absence, at that time, of an established prebiotic citrate synthesis pathway and considered alternatives such as short acidic peptides. How were activated nucleotides produced, concentrated and replenished? How did primer-template complexes arise and become encapsulated? Could vesicles grow, divide and retain copied products across generations? How did copying fidelity, strand separation, sequence diversity and selection develop? Which environmental setting jointly sustained the required materials and transitions long enough for diachronic integration?
+The remaining questions are correspondingly precise. What prebiotic process supplied citrate or a functionally equivalent chelator at sufficient concentration? Adamala and Szostak explicitly noted the absence, at that time, of an established prebiotic citrate synthesis pathway and considered alternatives such as short acidic peptides. Subsequent investigations have demonstrated candidate prebiotic routes to citrate formation, including photochemical pathways associated with cyanosulfidic chemistry. Ritson (2021) reported approximately 20 percent citrate yield from photochemical conversion of oxaloacetate under specified conditions and approximately 4 percent yield in a one-pot malate conversion after prolonged irradiation. These findings reduce one identified explanatory deficit. Remaining compositional question concerns whether citrate production, concentration, persistence and availability are compatible with environmental and chemical requirements of the proposed protocellular system. Scientific Designism recognizes the demonstrated advance while retaining distinction between constituent accessibility and integrated historical sufficiency. How were activated nucleotides produced, concentrated and replenished? How did primer-template complexes arise and become encapsulated? Could vesicles grow, divide and retain copied products across generations? How did copying fidelity, strand separation, sequence diversity and selection develop? Which environmental setting jointly sustained the required materials and transitions long enough for diachronic integration?
 
-Those questions do not diminish the experiment. They locate its explanatory contribution. Adamala and Szostak demonstrated an important conditional compatibility and a plausible component transition. A complete historical model must place that transition within \(P_H(\exists t\leq T:X_t\in V)\), specifying how the system reaches and remains within viable regions of state space. The framework therefore recognizes genuine progress within a competing research programme while refusing both dismissal and explanatory overextension.
+Those questions do not diminish the experiment. They locate its explanatory contribution. Adamala and Szostak demonstrated an important conditional compatibility and a plausible component transition. A complete historical model must place that transition within \(P_H(\exists t\leq T:X_t\in V)\), specifying how the system reaches viable regions of state space, persists there for a relevant duration and eventually achieves reproductive continuity. The framework therefore recognizes genuine progress within a competing research programme while refusing both dismissal and explanatory overextension.
 
 ## 9.10 The Argument from Demonstrated Agency
 
@@ -422,6 +432,8 @@ Time supplies duration. Probability characterizes uncertainty. Physical mechanis
 
 Under the Biblical World Model, these relationships find ultimate coherence in the rational, informational and actualizing agency of the Creator. Human beings exercise derivative creative capacities within an antecedently established order whose biological architecture makes their own intellectual activity possible.
 
+> Discovery of a mechanism capable of producing organization leaves open questions of enabling architecture, compositional adequacy, historical accessibility, sustained operation and ultimate grounding.
+
 The standing question of Scientific Designism therefore extends beyond what matter can accomplish under specified conditions:
 
 > What accounts for the existence of a reality in which matter possesses these organizational capacities, their functional integration is possible, and intelligent beings can discover, understand and deliberately employ them?
@@ -449,6 +461,8 @@ Keefe, Anthony D., and Jack W. Szostak. 2001. Functional proteins from a random-
 Lincoln, Tracey A., and Gerald F. Joyce. 2009. Self-sustained replication of an RNA enzyme. *Science* 323: 1229-1232.
 
 Pelletier, James F., et al. 2021. Genetic requirements for cell division in a genomically minimal cell. *Cell* 184: 2430-2440.e16.
+
+Ritson, Dougal J. 2021. A cyanosulfidic origin of the Krebs cycle. *Science Advances* 7: eabh3981. doi:10.1126/sciadv.abh3981.
 
 Richert, Clemens. 2018. Prebiotic chemistry and human intervention. *Nature Communications* 9: 5177.
 
