@@ -3,7 +3,7 @@
 *From systemic grounding to empirically accountable causal explanation*
 
 James D. (JD) Longmire | [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)  
-**Version:** 0.5 | Standalone foundations and comparative explanatory warrant | 2026-12-25  
+**Version:** 0.9 | Standalone foundations and comparative explanatory warrant | 2026-12-26  
 **Status:** Author development draft following informal critique. Independent scholarly review remains outstanding. Neither submitted nor accepted.  
 Human-Curated, AI-Enabled (HCAE)
 
@@ -154,7 +154,7 @@ The principle distinguishes three comparisons. Within a confessional framework, 
 
 **Revealed Causal Priority** gives an event or cause that Scripture identifies priority in the author's reconstruction. Its reach ends where the warrant of the text ends. In John 2 the narrative identifies the source of the wine. It specifies no isotope ratios. A reader who questions an allocation can therefore ask four separate questions. What does the text say? What has the interpreter inferred? What was measured? What history connects the proposed event to the measurement? A revision must identify which answer changed and preserve the adverse evidence.
 
-The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.8 are methodological expositions, not amendments to the numbered hard core.
+The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.9 are methodological expositions, not amendments to the numbered hard core.
 
 | Principle | Function in this paper |
 |---|---|
@@ -184,6 +184,8 @@ The point is not that every pattern constitutes evidence of design. Intentional 
 The operational successes of natural science constrain all candidate origins explanations. Where two frameworks predict the same result with comparable specificity, that result cannot automatically be appropriated as exclusive support for either. A narrower natural-historical model may nevertheless have greater empirical support than a narrower design-historical model when its specific causal and chronological predictions are independently confirmed. This distinction is vital.
 
 ### 3.1 Intentional agency, regularity and emergence
+
+[Chapter 9, §§9.2 and 9.11](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) connects the God of the System Thesis to Triadic Reality Theory’s distinction between logical constraint, informational potential and actualization. Explanatory allocation distinguishes operation, historical reconstruction and grounding. Historical-causal priority first tests independently warranted causes. The [evidence map](SOURCE-AND-CLAIM-LEDGER.md#chapter-9-evidence-map) records the limits of each inference.
 
 The difference between the God of the gaps and the God of the system concerns the structure of the explanation. In a gaps argument the explanatory work is assigned to divine action because a particular mechanism is missing. In the systemic account the existence, lawful character and efficacy of the mechanisms are already grounded in God. A discovered mechanism can strengthen understanding of the system without reducing the metaphysical role attributed to its source. The discovery may nevertheless falsify a more specific assertion about God's extraordinary action if that assertion claimed an ordinary process was absent or insufficient in the case investigated.
 
@@ -231,7 +233,7 @@ Constituent achievements do not entail systemic sufficiency. If \(F_i(x)\) means
 
 The fallacy of composition attributes constituent capabilities to an integrated whole without establishing sufficiency of their relationships. The quantifier expression also exposes a related but distinguishable quantifier-interchange error. Synchronic integration concerns compatibility within an existing system; diachronic integration concerns historical accessibility of the transitions producing it. Compositional agency concerns the causal origin of those relationships. Intelligent agency can also coordinate present conditions according to anticipated future functional requirements, preserving intermediates whose utility is delayed. Competing pathways may supply non-anticipatory retention through alternative function, neutral persistence, stabilization, exaptation, selection or shared mechanisms, each requiring contextual assessment.
 
-Adamala and Szostak (2013) supply a worked application. Citrate protected fatty-acid vesicles from magnesium disruption, permitted nonenzymatic RNA copying inside model protocells and reduced magnesium-catalyzed RNA degradation. The experiment genuinely reduced a synchronic incompatibility. Ritson (2021) later demonstrated candidate photochemical citrate formation, including approximately 4 percent yield in a one-pot malate conversion, reducing one explanatory deficit. Compatibility of citrate production, concentration, persistence and availability with protocellular requirements, together with activated nucleotides, encapsulated templates, growth, division and sustained copying, remains a diachronic question. The full treatment is consolidated in the [Chapter 9 working draft](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md).
+Adamala and Szostak (2013) supply a worked application. Citrate protected fatty-acid vesicles from magnesium disruption, permitted nonenzymatic RNA copying inside model protocells and reduced magnesium-catalyzed RNA degradation. The experiment genuinely reduced a synchronic incompatibility. Ritson (2021) later demonstrated candidate photochemical citrate formation, including approximately 4 percent yield in a one-pot malate conversion, reducing one explanatory deficit. Toparlak et al. (2023) demonstrated growth, division and nucleic acid retention with mixed membranes in magnesium citrate. Zhang et al. (2025) coupled RNA activation and ligation. Whether these results form a historically accessible route to sustained inheritance remains open. [Chapter 9, §§9.8–9.9](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) applies a seven-part checklist to distinguish control of an assay from supplying a required function.
 
 
 ### 3.2 Physical causal scope and the positive case for intelligence
@@ -712,6 +714,8 @@ The Author remains the ultimate authority. Human reconstructions remain corrigib
 - Plantinga, A. (1999) ‘An evolutionary argument against naturalism’, *Disputatio philosophica*, 1(1), pp. 50–69. [Journal record and primary PDF](https://hrcak.srce.hr/en/101525). Primary PDF pp. 51–52 inspected.
 - Schweitzer, M.H., Wittmeyer, J.L., Horner, J.R. and Toporski, J.K. (2005) ‘Soft-tissue vessels and cellular preservation in Tyrannosaurus rex’, *Science*, 307(5717), pp. 1952–1955. [doi:10.1126/science.1108397](https://doi.org/10.1126/science.1108397); [primary abstract](https://pubmed.ncbi.nlm.nih.gov/15790853/).
 - Ritson, D.J. (2021) ‘A cyanosulfidic origin of the Krebs cycle’, *Science Advances*, 7(33), article eabh3981. [doi:10.1126/sciadv.abh3981](https://doi.org/10.1126/sciadv.abh3981).
+- Toparlak, Ö. D., et al. 2023. Cyclophospholipids enable a protocellular life cycle. *ACS Nano* 17: 23772–23783. [doi:10.1021/acsnano.3c07706](https://doi.org/10.1021/acsnano.3c07706).
+- Zhang, S. J., X. Jia, S. DasGupta and J. W. Szostak. 2025. Potentially prebiotic isocyanide activation chemistry drives RNA assembly. *Chemical Communications* 61: 13920–13923. [doi:10.1039/D5CC03937A](https://doi.org/10.1039/D5CC03937A).
 - Richert, C. (2018) ‘Prebiotic chemistry and human intervention’, *Nature Communications*, 9, article 5177. [doi:10.1038/s41467-018-07219-5](https://doi.org/10.1038/s41467-018-07219-5).
 - Schweitzer, M.H., Zheng, W., Cleland, T.P., Goodwin, M.B., Boatman, E., Theil, E., Marcus, M.A. and Fakra, S.C. (2014) ‘A role for iron and oxygen chemistry in preserving soft tissues, cells and molecules from deep time’, *Proceedings of the Royal Society B*, 281(1775), article 20132741 (published online 2013). [doi:10.1098/rspb.2013.2741](https://doi.org/10.1098/rspb.2013.2741); [primary abstract](https://pubmed.ncbi.nlm.nih.gov/24285202/).
 - Shubin, N.H. (2018) ‘Discovering the Missing Link with Neil Shubin’, interview by Paul Rand, *Big Brains*, University of Chicago, 16 April. [First-person retrospective testimony, transcript](https://news.uchicago.edu/podcasts/big-brains/discovering-missing-link-neil-shubin).
