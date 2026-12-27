@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.8 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.10 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -254,6 +254,33 @@ Primary author manuscript checked. Citrate protected fatty-acid membranes at hig
 
 Primary open-access article checked. Photochemical conversion of 5 millimolar oxaloacetate in phosphate buffer at pH 6.5 produced approximately 20 percent citrate after one hour, alongside malonate, pyruvate and acetate. One-pot malate conversion under cyanosulfidic conditions produced approximately 4 percent citrate after 24-hour irradiation, with mechanism and timing qualifications reported by the author. Ultraviolet source representativeness and planetary timescales remain open in the article. Scope is candidate constituent accessibility, not integrated protocell sufficiency.
 
+
+## v0.10 chemical-biological suitability
+
+Work order BSD-CBS-20261226-01. Evidence matrix: [CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md). Working paper: [CHEMICAL-BIOLOGICAL-FINE-TUNING.md](CHEMICAL-BIOLOGICAL-FINE-TUNING.md).
+
+| Claim | Argument and warrant | Limitation |
+|---|---|---|
+| BSD-C47 | Carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis show extensive conditional joint suitability for terrestrial biology. | Suitability does not establish necessity, historical accessibility or numerical rarity. |
+| BSD-C48 | Alternative solvents, silicon chemistry and synthetic genetic polymers prevent simple necessity claims for terrestrial constituents. | No integrated alternative biochemistry or prebiotic accessibility has been demonstrated. |
+| BSD-C49 | Robustness is multidimensional; trade-offs and compensating mechanisms widen some apparently narrow windows. | Broad tolerance in one dimension does not cancel sensitivity in another without a joint measure. |
+| BSD-C50 | Quantitative chemical-biological fine-tuning requires target, accessible alternatives, justified measure, dependencies and compensating variations. | Present evidence supports suitability and joint-compatibility investigation, not a numerical probability. |
+
+
+## Chapter 9 evidence map
+
+[Chapter 9 v0.10](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) and [companion §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence) use the existing claim identifiers. The entries below supplement the historical verification record.
+
+| Claims | Sections | Evidence and limits |
+|---|---|---|
+| BSD-C34, BSD-C36 | 9.1–9.4 | Keefe and Szostak found binding in a selected library. Lincoln and Joyce established conditional RNA amplification. No historical sampling distribution follows. |
+| BSD-C35, BSD-C42, BSD-C45 | 9.4–9.6 | Marginalization and the chain rule are mathematical identities. The numerical inputs are hypothetical. Entry, persistence and inheritance require different evidence. |
+| BSD-C37, BSD-C41 | 9.8–9.9 | The seven qualitative judgments track the experimental contribution. No validated aggregate score or probability is assigned. |
+| BSD-C38, BSD-C39 | 9.6–9.7 | JCVI-syn3A supplies a modern scale comparison. Joint compatibility and a path to it require separate tests. |
+| BSD-C40, BSD-C43 | 9.10–9.11 | Anticipatory coordination supports a comparative question. Necessity and agent identity remain open. |
+| BSD-C44, BSD-C46 | 9.9 | Adamala and Szostak demonstrated compatibility. Ritson demonstrated citrate production under other conditions. Delivery at an effective concentration and persistence across a lineage remain unresolved by these results. |
+
+**Additional primary evidence, HIGH confidence within the reported scope.** [Toparlak et al. (2023)](https://doi.org/10.1021/acsnano.3c07706) demonstrated growth, division and nucleic acid retention with mixed membranes in magnesium citrate (BSD-C44, BSD-C45). [Zhang et al. (2025)](https://doi.org/10.1039/D5CC03937A) coupled activation and ligation (BSD-C36, BSD-C39). Neither study establishes the entire proposed sequence. These findings constrain specific transfers, including which laboratory steps may have chemical substitutes.
 
 ## Bibliographic development
 
