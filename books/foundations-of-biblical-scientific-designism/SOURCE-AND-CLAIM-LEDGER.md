@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.9 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.10 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -255,9 +255,21 @@ Primary author manuscript checked. Citrate protected fatty-acid membranes at hig
 Primary open-access article checked. Photochemical conversion of 5 millimolar oxaloacetate in phosphate buffer at pH 6.5 produced approximately 20 percent citrate after one hour, alongside malonate, pyruvate and acetate. One-pot malate conversion under cyanosulfidic conditions produced approximately 4 percent citrate after 24-hour irradiation, with mechanism and timing qualifications reported by the author. Ultraviolet source representativeness and planetary timescales remain open in the article. Scope is candidate constituent accessibility, not integrated protocell sufficiency.
 
 
+## v0.10 chemical-biological suitability
+
+Work order BSD-CBS-20261226-01. Evidence matrix: [CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md). Working paper: [CHEMICAL-BIOLOGICAL-FINE-TUNING.md](CHEMICAL-BIOLOGICAL-FINE-TUNING.md).
+
+| Claim | Argument and warrant | Limitation |
+|---|---|---|
+| BSD-C47 | Carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis show extensive conditional joint suitability for terrestrial biology. | Suitability does not establish necessity, historical accessibility or numerical rarity. |
+| BSD-C48 | Alternative solvents, silicon chemistry and synthetic genetic polymers prevent simple necessity claims for terrestrial constituents. | No integrated alternative biochemistry or prebiotic accessibility has been demonstrated. |
+| BSD-C49 | Robustness is multidimensional; trade-offs and compensating mechanisms widen some apparently narrow windows. | Broad tolerance in one dimension does not cancel sensitivity in another without a joint measure. |
+| BSD-C50 | Quantitative chemical-biological fine-tuning requires target, accessible alternatives, justified measure, dependencies and compensating variations. | Present evidence supports suitability and joint-compatibility investigation, not a numerical probability. |
+
+
 ## Chapter 9 evidence map
 
-[Chapter 9 v0.9](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) and [companion §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence) use the existing claim identifiers. The entries below supplement the historical verification record.
+[Chapter 9 v0.10](CHAPTER-09-EMERGENCE-AND-COMPOSITIONAL-ACCOUNTABILITY.md) and [companion §3.1](COMPANION-PAPER.md#31-intentional-agency-regularity-and-emergence) use the existing claim identifiers. The entries below supplement the historical verification record.
 
 | Claims | Sections | Evidence and limits |
 |---|---|---|

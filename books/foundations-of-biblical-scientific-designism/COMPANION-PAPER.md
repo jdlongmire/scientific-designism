@@ -154,7 +154,7 @@ The principle distinguishes three comparisons. Within a confessional framework, 
 
 **Revealed Causal Priority** gives an event or cause that Scripture identifies priority in the author's reconstruction. Its reach ends where the warrant of the text ends. In John 2 the narrative identifies the source of the wine. It specifies no isotope ratios. A reader who questions an allocation can therefore ask four separate questions. What does the text say? What has the interpreter inferred? What was measured? What history connects the proposed event to the measurement? A revision must identify which answer changed and preserve the adverse evidence.
 
-The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.9 are methodological expositions, not amendments to the numbered hard core.
+The principles below summarize the argument and identify where each is developed. The emergence principles added in v0.6 and developed through v0.10 are methodological expositions, not amendments to the numbered hard core.
 
 | Principle | Function in this paper |
 |---|---|
@@ -212,6 +212,8 @@ Historical reachability states the resulting question directly. If \(X_t\) is th
 Probabilistic accountability does not require an exact numerical probability for every historical proposition. Independent observations, causal traces, experimental results and successful retrodictions can constrain competing histories. Where probability distributions cannot be independently justified, assertions of either overwhelming improbability or effective inevitability exceed the demonstrated evidence. Time supplies duration and probability characterizes possible outcomes. Neither possesses foresight, intention or organizational agency.
 
 #### 3.1.3 Organizational Preconditions and Constraint Accounting
+
+Chemical-biological suitability concerns antecedent material capacities: carbon, water, phosphate, hydrogen bonding, compartments and metal catalysis jointly facilitate terrestrial functions under specified conditions. Alternatives, multidimensional robustness and compensation prevent simple necessity or numerical fine-tuning claims. The [evidence matrix](CHEMICAL-BIOLOGICAL-SUITABILITY-EVIDENCE-MATRIX.md) and [working paper](CHEMICAL-BIOLOGICAL-FINE-TUNING.md) develop the assessment; Chapter 9 §9.4.1 integrates it.
 
 Every demonstrated instance of physical self-organization operates within governing relationships, material properties, initial conditions, boundary conditions and available resources. Mathematical demonstration that organization follows from those conditions establishes conditional generative capacity. Historical accessibility of the conditions, their probabilistic adequacy and their foundational grounding are additional obligations.
 
@@ -693,6 +695,9 @@ The Author remains the ultimate authority. Human reconstructions remain corrigib
 
 ## References
 
+- Ball, P. (2017) ‘Water is an active matrix of life for cell and molecular biology’, *Proceedings of the National Academy of Sciences*, 114, pp. 13327–13335. [doi:10.1073/pnas.1703781114](https://doi.org/10.1073/pnas.1703781114).
+- Petkowski, J.J., Bains, W. and Seager, S. (2020) ‘On the potential of silicon as a building block for life’, *Life*, 10, article 84. [doi:10.3390/life10060084](https://doi.org/10.3390/life10060084).
+- Pinheiro, V.B. et al. (2012) ‘Synthetic genetic polymers capable of heredity and evolution’, *Science*, 336, pp. 341–344. [doi:10.1126/science.1217622](https://doi.org/10.1126/science.1217622).
 - Adamala, K. and Szostak, J.W. (2013) ‘Nonenzymatic template-directed RNA synthesis inside model protocells’, *Science*, 342(6162), pp. 1098–1100. [doi:10.1126/science.1241888](https://doi.org/10.1126/science.1241888).
 - Aristotle (n.d.) *Physics*, Book II, chapter 3, English translation by R.P. Hardie and R.K. Gaye. [Internet Classics Archive, primary text](https://classics.mit.edu/Aristotle/physics.2.ii.html). Cited by book and chapter, rather than edition page.
 - Daeschler, E.B., Shubin, N.H. and Jenkins, F.A., Jr. (2006) ‘A Devonian tetrapod-like fish and the evolution of the tetrapod body plan’, *Nature*, 440(7085), pp. 757–763. [doi:10.1038/nature04639](https://doi.org/10.1038/nature04639); [primary abstract](https://pubmed.ncbi.nlm.nih.gov/16598249/).
