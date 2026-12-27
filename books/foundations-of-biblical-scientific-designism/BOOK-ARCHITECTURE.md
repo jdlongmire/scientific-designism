@@ -2,7 +2,7 @@
 
 **The Foundations of Biblical Scientific Designism**  
 *Toward a Unified Explanatory Architecture of Reality*  
-Version 0.7 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.8 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## 1. Mandate and audience
 
@@ -10,7 +10,7 @@ Explain how the biblical account of creation grounds the practice of operational
 
 The intended reader is scientifically literate but need not be a specialist in theology, physics, biology or philosophy. Begin each chapter with a concrete case; define categories before argumentation; expose the relevant assumptions; present the strongest competing accounts; state the result and its limits. Use the ESV for Scripture references, Harvard-style references with verified editions and pages, and plain-language explanations of formal expressions.
 
-The monograph target is 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.5 companion manuscript ran approximately 18,300 words before references; v0.6 added the emergence methodology in §3.1.1–§3.1.5 and a consolidated Chapter 9 working draft; v0.7 restructures Chapter 9 into §§9.1–9.12, adds historical reachability, anticipatory coordination and the Adamala and Szostak protocell application. Its original target was 12,000–15,000 words. Editorial compression remains a review decision.
+The monograph target is 72,000 words of main text (planning range 60,000–90,000), plus notes and bibliography. The v0.5 companion manuscript ran approximately 18,300 words before references; v0.6 added the emergence methodology in §3.1.1–§3.1.5 and a consolidated Chapter 9 working draft; v0.7 restructured Chapter 9 into §§9.1–9.12 and added historical reachability, anticipatory coordination and the Adamala and Szostak protocell application; v0.8 adds persistence and reproductive-continuity distinctions and the Ritson citrate literature update. Its original target was 12,000–15,000 words. Editorial compression remains a review decision.
 
 ## 2. Governing distinctions
 
@@ -94,7 +94,7 @@ Part V should report which connections survived the comparison. Count a shared s
 |---|---|---|
 | BSD-A0 | Architecture, source ledger and paper concept manuscript | Title, scope, ownership, chapter sequence, critical obligations and publication separation recorded. Author approves baseline. |
 | BSD-A1 | Claims and sources | Each intended major claim has a source, warrant type, source-access status and explicit limits. Existing canon checked; conflicts surfaced. |
-| BSD-A2 | Companion paper manuscript | v0.7 draft, about 19,400 words before references. Test whether readers can reconstruct the argument, identify the strongest rival and state the consequences of failed tests without consulting the registers. Independent assessment pending. |
+| BSD-A2 | Companion paper manuscript | v0.8 draft, about 19,500 words before references. Test whether readers can reconstruct the argument, identify the strongest rival and state the consequences of failed tests without consulting the registers. Independent assessment pending. |
 | BSD-A3 | Parts I–II manuscript | Ontology and epistemology arguments developed with source verification and philosophical challenge. |
 | BSD-A4 | Parts III–IV manuscript | Theological and scientific distinctions operationalized; existing tests and unresolved obligations faithfully represented. |
 | BSD-A5 | Part V and full synthesis | Cross-chapter traceability, argument consistency, comparative evaluation, glossary and research agenda. |

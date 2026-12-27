@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Version 0.7 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
+Version 0.8 | 2026-12-26 | Standalone foundations and comparative explanatory warrant | HCAE
 
 ## Canonical sources inspected for this baseline
 
@@ -241,6 +241,18 @@ Chapter 9 was restructured into §§9.1–9.12, with the methodological hierarch
 ### Adamala and Szostak source scope
 
 Primary author manuscript checked. Citrate protected fatty-acid membranes at high magnesium concentration, allowed RNA copying and protected single-stranded RNA from magnesium-catalyzed degradation. Reported primer-extension rate was \(1.4\ \mathrm{h}^{-1}\) with 50 millimolar unchelated magnesium and \(0.67\ \mathrm{h}^{-1}\) with four equivalents of citrate. Repeated external-solution exchange with fresh activated nucleotides increased full-length product. The authors explicitly noted absence of an established prebiotic citrate synthesis pathway at that time and proposed alternatives for investigation. Scope is conditional compatibility and component transition, not terrestrial historical actuality or complete protocell reproduction.
+
+
+## v0.8 persistence and citrate update
+
+| Claim | Argument and warrant | Limitation |
+|---|---|---|
+| BSD-C45 | Persistence \(P_H(\exists t\leq T-\tau:X_s\in V\ \forall s\in[t,t+\tau])\) is stronger than ever-reachability; reproductive continuity requires a lineage model. Ever-reachability is nondecreasing in \(T\) under fixed \(H\), while endpoint viability can decline. | Formal distinctions do not supply numerical transition, degradation or reproduction rates. |
+| BSD-C46 | Ritson (2021) demonstrated candidate photochemical citrate formation, reducing the citrate-supply deficit identified in 2013. | Production under investigated conditions does not establish concentration, persistence, transport or compatibility within an integrated protocellular history. |
+
+### Ritson source scope
+
+Primary open-access article checked. Photochemical conversion of 5 millimolar oxaloacetate in phosphate buffer at pH 6.5 produced approximately 20 percent citrate after one hour, alongside malonate, pyruvate and acetate. One-pot malate conversion under cyanosulfidic conditions produced approximately 4 percent citrate after 24-hour irradiation, with mechanism and timing qualifications reported by the author. Ultraviolet source representativeness and planetary timescales remain open in the article. Scope is candidate constituent accessibility, not integrated protocell sufficiency.
 
 
 ## Bibliographic development
